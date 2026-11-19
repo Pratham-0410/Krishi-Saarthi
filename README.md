@@ -1,63 +1,89 @@
 # Krishi Saarthi
 
 Krishi Saarthi is a plant-health image classification project for wheat,
-chickpea, and soybean. The current milestone is reliable data preparation
-before model training.
+chickpea, and soybean.
 
-## Build the audited dataset manifest
+| Crop | Task | Classes |
+| --- | --- | ---: |
+| Wheat | Disease / pest identification | 15 |
+| Chickpea | Fusarium wilt severity (1, 3, 5, 7, 9) | 5 |
+| Soybean | Healthy vs diseased | 2 |
 
-Run this from the repository root:
+## Setup
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Put the image folders under `datasets/` (shared via Drive; not in git).
+
+## 1. Build the audited dataset manifest
 
 ```bash
 python3 src/data/build_dataset_manifest.py
 ```
 
-This command does not alter source images. It validates readable images, finds
-byte-identical duplicates, canonicalizes known label-name differences, and
-creates deterministic 70/15/15 train/validation/test assignments from unique
-image hashes.
+This never alters source images. It validates every image, groups exact
+copies **and near-duplicates** (the same photo resized, re-encoded or saved
+with a different EXIF rotation flag), excludes photos whose copies disagree on
+the label, and makes a deterministic 70/15/15 train/validation/test split in
+which all copies of a photo land in the same split. Paths are stored relative
+to the repository root, so the manifest works on every machine.
 
-Outputs are written to `results/data/`:
+Outputs in `results/data/`:
 
-- `quality_report.json` — scope, duplicate counts, integrity issues, and class/split counts.
-- `source_manifest.csv` — every included source image, including duplicate copies.
-- `clean_split_manifest.csv` — one canonical image per exact-duplicate group for training.
-- `invalid_images.csv` — unreadable source images, if any.
-- `label_conflicts.csv` — identical images assigned incompatible labels; these are excluded.
+- `quality_report.json` — counts, duplicates, conflicts, class/split sizes.
+- `source_manifest.csv` — every source image with its duplicate group.
+- `clean_split_manifest.csv` — one image per photo; **the only file training uses**.
+- `invalid_images.csv` — unreadable images, if any.
+- `label_conflicts.csv` — copies of one photo with different labels (excluded).
 
-## Dataset scope
+Dataset scope:
 
-- Wheat: all supplied image folders are re-split because the supplied splits contain duplicates.
-- Chickpea: only `FUSARIUM-22/dataset_raw` is eligible; the supplied augmented images are excluded.
-- Soybean: only labelled raw camera images are eligible. This supports healthy-versus-diseased classification, not disease-name identification.
+- Wheat: all supplied folders, re-split (the supplied splits leak duplicates).
+- Chickpea: only `FUSARIUM-22/dataset_raw`; the pre-augmented copies are excluded.
+- Soybean: only labelled raw camera photos. Each photo is stored ~4 times with
+  different EXIF rotation flags, so there are only ~260 unique photos and just
+  17 unique healthy ones — treat soybean results as indicative only.
 
-Do not begin model comparison until `quality_report.json` has been reviewed.
+## 2. Train
 
-## Wheat baseline
-
-After installing the dependencies, run:
-
-```bash
-python3 src/training/train_wheat_baseline.py --epochs 8
-```
-
-The script uses only the clean manifest. It saves `best_model.pt`, `metrics.json`,
-and a confusion matrix under `results/wheat_baseline/`. Treat this small CNN as a
-pipeline sanity check; compare transfer-learning models only after reviewing its
-held-out test macro F1 and per-class report.
-
-## Transfer-learning comparison
-
-Run the two transfer-learning experiments sequentially, keeping the same manifest,
-seed, epochs, and preprocessing for a fair comparison:
+All models share `src/training/common.py` (data loading, preprocessing,
+metrics), so results are directly comparable.
 
 ```bash
-python3 src/training/train_wheat_transfer.py --architecture resnet18 --epochs 4
-python3 src/training/train_wheat_transfer.py --architecture mobilenet_v3_small --epochs 4
+# Transfer learning: --mode frozen (head only) or finetune (head, then whole network)
+python3 src/training/train_transfer.py --crop wheat --architecture resnet18 --mode finetune
+
+# From-scratch SmallCNN baseline
+python3 src/training/train_baseline.py --crop wheat
+
+# Every crop × architecture × mode, one after another (logs in results/logs/)
+bash src/training/run_experiments.sh
+ARCHITECTURES="mobilenet_v3_small" CROPS="wheat" bash src/training/run_experiments.sh
 ```
 
-Both scripts download ImageNet weights on their first run, freeze the pretrained
-backbone, train only the classifier head, and save results under `results/`.
+Each run writes to `results/<crop>/<architecture>_<mode>/`:
+`best_model.pt`, `metrics.json` (test scores, per-class report, confusion
+matrix, model size, CPU latency, training history), `confusion_matrix.png`,
+`training_curves.png`, and `test_predictions.csv`.
 
-See `docs/model_training_handoff.md` for the completed results and the team
-protocol for the remaining models.
+Protocol: seed 42, 224×224 input with ImageNet normalisation, class-weighted
+loss, best epoch chosen by validation macro F1 with early stopping, and the
+test split evaluated once at the end.
+
+## 3. Inspect images
+
+```bash
+python3 src/tools/explore_datasets.py                       # folder tree and image counts
+python3 src/tools/inspect_image.py <image>                  # file, EXIF and pixel statistics
+python3 src/tools/preprocess_image.py <image> --augment     # exactly what the model sees
+python3 src/tools/visualize.py image <image>                # main colours + histogram
+python3 src/tools/visualize.py grid --crop wheat            # random images per class
+```
+
+Figures are saved to `results/figures/` (add `--show` to open a window).
+
+See `docs/model_training_handoff.md` for results and the team protocol.

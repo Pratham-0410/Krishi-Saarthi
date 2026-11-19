@@ -420,5 +420,7 @@ def explore_datasets(datasets_path_str: str = "datasets") -> None:
 if __name__ == "__main__":
     # Allows running directly via terminal: python3 src/explore_datasets.py
     # Also allows passing a custom datasets path as a command-line argument if desired.
-    target_path = sys.argv[1] if len(sys.argv) > 1 else "datasets"
+    # Default to the project's datasets/ folder no matter where the command is run from.
+    default_path = Path(__file__).resolve().parents[2] / "datasets"
+    target_path = sys.argv[1] if len(sys.argv) > 1 else str(default_path)
     explore_datasets(target_path)
