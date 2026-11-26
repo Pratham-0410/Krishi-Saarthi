@@ -4,3 +4,4 @@ torch>=2.4,<3.0
 torchvision>=0.19,<1.0
 scikit-learn>=1.5,<2.0
 matplotlib>=3.9,<4.0
+gradio>=6.0,<7.0

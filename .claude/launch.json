@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "krishi-demo",
+      "runtimeExecutable": ".venv/bin/python",
+      "runtimeArgs": ["src/app/demo.py"],
+      "port": 7860
+    }
+  ]
+}

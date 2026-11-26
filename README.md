@@ -74,7 +74,18 @@ Protocol: seed 42, 224×224 input with ImageNet normalisation, class-weighted
 loss, best epoch chosen by validation macro F1 with early stopping, and the
 test split evaluated once at the end.
 
-## 3. Inspect images
+## 3. Live demo and predictions
+
+```bash
+python3 src/app/demo.py --open                 # web demo at http://127.0.0.1:7860
+python3 src/inference/predict.py <image> --crop wheat
+```
+
+The demo lets you upload or click a leaf photo, shows the top predictions,
+and includes the results and data-cleaning story. See
+`docs/review_demo_guide.md` for the review walkthrough.
+
+## 4. Inspect images
 
 ```bash
 python3 src/tools/explore_datasets.py                       # folder tree and image counts
