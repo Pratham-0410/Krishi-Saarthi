@@ -9,6 +9,9 @@ chickpea, and soybean.
 | Chickpea | Fusarium wilt severity (1, 3, 5, 7, 9) | 5 |
 | Soybean | Healthy vs diseased | 2 |
 
+**New to the team? Read [docs/START_HERE.md](docs/START_HERE.md) first.** It
+covers setup, the team rules and your first task.
+
 ## Setup
 
 ```bash
