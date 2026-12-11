@@ -1,0 +1,15 @@
+crop=soybean model=mobilenet_v3_small_frozen device=mps classes=2 train=181 val=39 test=39
+epoch= 1 stage=head     loss=0.8998 val_acc=0.5385 val_f1=0.4583 time=9.5s  *best*
+epoch= 2 stage=head     loss=0.7722 val_acc=0.5385 val_f1=0.4583 time=2.5s
+epoch= 3 stage=head     loss=0.7663 val_acc=0.6410 val_f1=0.5293 time=2.7s  *best*
+epoch= 4 stage=head     loss=0.6880 val_acc=0.3590 val_f1=0.3308 time=2.7s
+epoch= 5 stage=head     loss=0.8707 val_acc=0.6923 val_f1=0.5667 time=2.7s  *best*
+epoch= 6 stage=head     loss=0.6819 val_acc=0.3590 val_f1=0.3308 time=3.1s
+epoch= 7 stage=head     loss=0.7504 val_acc=0.7692 val_f1=0.6286 time=2.8s  *best*
+epoch= 8 stage=head     loss=0.6954 val_acc=0.4872 val_f1=0.4231 time=2.9s
+epoch= 9 stage=head     loss=0.7028 val_acc=0.5641 val_f1=0.4759 time=3.2s
+epoch=10 stage=head     loss=0.6975 val_acc=0.6923 val_f1=0.5667 time=3.2s
+epoch=11 stage=head     loss=0.6981 val_acc=0.6923 val_f1=0.5667 time=3.5s
+early stop: no validation improvement for 4 epochs
+test_accuracy=0.6667 test_macro_f1=0.5477 best_epoch=7 minutes=0.65
+outputs=results/soybean/mobilenet_v3_small_frozen

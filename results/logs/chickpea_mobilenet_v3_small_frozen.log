@@ -1,0 +1,14 @@
+crop=chickpea model=mobilenet_v3_small_frozen device=mps classes=5 train=3035 val=652 test=652
+epoch= 1 stage=head     loss=1.2631 val_acc=0.5445 val_f1=0.5563 time=23.0s  *best*
+epoch= 2 stage=head     loss=1.1238 val_acc=0.5031 val_f1=0.5013 time=11.7s
+epoch= 3 stage=head     loss=1.0825 val_acc=0.5782 val_f1=0.5968 time=11.9s  *best*
+epoch= 4 stage=head     loss=1.0434 val_acc=0.6380 val_f1=0.6625 time=11.7s  *best*
+epoch= 5 stage=head     loss=1.0191 val_acc=0.5752 val_f1=0.5837 time=11.8s
+epoch= 6 stage=head     loss=1.0019 val_acc=0.6549 val_f1=0.6711 time=11.8s  *best*
+epoch= 7 stage=head     loss=0.9891 val_acc=0.6166 val_f1=0.6361 time=11.8s
+epoch= 8 stage=head     loss=0.9707 val_acc=0.5721 val_f1=0.5880 time=11.9s
+epoch= 9 stage=head     loss=0.9552 val_acc=0.6104 val_f1=0.6246 time=11.8s
+epoch=10 stage=head     loss=0.9521 val_acc=0.6242 val_f1=0.6404 time=11.7s
+early stop: no validation improvement for 4 epochs
+test_accuracy=0.6288 test_macro_f1=0.6362 best_epoch=6 minutes=2.16
+outputs=results/chickpea/mobilenet_v3_small_frozen

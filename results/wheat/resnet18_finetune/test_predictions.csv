@@ -1,0 +1,1623 @@
+path,true_label,predicted_label,confidence,correct
+datasets/wheat/data/train/Brown Rust/brown_rust_38.png,brown_rust,brown_rust,0.9219,True
+datasets/wheat/data/train/Mite/mite_348.png,mite,aphid,0.6830,False
+datasets/wheat/data/train/Mildew/mildew_1041.png,mildew,mildew,0.8932,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1180.png,brown_rust,brown_rust,0.6933,True
+datasets/wheat/data/train/Smut/smut_1174.png,smut,smut,0.9041,True
+datasets/wheat/data/train/Mite/mite_546.png,mite,mite,0.8746,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_544.png,yellow_rust,yellow_rust,0.5851,True
+datasets/wheat/data/train/Tan spot/tan_spot_708.png,tan_spot,common_root_rot,0.3214,False
+datasets/wheat/data/train/Aphid/aphid_347.png,aphid,aphid,0.8891,True
+datasets/wheat/data/train/Mildew/mildew_810.png,mildew,mildew,0.8631,True
+datasets/wheat/data/train/Blast/blast_510.png,blast,blast,0.9830,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_232.png,fusarium_head_blight,fusarium_head_blight,0.9218,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_246.png,leaf_blight,leaf_blight,0.8328,True
+datasets/wheat/data/train/Brown Rust/brown_rust_411.png,brown_rust,brown_rust,0.4566,True
+datasets/wheat/data/train/Brown Rust/brown_rust_507.png,brown_rust,brown_rust,0.8447,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_20.png,leaf_blight,leaf_blight,0.9548,True
+datasets/wheat/data/train/Mildew/mildew_128.png,mildew,mildew,0.9094,True
+datasets/wheat/data/train/Aphid/aphid_738.png,aphid,aphid,0.4779,True
+datasets/wheat/data/train/Smut/smut_1018.png,smut,smut,0.8576,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1237.png,brown_rust,brown_rust,0.2889,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1232.png,brown_rust,black_rust,0.6868,False
+datasets/wheat/data/train/Healthy/healthy_122.png,healthy,healthy,0.6777,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_436.png,fusarium_head_blight,fusarium_head_blight,0.7481,True
+datasets/wheat/data/train/Mildew/mildew_880.png,mildew,mildew,0.9530,True
+datasets/wheat/data/test/tan_spot_test/tan_spot_53.png,tan_spot,tan_spot,0.8815,True
+datasets/wheat/data/train/Aphid/aphid_200.png,aphid,mite,0.8634,False
+datasets/wheat/data/train/Aphid/aphid_311.png,aphid,aphid,0.7473,True
+datasets/wheat/data/train/Brown Rust/brown_rust_602.png,brown_rust,brown_rust,0.7420,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_734.png,yellow_rust,yellow_rust,0.7879,True
+datasets/wheat/data/train/Tan spot/tan_spot_109.png,tan_spot,brown_rust,0.3224,False
+datasets/wheat/data/train/Tan spot/tan_spot_716.png,tan_spot,tan_spot,0.2516,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1184.png,yellow_rust,yellow_rust,0.8185,True
+datasets/wheat/data/test/leaf_blight_test/leaf_blight_77.png,leaf_blight,leaf_blight,0.8791,True
+datasets/wheat/data/train/Blast/blast_518.png,blast,blast,0.9359,True
+datasets/wheat/data/train/Mite/mite_349.png,mite,common_root_rot,0.5083,False
+datasets/wheat/data/train/Stem fly/stem_fly_94.png,stem_fly,stem_fly,0.8675,True
+datasets/wheat/data/train/Brown Rust/brown_rust_223.png,brown_rust,brown_rust,0.9004,True
+datasets/wheat/data/train/Aphid/aphid_898.png,aphid,aphid,0.6062,True
+datasets/wheat/data/train/Mite/mite_3.png,mite,leaf_blight,0.6605,False
+datasets/wheat/data/train/Common Root Rot/common_root_rot_373.png,common_root_rot,common_root_rot,0.6366,True
+datasets/wheat/data/train/Brown Rust/brown_rust_479.png,brown_rust,brown_rust,0.6062,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_96.png,yellow_rust,yellow_rust,0.8189,True
+datasets/wheat/data/train/Aphid/aphid_270.png,aphid,aphid,0.5348,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_4.png,common_root_rot,tan_spot,0.5530,False
+datasets/wheat/data/train/Aphid/aphid_881.png,aphid,aphid,0.9786,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_472.png,leaf_blight,fusarium_head_blight,0.4275,False
+datasets/wheat/data/train/Healthy/healthy_72.png,healthy,healthy,0.5639,True
+datasets/wheat/data/train/Black Rust/black_rust_339.png,black_rust,black_rust,0.9090,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_338.png,common_root_rot,common_root_rot,0.9078,True
+datasets/wheat/data/train/Mite/mite_517.png,mite,stem_fly,0.5052,False
+datasets/wheat/data/train/Healthy/healthy_257.png,healthy,healthy,0.8103,True
+datasets/wheat/data/train/Healthy/healthy_576.png,healthy,healthy,0.7627,True
+datasets/wheat/data/train/Mite/mite_475.png,mite,mite,0.6386,True
+datasets/wheat/data/test/leaf_blight_test/leaf_blight_104.png,leaf_blight,leaf_blight,0.9622,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_816.png,leaf_blight,leaf_blight,0.8295,True
+datasets/wheat/data/train/Brown Rust/brown_rust_779.png,brown_rust,brown_rust,0.8329,True
+datasets/wheat/data/train/Black Rust/black_rust_295.png,black_rust,black_rust,0.3512,True
+datasets/wheat/data/train/Brown Rust/brown_rust_588.png,brown_rust,brown_rust,0.6813,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_182.png,common_root_rot,common_root_rot,0.7781,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_607.png,fusarium_head_blight,fusarium_head_blight,0.8191,True
+datasets/wheat/data/train/Brown Rust/brown_rust_916.png,brown_rust,brown_rust,0.8985,True
+datasets/wheat/data/train/Mildew/mildew_1038.png,mildew,mildew,0.3545,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_433.png,yellow_rust,yellow_rust,0.7469,True
+datasets/wheat/data/train/Blast/blast_164.png,blast,blast,0.8686,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_499.png,common_root_rot,leaf_blight,0.5697,False
+datasets/wheat/data/train/Aphid/aphid_744.png,aphid,aphid,0.7975,True
+datasets/wheat/data/train/Brown Rust/brown_rust_285.png,brown_rust,brown_rust,0.8474,True
+datasets/wheat/data/train/Mildew/mildew_347.png,mildew,mildew,0.7253,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_284.png,leaf_blight,leaf_blight,0.9950,True
+datasets/wheat/data/train/Mite/mite_315.png,mite,black_rust,0.5345,False
+datasets/wheat/data/train/Mildew/mildew_182.png,mildew,mildew,0.8265,True
+datasets/wheat/data/test/tan_spot_test/tan_spot_16.png,tan_spot,leaf_blight,0.3668,False
+datasets/wheat/data/train/Mildew/mildew_956.png,mildew,mildew,0.7847,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1067.png,yellow_rust,yellow_rust,0.8007,True
+datasets/wheat/data/train/Septoria/septoria_546.png,septoria,septoria,0.7982,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1024.png,yellow_rust,yellow_rust,0.8078,True
+datasets/wheat/data/train/Healthy/healthy_772.png,healthy,healthy,0.7412,True
+datasets/wheat/data/train/Smut/smut_29.png,smut,blast,0.6875,False
+datasets/wheat/data/train/Aphid/aphid_658.png,aphid,aphid,0.8692,True
+datasets/wheat/data/train/Mildew/mildew_677.png,mildew,mildew,0.9224,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_6.png,common_root_rot,common_root_rot,0.9205,True
+datasets/wheat/data/train/Mite/mite_747.png,mite,mite,0.7989,True
+datasets/wheat/data/test/mildew_test/mildew_test_13.png,mildew,leaf_blight,0.6087,False
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_95.png,fusarium_head_blight,fusarium_head_blight,0.8579,True
+datasets/wheat/data/train/Black Rust/black_rust_438.png,black_rust,black_rust,0.8525,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_462.png,yellow_rust,yellow_rust,0.9639,True
+datasets/wheat/data/train/Stem fly/stem_fly_196.png,stem_fly,stem_fly,0.6283,True
+datasets/wheat/data/train/Mildew/mildew_745.png,mildew,mildew,0.8560,True
+datasets/wheat/data/train/Brown Rust/brown_rust_856.png,brown_rust,brown_rust,0.7778,True
+datasets/wheat/data/train/Aphid/aphid_735.png,aphid,aphid,0.7804,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_377.png,fusarium_head_blight,fusarium_head_blight,0.9457,True
+datasets/wheat/data/train/Aphid/aphid_845.png,aphid,tan_spot,0.4581,False
+datasets/wheat/data/train/Leaf Blight/leaf_blight_171.png,leaf_blight,stem_fly,0.2559,False
+datasets/wheat/data/train/Common Root Rot/common_root_rot_65.png,common_root_rot,common_root_rot,0.5831,True
+datasets/wheat/data/train/Black Rust/black_rust_507.png,black_rust,black_rust,0.9817,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_359.png,common_root_rot,common_root_rot,0.6324,True
+datasets/wheat/data/train/Aphid/aphid_445.png,aphid,aphid,0.7698,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_322.png,yellow_rust,yellow_rust,0.8968,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_295.png,common_root_rot,common_root_rot,0.9011,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_201.png,common_root_rot,common_root_rot,0.9144,True
+datasets/wheat/data/train/Healthy/healthy_324.png,healthy,healthy,0.4801,True
+datasets/wheat/data/train/Smut/smut_1110.png,smut,smut,0.9405,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_267.png,fusarium_head_blight,fusarium_head_blight,0.8710,True
+datasets/wheat/data/train/Mildew/mildew_215.png,mildew,mildew,0.4937,True
+datasets/wheat/data/train/Smut/smut_1007.png,smut,smut,0.9406,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_404.png,leaf_blight,leaf_blight,0.8492,True
+datasets/wheat/data/train/Tan spot/tan_spot_413.png,tan_spot,tan_spot,0.7967,True
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_11.png,fusarium_head_blight,fusarium_head_blight,0.8704,True
+datasets/wheat/data/train/Mildew/mildew_276.png,mildew,mildew,0.4413,True
+datasets/wheat/data/train/Healthy/healthy_35.png,healthy,healthy,0.4192,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_482.png,fusarium_head_blight,fusarium_head_blight,0.8993,True
+datasets/wheat/data/train/Brown Rust/brown_rust_914.png,brown_rust,brown_rust,0.8467,True
+datasets/wheat/data/train/Aphid/aphid_854.png,aphid,aphid,0.5377,True
+datasets/wheat/data/train/Mildew/mildew_1019.png,mildew,mildew,0.7910,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_406.png,fusarium_head_blight,fusarium_head_blight,0.7110,True
+datasets/wheat/data/train/Mite/mite_782.png,mite,mite,0.7750,True
+datasets/wheat/data/train/Black Rust/black_rust_220.png,black_rust,black_rust,0.7486,True
+datasets/wheat/data/train/Blast/blast_101.png,blast,blast,0.9101,True
+datasets/wheat/data/train/Blast/blast_335.png,blast,blast,0.8988,True
+datasets/wheat/data/train/Black Rust/black_rust_301.png,black_rust,black_rust,0.8749,True
+datasets/wheat/data/test/blast_test/blast_31.png,blast,blast,0.7119,True
+datasets/wheat/data/train/Brown Rust/brown_rust_760.png,brown_rust,brown_rust,0.5566,True
+datasets/wheat/data/train/Healthy/healthy_913.png,healthy,healthy,0.4360,True
+datasets/wheat/data/train/Mildew/mildew_307.png,mildew,black_rust,0.5046,False
+datasets/wheat/data/train/Blast/blast_60.png,blast,blast,0.8846,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_378.png,leaf_blight,leaf_blight,0.4898,True
+datasets/wheat/data/test/stem_fly_test/stem_fly_10.png,stem_fly,stem_fly,0.8561,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_501.png,yellow_rust,yellow_rust,0.7191,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_687.png,yellow_rust,yellow_rust,0.8790,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1138.png,brown_rust,leaf_blight,0.4332,False
+datasets/wheat/data/train/Leaf Blight/leaf_blight_596.png,leaf_blight,leaf_blight,0.9054,True
+datasets/wheat/data/train/Smut/smut_1106.png,smut,smut,0.6903,True
+datasets/wheat/data/train/Aphid/aphid_314.png,aphid,tan_spot,0.4730,False
+datasets/wheat/data/train/Mildew/mildew_1003.png,mildew,mildew,0.3635,True
+datasets/wheat/data/train/Blast/blast_554.png,blast,blast,0.8715,True
+datasets/wheat/data/train/Blast/blast_112.png,blast,blast,0.9614,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_559.png,leaf_blight,common_root_rot,0.6253,False
+datasets/wheat/data/test/aphid_test/aphid_54.png,aphid,stem_fly,0.8573,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_331.png,yellow_rust,yellow_rust,0.8222,True
+datasets/wheat/data/test/blast_test/blast_27.png,blast,blast,0.9536,True
+datasets/wheat/data/test/mildew_test/mildew_test_16.png,mildew,mildew,0.9513,True
+datasets/wheat/data/train/Aphid/aphid_110.png,aphid,aphid,0.8764,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_435.png,common_root_rot,leaf_blight,0.6536,False
+datasets/wheat/data/train/Tan spot/tan_spot_747.png,tan_spot,leaf_blight,0.5468,False
+datasets/wheat/data/train/Brown Rust/brown_rust_552.png,brown_rust,brown_rust,0.8803,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_319.png,yellow_rust,yellow_rust,0.8645,True
+datasets/wheat/data/train/Mildew/mildew_1048.png,mildew,blast,0.1966,False
+datasets/wheat/data/train/Smut/smut_340.png,smut,smut,0.9128,True
+datasets/wheat/data/train/Healthy/healthy_962.png,healthy,healthy,0.8647,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1068.png,brown_rust,brown_rust,0.6912,True
+datasets/wheat/data/train/Tan spot/tan_spot_440.png,tan_spot,black_rust,0.6322,False
+datasets/wheat/data/train/Healthy/healthy_109.png,healthy,aphid,0.4999,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_473.png,yellow_rust,yellow_rust,0.9644,True
+datasets/wheat/data/train/Mite/mite_452.png,mite,brown_rust,0.1509,False
+datasets/wheat/data/train/Aphid/aphid_360.png,aphid,aphid,0.9440,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_747.png,yellow_rust,yellow_rust,0.8812,True
+datasets/wheat/data/train/Black Rust/black_rust_236.png,black_rust,aphid,0.2703,False
+datasets/wheat/data/train/Stem fly/stem_fly_144.png,stem_fly,stem_fly,0.9836,True
+datasets/wheat/data/train/Smut/smut_609.png,smut,smut,0.6247,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_806.png,yellow_rust,yellow_rust,0.6992,True
+datasets/wheat/data/train/Aphid/aphid_380.png,aphid,aphid,0.9784,True
+datasets/wheat/data/train/Mite/mite_759.png,mite,tan_spot,0.5804,False
+datasets/wheat/data/train/Mildew/mildew_1051.png,mildew,mildew,0.8803,True
+datasets/wheat/data/train/Tan spot/tan_spot_703.png,tan_spot,tan_spot,0.5720,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1143.png,brown_rust,brown_rust,0.4787,True
+datasets/wheat/data/train/Healthy/healthy_549.png,healthy,healthy,0.8357,True
+datasets/wheat/data/test/blast_test/blast_46.png,blast,blast,0.5272,True
+datasets/wheat/data/train/Tan spot/tan_spot_256.png,tan_spot,tan_spot,0.9744,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_704.png,yellow_rust,yellow_rust,0.7591,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_649.png,yellow_rust,yellow_rust,0.7306,True
+datasets/wheat/data/train/Healthy/healthy_302.png,healthy,healthy,0.6351,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_333.png,leaf_blight,tan_spot,0.6800,False
+datasets/wheat/data/test/stem_fly_test/stem_fly_18.png,stem_fly,stem_fly,0.6148,True
+datasets/wheat/data/train/Black Rust/black_rust_221.png,black_rust,black_rust,0.9586,True
+datasets/wheat/data/train/Brown Rust/brown_rust_54.png,brown_rust,brown_rust,0.8825,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_491.png,leaf_blight,leaf_blight,0.8955,True
+datasets/wheat/data/train/Mite/mite_666.png,mite,mite,0.8908,True
+datasets/wheat/data/train/Aphid/aphid_654.png,aphid,aphid,0.3668,True
+datasets/wheat/data/train/Smut/smut_328.png,smut,smut,0.7682,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_300.png,common_root_rot,common_root_rot,0.8136,True
+datasets/wheat/data/train/Mildew/mildew_218.png,mildew,septoria,0.9084,False
+datasets/wheat/data/train/Brown Rust/brown_rust_18.png,brown_rust,tan_spot,0.3370,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1130.png,yellow_rust,yellow_rust,0.8189,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_278.png,leaf_blight,common_root_rot,0.7830,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_302.png,yellow_rust,yellow_rust,0.7858,True
+datasets/wheat/data/train/Aphid/aphid_89.png,aphid,aphid,0.9700,True
+datasets/wheat/data/train/Mildew/mildew_897.png,mildew,mildew,0.8050,True
+datasets/wheat/data/train/Brown Rust/brown_rust_927.png,brown_rust,brown_rust,0.8225,True
+datasets/wheat/data/train/Blast/blast_151.png,blast,blast,0.8560,True
+datasets/wheat/data/train/Black Rust/black_rust_434.png,black_rust,black_rust,0.9293,True
+datasets/wheat/data/train/Brown Rust/brown_rust_30.png,brown_rust,brown_rust,0.8318,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1005.png,yellow_rust,yellow_rust,0.8530,True
+datasets/wheat/data/train/Brown Rust/brown_rust_415.png,brown_rust,brown_rust,0.8494,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_721.png,yellow_rust,yellow_rust,0.8060,True
+datasets/wheat/data/train/Blast/blast_138.png,blast,blast,0.5853,True
+datasets/wheat/data/train/Smut/smut_1201.png,smut,smut,0.8087,True
+datasets/wheat/data/train/Healthy/healthy_128.png,healthy,healthy,0.7689,True
+datasets/wheat/data/train/Mildew/mildew_999.png,mildew,mildew,0.6147,True
+datasets/wheat/data/train/Tan spot/tan_spot_458.png,tan_spot,leaf_blight,0.4174,False
+datasets/wheat/data/train/Mildew/mildew_1069.png,mildew,mildew,0.8927,True
+datasets/wheat/data/train/Healthy/healthy_836.png,healthy,healthy,0.8361,True
+datasets/wheat/data/train/Aphid/aphid_228.png,aphid,aphid,0.9069,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_595.png,fusarium_head_blight,fusarium_head_blight,0.8796,True
+datasets/wheat/data/test/common_root_rot_test/common_root_rot_158.png,common_root_rot,common_root_rot,0.9176,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_368.png,fusarium_head_blight,fusarium_head_blight,0.9040,True
+datasets/wheat/data/train/Mite/mite_474.png,mite,mite,0.7094,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1145.png,yellow_rust,yellow_rust,0.7876,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_415.png,yellow_rust,yellow_rust,0.6766,True
+datasets/wheat/data/train/Tan spot/tan_spot_480.png,tan_spot,tan_spot,0.9457,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_556.png,leaf_blight,leaf_blight,0.8650,True
+datasets/wheat/data/train/Mildew/mildew_17.png,mildew,mildew,0.6037,True
+datasets/wheat/data/train/Healthy/healthy_263.png,healthy,healthy,0.7658,True
+datasets/wheat/data/train/Tan spot/tan_spot_550.png,tan_spot,tan_spot,0.6074,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_125.png,leaf_blight,leaf_blight,0.7285,True
+datasets/wheat/data/train/Mildew/mildew_783.png,mildew,mildew,0.8899,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_161.png,yellow_rust,yellow_rust,0.7548,True
+datasets/wheat/data/train/Mildew/mildew_87.png,mildew,mildew,0.5963,True
+datasets/wheat/data/train/Aphid/aphid_317.png,aphid,aphid,0.7895,True
+datasets/wheat/data/train/Brown Rust/brown_rust_42.png,brown_rust,brown_rust,0.4367,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_90.png,yellow_rust,yellow_rust,0.8303,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_796.png,leaf_blight,leaf_blight,0.6245,True
+datasets/wheat/data/test/leaf_blight_test/leaf_blight_107.png,leaf_blight,leaf_blight,0.9659,True
+datasets/wheat/data/train/Black Rust/black_rust_218.png,black_rust,black_rust,0.6300,True
+datasets/wheat/data/train/Mildew/mildew_497.png,mildew,mildew,0.8280,True
+datasets/wheat/data/train/Smut/smut_39.png,smut,smut,0.9809,True
+datasets/wheat/data/train/Healthy/healthy_67.png,healthy,healthy,0.8265,True
+datasets/wheat/data/train/Brown Rust/brown_rust_974.png,brown_rust,brown_rust,0.7218,True
+datasets/wheat/data/train/Mildew/mildew_817.png,mildew,mildew,0.8927,True
+datasets/wheat/data/train/Smut/smut_1148.png,smut,smut,0.9262,True
+datasets/wheat/data/train/Blast/blast_438.png,blast,fusarium_head_blight,0.4639,False
+datasets/wheat/data/train/Black Rust/black_rust_259.png,black_rust,black_rust,0.9611,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1271.png,yellow_rust,yellow_rust,0.7232,True
+datasets/wheat/data/train/Brown Rust/brown_rust_539.png,brown_rust,brown_rust,0.7880,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_584.png,leaf_blight,leaf_blight,0.9397,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_10.png,yellow_rust,yellow_rust,0.7606,True
+datasets/wheat/data/train/Mildew/mildew_429.png,mildew,mildew,0.8288,True
+datasets/wheat/data/train/Tan spot/tan_spot_586.png,tan_spot,black_rust,0.4893,False
+datasets/wheat/data/train/Tan spot/tan_spot_597.png,tan_spot,tan_spot,0.5241,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_592.png,fusarium_head_blight,fusarium_head_blight,0.8013,True
+datasets/wheat/data/train/Mite/mite_365.png,mite,mite,0.8533,True
+datasets/wheat/data/train/Healthy/healthy_649.png,healthy,healthy,0.6594,True
+datasets/wheat/data/train/Aphid/aphid_102.png,aphid,black_rust,0.3331,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_370.png,yellow_rust,yellow_rust,0.7888,True
+datasets/wheat/data/train/Brown Rust/brown_rust_751.png,brown_rust,brown_rust,0.8187,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_162.png,leaf_blight,leaf_blight,0.7402,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_589.png,fusarium_head_blight,fusarium_head_blight,0.9528,True
+datasets/wheat/data/train/Brown Rust/brown_rust_315.png,brown_rust,brown_rust,0.9075,True
+datasets/wheat/data/train/Healthy/healthy_864.png,healthy,healthy,0.4744,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_15.png,leaf_blight,leaf_blight,0.9689,True
+datasets/wheat/data/train/Septoria/septoria_134.png,septoria,septoria,0.9766,True
+datasets/wheat/data/train/Mildew/mildew_37.png,mildew,mildew,0.8428,True
+datasets/wheat/data/train/Brown Rust/brown_rust_410.png,brown_rust,brown_rust,0.7679,True
+datasets/wheat/data/train/Smut/smut_1246.png,smut,smut,0.8169,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_362.png,common_root_rot,common_root_rot,0.9391,True
+datasets/wheat/data/train/Brown Rust/brown_rust_697.png,brown_rust,brown_rust,0.5335,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_42.png,leaf_blight,leaf_blight,0.8708,True
+datasets/wheat/data/train/Mildew/mildew_786.png,mildew,mildew,0.8608,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_290.png,yellow_rust,yellow_rust,0.8539,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1222.png,yellow_rust,yellow_rust,0.8652,True
+datasets/wheat/data/train/Septoria/septoria_196.png,septoria,septoria,0.9863,True
+datasets/wheat/data/train/Aphid/aphid_103.png,aphid,mite,0.6160,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_34.png,yellow_rust,yellow_rust,0.8425,True
+datasets/wheat/data/train/Tan spot/tan_spot_259.png,tan_spot,tan_spot,0.8763,True
+datasets/wheat/data/train/Mildew/mildew_178.png,mildew,mildew,0.4411,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_480.png,common_root_rot,common_root_rot,0.8251,True
+datasets/wheat/data/train/Smut/smut_1043.png,smut,smut,0.8687,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_290.png,leaf_blight,brown_rust,0.3936,False
+datasets/wheat/data/train/Mite/mite_742.png,mite,mite,0.9656,True
+datasets/wheat/data/train/Brown Rust/brown_rust_293.png,brown_rust,brown_rust,0.7750,True
+datasets/wheat/data/train/Black Rust/black_rust_459.png,black_rust,black_rust,0.9569,True
+datasets/wheat/data/train/Blast/blast_186.png,blast,blast,0.3102,True
+datasets/wheat/data/test/common_root_rot_test/common_root_rot_144.png,common_root_rot,common_root_rot,0.9874,True
+datasets/wheat/data/train/Tan spot/tan_spot_539.png,tan_spot,septoria,0.5778,False
+datasets/wheat/data/train/Healthy/healthy_304.png,healthy,healthy,0.9542,True
+datasets/wheat/data/train/Brown Rust/brown_rust_271.png,brown_rust,brown_rust,0.7995,True
+datasets/wheat/data/train/Blast/blast_118.png,blast,blast,0.9313,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_349.png,fusarium_head_blight,fusarium_head_blight,0.8799,True
+datasets/wheat/data/train/Brown Rust/brown_rust_889.png,brown_rust,brown_rust,0.7823,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_496.png,common_root_rot,tan_spot,0.4515,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_949.png,yellow_rust,yellow_rust,0.8226,True
+datasets/wheat/data/train/Mite/mite_112.png,mite,mite,0.9111,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_506.png,yellow_rust,yellow_rust,0.6918,True
+datasets/wheat/data/train/Healthy/healthy_255.png,healthy,healthy,0.8778,True
+datasets/wheat/data/train/Mite/mite_645.png,mite,mite,0.6251,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1277.png,yellow_rust,yellow_rust,0.5826,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_153.png,fusarium_head_blight,fusarium_head_blight,0.8911,True
+datasets/wheat/data/train/Mite/mite_363.png,mite,mite,0.9554,True
+datasets/wheat/data/train/Mildew/mildew_254.png,mildew,mildew,0.8086,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_61.png,fusarium_head_blight,fusarium_head_blight,0.8476,True
+datasets/wheat/data/train/Mite/mite_780.png,mite,mite,0.3720,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_370.png,common_root_rot,common_root_rot,0.8080,True
+datasets/wheat/data/train/Aphid/aphid_790.png,aphid,aphid,0.8326,True
+datasets/wheat/data/test/smut_test/smut_test_27.png,smut,smut,0.8435,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_253.png,fusarium_head_blight,fusarium_head_blight,0.7491,True
+datasets/wheat/data/train/Brown Rust/brown_rust_350.png,brown_rust,brown_rust,0.9215,True
+datasets/wheat/data/train/Healthy/healthy_380.png,healthy,mildew,0.8960,False
+datasets/wheat/data/train/Leaf Blight/leaf_blight_6.png,leaf_blight,leaf_blight,0.7839,True
+datasets/wheat/data/train/Healthy/healthy_232.png,healthy,healthy,0.8586,True
+datasets/wheat/data/train/Healthy/healthy_849.png,healthy,healthy,0.5552,True
+datasets/wheat/data/train/Healthy/healthy_4.png,healthy,healthy,0.8583,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_778.png,leaf_blight,brown_rust,0.7407,False
+datasets/wheat/data/train/Mildew/mildew_15.png,mildew,mildew,0.5358,True
+datasets/wheat/data/train/Black Rust/black_rust_289.png,black_rust,black_rust,0.8938,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_933.png,yellow_rust,yellow_rust,0.7338,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1064.png,brown_rust,brown_rust,0.6546,True
+datasets/wheat/data/train/Aphid/aphid_178.png,aphid,aphid,0.6668,True
+datasets/wheat/data/train/Septoria/septoria_1087.png,septoria,septoria,0.9920,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_24.png,leaf_blight,leaf_blight,0.9152,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1073.png,yellow_rust,yellow_rust,0.8751,True
+datasets/wheat/data/test/aphid_test/aphid_59.png,aphid,aphid,0.7040,True
+datasets/wheat/data/train/Healthy/healthy_877.png,healthy,healthy,0.9665,True
+datasets/wheat/data/train/Smut/smut_292.png,smut,smut,0.9707,True
+datasets/wheat/data/train/Brown Rust/brown_rust_569.png,brown_rust,brown_rust,0.9162,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_857.png,yellow_rust,yellow_rust,0.7058,True
+datasets/wheat/data/train/Brown Rust/brown_rust_398.png,brown_rust,brown_rust,0.6124,True
+datasets/wheat/data/train/Mildew/mildew_896.png,mildew,mildew,0.6351,True
+datasets/wheat/data/train/Tan spot/tan_spot_486.png,tan_spot,tan_spot,0.5918,True
+datasets/wheat/data/train/Blast/blast_223.png,blast,blast,0.9778,True
+datasets/wheat/data/train/Septoria/septoria_365.png,septoria,septoria,0.8190,True
+datasets/wheat/data/train/Mildew/mildew_216.png,mildew,mildew,0.4012,True
+datasets/wheat/data/train/Tan spot/tan_spot_215.png,tan_spot,mite,0.4327,False
+datasets/wheat/data/train/Blast/blast_194.png,blast,blast,0.7108,True
+datasets/wheat/data/train/Mite/mite_92.png,mite,mite,0.8772,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_392.png,fusarium_head_blight,fusarium_head_blight,0.8564,True
+datasets/wheat/data/train/Blast/blast_351.png,blast,blast,0.9078,True
+datasets/wheat/data/train/Smut/smut_1189.png,smut,smut,0.9494,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_511.png,yellow_rust,yellow_rust,0.8163,True
+datasets/wheat/data/train/Aphid/aphid_861.png,aphid,aphid,0.7512,True
+datasets/wheat/data/train/Healthy/healthy_600.png,healthy,healthy,0.8741,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_268.png,yellow_rust,brown_rust,0.4550,False
+datasets/wheat/data/train/Mildew/mildew_889.png,mildew,mildew,0.3724,True
+datasets/wheat/data/train/Mildew/mildew_902.png,mildew,mildew,0.7044,True
+datasets/wheat/data/train/Healthy/healthy_591.png,healthy,healthy,0.4069,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_495.png,leaf_blight,leaf_blight,0.4230,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_599.png,common_root_rot,black_rust,0.7384,False
+datasets/wheat/data/train/Blast/blast_618.png,blast,blast,0.9782,True
+datasets/wheat/data/train/Brown Rust/brown_rust_104.png,brown_rust,brown_rust,0.8539,True
+datasets/wheat/data/train/Brown Rust/brown_rust_580.png,brown_rust,brown_rust,0.8521,True
+datasets/wheat/data/train/Brown Rust/brown_rust_771.png,brown_rust,brown_rust,0.6054,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_239.png,fusarium_head_blight,fusarium_head_blight,0.9308,True
+datasets/wheat/data/train/Brown Rust/brown_rust_457.png,brown_rust,brown_rust,0.3531,True
+datasets/wheat/data/train/Mildew/mildew_814.png,mildew,mildew,0.7764,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_76.png,yellow_rust,yellow_rust,0.8486,True
+datasets/wheat/data/train/Blast/blast_258.png,blast,fusarium_head_blight,0.7600,False
+datasets/wheat/data/train/Healthy/healthy_440.png,healthy,healthy,0.8982,True
+datasets/wheat/data/train/Mite/mite_444.png,mite,mite,0.5658,True
+datasets/wheat/data/train/Mildew/mildew_246.png,mildew,mildew,0.6389,True
+datasets/wheat/data/train/Healthy/healthy_560.png,healthy,healthy,0.7939,True
+datasets/wheat/data/train/Brown Rust/brown_rust_51.png,brown_rust,brown_rust,0.8886,True
+datasets/wheat/data/train/Healthy/healthy_312.png,healthy,healthy,0.8775,True
+datasets/wheat/data/train/Tan spot/tan_spot_604.png,tan_spot,leaf_blight,0.4266,False
+datasets/wheat/data/train/Blast/blast_483.png,blast,blast,0.4450,True
+datasets/wheat/data/test/common_root_rot_test/common_root_rot_140.png,common_root_rot,common_root_rot,0.5027,True
+datasets/wheat/data/train/Blast/blast_81.png,blast,blast,0.9542,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_455.png,leaf_blight,leaf_blight,0.7083,True
+datasets/wheat/data/train/Tan spot/tan_spot_392.png,tan_spot,leaf_blight,0.8652,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_561.png,yellow_rust,yellow_rust,0.7303,True
+datasets/wheat/data/train/Tan spot/tan_spot_418.png,tan_spot,tan_spot,0.9528,True
+datasets/wheat/data/train/Healthy/healthy_677.png,healthy,healthy,0.7281,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_197.png,common_root_rot,common_root_rot,0.9662,True
+datasets/wheat/data/train/Aphid/aphid_720.png,aphid,aphid,0.3957,True
+datasets/wheat/data/train/Blast/blast_85.png,blast,blast,0.9275,True
+datasets/wheat/data/train/Mite/mite_410.png,mite,mite,0.9481,True
+datasets/wheat/data/train/Mite/mite_374.png,mite,mite,0.5926,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_349.png,common_root_rot,common_root_rot,0.9654,True
+datasets/wheat/data/train/Healthy/healthy_410.png,healthy,healthy,0.8069,True
+datasets/wheat/data/train/Healthy/healthy_399.png,healthy,healthy,0.8589,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_799.png,yellow_rust,yellow_rust,0.8755,True
+datasets/wheat/data/train/Tan spot/tan_spot_511.png,tan_spot,leaf_blight,0.4012,False
+datasets/wheat/data/train/Brown Rust/brown_rust_1262.png,brown_rust,brown_rust,0.7344,True
+datasets/wheat/data/train/Healthy/healthy_226.png,healthy,healthy,0.7331,True
+datasets/wheat/data/train/Septoria/septoria_1110.png,septoria,septoria,0.9307,True
+datasets/wheat/data/train/Mite/mite_493.png,mite,mite,0.6337,True
+datasets/wheat/data/train/Mite/mite_283.png,mite,mite,0.1856,True
+datasets/wheat/data/train/Blast/blast_419.png,blast,blast,0.8584,True
+datasets/wheat/data/train/Smut/smut_614.png,smut,smut,0.5073,True
+datasets/wheat/data/train/Mildew/mildew_194.png,mildew,mildew,0.8375,True
+datasets/wheat/data/train/Mite/mite_710.png,mite,mite,0.9055,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_194.png,yellow_rust,yellow_rust,0.7753,True
+datasets/wheat/data/train/Healthy/healthy_974.png,healthy,healthy,0.5509,True
+datasets/wheat/data/train/Mildew/mildew_602.png,mildew,mildew,0.8653,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_588.png,fusarium_head_blight,fusarium_head_blight,0.8943,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_423.png,leaf_blight,leaf_blight,0.8430,True
+datasets/wheat/data/train/Mildew/mildew_1020.png,mildew,mildew,0.8353,True
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_25.png,fusarium_head_blight,fusarium_head_blight,0.6464,True
+datasets/wheat/data/train/Healthy/healthy_985.png,healthy,healthy,0.7917,True
+datasets/wheat/data/train/Black Rust/black_rust_279.png,black_rust,black_rust,0.9666,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_407.png,common_root_rot,common_root_rot,0.8138,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_236.png,fusarium_head_blight,fusarium_head_blight,0.8950,True
+datasets/wheat/data/train/Mildew/mildew_922.png,mildew,mildew,0.8135,True
+datasets/wheat/data/train/Mildew/mildew_187.png,mildew,mildew,0.9140,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_601.png,common_root_rot,tan_spot,0.6299,False
+datasets/wheat/data/train/Tan spot/tan_spot_660.png,tan_spot,tan_spot,0.8145,True
+datasets/wheat/data/train/Smut/smut_1217.png,smut,smut,0.7821,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_908.png,yellow_rust,yellow_rust,0.8363,True
+datasets/wheat/data/train/Aphid/aphid_694.png,aphid,leaf_blight,0.4522,False
+datasets/wheat/data/train/Healthy/healthy_650.png,healthy,healthy,0.6624,True
+datasets/wheat/data/train/Blast/blast_160.png,blast,blast,0.9032,True
+datasets/wheat/data/train/Mildew/mildew_241.png,mildew,mildew,0.6114,True
+datasets/wheat/data/train/Mite/mite_384.png,mite,common_root_rot,0.4067,False
+datasets/wheat/data/train/Common Root Rot/common_root_rot_80.png,common_root_rot,common_root_rot,0.5213,True
+datasets/wheat/data/train/Brown Rust/brown_rust_660.png,brown_rust,brown_rust,0.6260,True
+datasets/wheat/data/train/Mite/mite_540.png,mite,mite,0.9605,True
+datasets/wheat/data/test/stem_fly_test/stem_fly_19.png,stem_fly,stem_fly,0.9847,True
+datasets/wheat/data/train/Smut/smut_360.png,smut,blast,0.8281,False
+datasets/wheat/data/train/Blast/blast_222.png,blast,blast,0.9590,True
+datasets/wheat/data/train/Brown Rust/brown_rust_511.png,brown_rust,brown_rust,0.9025,True
+datasets/wheat/data/train/Smut/smut_60.png,smut,leaf_blight,0.7200,False
+datasets/wheat/data/train/Mite/mite_682.png,mite,mite,0.6623,True
+datasets/wheat/data/test/stem_fly_test/stem_fly_43.png,stem_fly,stem_fly,0.9950,True
+datasets/wheat/data/train/Tan spot/tan_spot_542.png,tan_spot,tan_spot,0.3333,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_389.png,fusarium_head_blight,blast,0.4541,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_675.png,yellow_rust,yellow_rust,0.6948,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_861.png,yellow_rust,yellow_rust,0.6777,True
+datasets/wheat/data/train/Healthy/healthy_909.png,healthy,healthy,0.8348,True
+datasets/wheat/data/train/Tan spot/tan_spot_632.png,tan_spot,leaf_blight,0.4944,False
+datasets/wheat/data/train/Brown Rust/brown_rust_525.png,brown_rust,brown_rust,0.8578,True
+datasets/wheat/data/train/Mildew/mildew_693.png,mildew,mildew,0.7934,True
+datasets/wheat/data/train/Brown Rust/brown_rust_564.png,brown_rust,brown_rust,0.8047,True
+datasets/wheat/data/train/Stem fly/stem_fly_117.png,stem_fly,stem_fly,0.4657,True
+datasets/wheat/data/train/Tan spot/tan_spot_67.png,tan_spot,tan_spot,0.9421,True
+datasets/wheat/data/train/Mite/mite_327.png,mite,mite,0.7566,True
+datasets/wheat/data/train/Mite/mite_462.png,mite,mite,0.3020,True
+datasets/wheat/data/train/Healthy/healthy_713.png,healthy,healthy,0.9165,True
+datasets/wheat/data/train/Tan spot/tan_spot_644.png,tan_spot,blast,0.5785,False
+datasets/wheat/data/train/Mite/mite_723.png,mite,mite,0.8743,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1213.png,brown_rust,tan_spot,0.4393,False
+datasets/wheat/data/train/Smut/smut_1185.png,smut,smut,0.8504,True
+datasets/wheat/data/train/Stem fly/stem_fly_112.png,stem_fly,stem_fly,0.8779,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_490.png,yellow_rust,yellow_rust,0.8907,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_378.png,fusarium_head_blight,fusarium_head_blight,0.9276,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_982.png,yellow_rust,yellow_rust,0.7467,True
+datasets/wheat/data/train/Mildew/mildew_752.png,mildew,mildew,0.8708,True
+datasets/wheat/data/train/Tan spot/tan_spot_649.png,tan_spot,tan_spot,0.9733,True
+datasets/wheat/data/train/Healthy/healthy_58.png,healthy,healthy,0.7304,True
+datasets/wheat/data/train/Aphid/aphid_606.png,aphid,aphid,0.9395,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_986.png,yellow_rust,yellow_rust,0.9241,True
+datasets/wheat/data/train/Septoria/septoria_1109.png,septoria,septoria,0.9711,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1282.png,yellow_rust,yellow_rust,0.7411,True
+datasets/wheat/data/train/Mildew/mildew_570.png,mildew,mildew,0.8205,True
+datasets/wheat/data/train/Healthy/healthy_801.png,healthy,healthy,0.8608,True
+datasets/wheat/data/train/Blast/blast_329.png,blast,blast,0.9010,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_853.png,yellow_rust,yellow_rust,0.8494,True
+datasets/wheat/data/train/Tan spot/tan_spot_352.png,tan_spot,tan_spot,0.9324,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_3.png,fusarium_head_blight,fusarium_head_blight,0.8722,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_108.png,yellow_rust,healthy,0.4160,False
+datasets/wheat/data/train/Aphid/aphid_199.png,aphid,aphid,0.9489,True
+datasets/wheat/data/train/Mite/mite_197.png,mite,mite,0.9549,True
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_31.png,fusarium_head_blight,smut,0.2830,False
+datasets/wheat/data/train/Tan spot/tan_spot_326.png,tan_spot,mildew,0.7177,False
+datasets/wheat/data/train/Aphid/aphid_218.png,aphid,stem_fly,0.5164,False
+datasets/wheat/data/train/Healthy/healthy_668.png,healthy,healthy,0.6273,True
+datasets/wheat/data/train/Smut/smut_290.png,smut,smut,0.9843,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1272.png,yellow_rust,yellow_rust,0.6950,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_717.png,yellow_rust,yellow_rust,0.7926,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_515.png,yellow_rust,yellow_rust,0.7403,True
+datasets/wheat/data/train/Aphid/aphid_207.png,aphid,aphid,0.5070,True
+datasets/wheat/data/train/Mite/mite_617.png,mite,mite,0.8426,True
+datasets/wheat/data/train/Healthy/healthy_76.png,healthy,healthy,0.8934,True
+datasets/wheat/data/test/brown_rust_test/brown_rust_test_3.png,brown_rust,brown_rust,0.6367,True
+datasets/wheat/data/train/Aphid/aphid_741.png,aphid,aphid,0.5591,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_641.png,yellow_rust,yellow_rust,0.7942,True
+datasets/wheat/data/train/Aphid/aphid_300.png,aphid,aphid,0.6468,True
+datasets/wheat/data/train/Mite/mite_584.png,mite,mite,0.4820,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_257.png,fusarium_head_blight,fusarium_head_blight,0.8364,True
+datasets/wheat/data/train/Brown Rust/brown_rust_71.png,brown_rust,brown_rust,0.4782,True
+datasets/wheat/data/test/blast_test/blast_13.png,blast,blast,0.4382,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_391.png,fusarium_head_blight,fusarium_head_blight,0.9215,True
+datasets/wheat/data/train/Healthy/healthy_426.png,healthy,healthy,0.6839,True
+datasets/wheat/data/train/Healthy/healthy_948.png,healthy,healthy,0.5951,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_140.png,yellow_rust,yellow_rust,0.8620,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_343.png,fusarium_head_blight,fusarium_head_blight,0.3677,True
+datasets/wheat/data/train/Mildew/mildew_126.png,mildew,mildew,0.5596,True
+datasets/wheat/data/train/Mite/mite_143.png,mite,mite,0.4911,True
+datasets/wheat/data/train/Healthy/healthy_205.png,healthy,yellow_rust,0.3921,False
+datasets/wheat/data/test/yellow_rust_test/yellow_rust_test_14.png,yellow_rust,yellow_rust,0.8150,True
+datasets/wheat/data/train/Aphid/aphid_251.png,aphid,aphid,0.9728,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_659.png,yellow_rust,yellow_rust,0.6236,True
+datasets/wheat/data/train/Tan spot/tan_spot_745.png,tan_spot,tan_spot,0.8020,True
+datasets/wheat/data/train/Healthy/healthy_71.png,healthy,healthy,0.8565,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_313.png,yellow_rust,yellow_rust,0.5031,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_259.png,common_root_rot,common_root_rot,0.9194,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_117.png,yellow_rust,yellow_rust,0.8182,True
+datasets/wheat/data/train/Black Rust/black_rust_216.png,black_rust,black_rust,0.9861,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_591.png,yellow_rust,yellow_rust,0.8051,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_539.png,yellow_rust,yellow_rust,0.8534,True
+datasets/wheat/data/train/Blast/blast_587.png,blast,blast,0.9631,True
+datasets/wheat/data/test/black_rust_test/black_rust_34.png,black_rust,brown_rust,0.8999,False
+datasets/wheat/data/train/Aphid/aphid_484.png,aphid,aphid,0.8583,True
+datasets/wheat/data/train/Mite/mite_2.png,mite,mite,0.6585,True
+datasets/wheat/data/train/Aphid/aphid_495.png,aphid,mite,0.9653,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1041.png,yellow_rust,yellow_rust,0.8260,True
+datasets/wheat/data/train/Aphid/aphid_832.png,aphid,smut,0.4000,False
+datasets/wheat/data/train/Blast/blast_294.png,blast,common_root_rot,0.2934,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1083.png,yellow_rust,yellow_rust,0.8316,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_240.png,leaf_blight,aphid,0.8888,False
+datasets/wheat/data/train/Black Rust/black_rust_324.png,black_rust,black_rust,0.7710,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_189.png,yellow_rust,yellow_rust,0.7153,True
+datasets/wheat/data/train/Healthy/healthy_113.png,healthy,healthy,0.8165,True
+datasets/wheat/data/train/Mildew/mildew_325.png,mildew,mildew,0.9866,True
+datasets/wheat/data/test/mildew_test/mildew_test_26.png,mildew,mildew,0.5921,True
+datasets/wheat/data/test/blast_test/blast_37.png,blast,blast,0.9541,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_253.png,leaf_blight,mildew,0.4158,False
+datasets/wheat/data/train/Tan spot/tan_spot_118.png,tan_spot,tan_spot,0.9209,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1214.png,yellow_rust,yellow_rust,0.7322,True
+datasets/wheat/data/train/Healthy/healthy_794.png,healthy,aphid,0.3469,False
+datasets/wheat/data/train/Tan spot/tan_spot_85.png,tan_spot,leaf_blight,0.6153,False
+datasets/wheat/data/train/Common Root Rot/common_root_rot_447.png,common_root_rot,tan_spot,0.5903,False
+datasets/wheat/data/train/Mite/mite_81.png,mite,mite,0.4178,True
+datasets/wheat/data/test/aphid_test/aphid_38.png,aphid,aphid,0.8347,True
+datasets/wheat/data/train/Tan spot/tan_spot_317.png,tan_spot,tan_spot,0.3551,True
+datasets/wheat/data/train/Brown Rust/brown_rust_885.png,brown_rust,brown_rust,0.9107,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1226.png,yellow_rust,yellow_rust,0.9202,True
+datasets/wheat/data/train/Brown Rust/brown_rust_278.png,brown_rust,brown_rust,0.8356,True
+datasets/wheat/data/train/Brown Rust/brown_rust_613.png,brown_rust,brown_rust,0.7162,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_507.png,leaf_blight,leaf_blight,0.9353,True
+datasets/wheat/data/train/Black Rust/black_rust_204.png,black_rust,black_rust,0.8266,True
+datasets/wheat/data/train/Aphid/aphid_111.png,aphid,aphid,0.9406,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_829.png,yellow_rust,yellow_rust,0.7773,True
+datasets/wheat/data/train/Healthy/healthy_105.png,healthy,healthy,0.7541,True
+datasets/wheat/data/train/Aphid/aphid_613.png,aphid,aphid,0.9619,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_249.png,common_root_rot,common_root_rot,0.9487,True
+datasets/wheat/data/train/Aphid/aphid_299.png,aphid,blast,0.7044,False
+datasets/wheat/data/train/Aphid/aphid_867.png,aphid,aphid,0.9656,True
+datasets/wheat/data/train/Brown Rust/brown_rust_435.png,brown_rust,brown_rust,0.8376,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1289.png,yellow_rust,yellow_rust,0.8539,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1227.png,yellow_rust,yellow_rust,0.8164,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_2.png,fusarium_head_blight,fusarium_head_blight,0.8656,True
+datasets/wheat/data/train/Brown Rust/brown_rust_888.png,brown_rust,brown_rust,0.7961,True
+datasets/wheat/data/train/Aphid/aphid_454.png,aphid,aphid,0.9007,True
+datasets/wheat/data/train/Mite/mite_755.png,mite,mite,0.5281,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_725.png,yellow_rust,yellow_rust,0.8625,True
+datasets/wheat/data/train/Brown Rust/brown_rust_80.png,brown_rust,brown_rust,0.7475,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_17.png,fusarium_head_blight,fusarium_head_blight,0.8892,True
+datasets/wheat/data/train/Black Rust/black_rust_228.png,black_rust,black_rust,0.5873,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_186.png,yellow_rust,yellow_rust,0.7380,True
+datasets/wheat/data/train/Mildew/mildew_314.png,mildew,mildew,0.5489,True
+datasets/wheat/data/train/Mildew/mildew_718.png,mildew,mildew,0.3951,True
+datasets/wheat/data/train/Aphid/aphid_536.png,aphid,aphid,0.3692,True
+datasets/wheat/data/train/Tan spot/tan_spot_205.png,tan_spot,leaf_blight,0.7036,False
+datasets/wheat/data/train/Septoria/septoria_1098.png,septoria,septoria,0.9596,True
+datasets/wheat/data/train/Healthy/healthy_897.png,healthy,healthy,0.4695,True
+datasets/wheat/data/train/Mite/mite_71.png,mite,mite,0.9226,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_619.png,yellow_rust,yellow_rust,0.8703,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_282.png,yellow_rust,yellow_rust,0.3309,True
+datasets/wheat/data/train/Mildew/mildew_686.png,mildew,mildew,0.8595,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_195.png,common_root_rot,common_root_rot,0.4152,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_414.png,yellow_rust,yellow_rust,0.7727,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_23.png,leaf_blight,common_root_rot,0.3973,False
+datasets/wheat/data/train/Tan spot/tan_spot_287.png,tan_spot,tan_spot,0.8841,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_507.png,fusarium_head_blight,fusarium_head_blight,0.9344,True
+datasets/wheat/data/train/Healthy/healthy_537.png,healthy,healthy,0.4989,True
+datasets/wheat/data/train/Aphid/aphid_244.png,aphid,aphid,0.8491,True
+datasets/wheat/data/train/Mildew/mildew_886.png,mildew,mildew,0.9737,True
+datasets/wheat/data/train/Tan spot/tan_spot_75.png,tan_spot,tan_spot,0.5679,True
+datasets/wheat/data/train/Tan spot/tan_spot_114.png,tan_spot,tan_spot,0.6165,True
+datasets/wheat/data/train/Brown Rust/brown_rust_91.png,brown_rust,brown_rust,0.6220,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_453.png,leaf_blight,leaf_blight,0.5275,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_193.png,leaf_blight,leaf_blight,0.9851,True
+datasets/wheat/data/train/Brown Rust/brown_rust_709.png,brown_rust,brown_rust,0.8826,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_163.png,fusarium_head_blight,fusarium_head_blight,0.8919,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_0.png,common_root_rot,smut,0.2219,False
+datasets/wheat/data/train/Mildew/mildew_559.png,mildew,mildew,0.9046,True
+datasets/wheat/data/train/Smut/smut_284.png,smut,smut,0.9908,True
+datasets/wheat/data/train/Mite/mite_249.png,mite,tan_spot,0.2730,False
+datasets/wheat/data/test/healthy_test/healthy_test_38.png,healthy,healthy,0.7734,True
+datasets/wheat/data/train/Healthy/healthy_527.png,healthy,healthy,0.3790,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_311.png,common_root_rot,mite,0.5427,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_74.png,yellow_rust,yellow_rust,0.8654,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_526.png,yellow_rust,yellow_rust,0.7648,True
+datasets/wheat/data/train/Healthy/healthy_822.png,healthy,healthy,0.5766,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1275.png,yellow_rust,yellow_rust,0.6946,True
+datasets/wheat/data/train/Aphid/aphid_302.png,aphid,aphid,0.6018,True
+datasets/wheat/data/test/healthy_test/healthy_test_29.png,healthy,healthy,0.9054,True
+datasets/wheat/data/train/Brown Rust/brown_rust_535.png,brown_rust,brown_rust,0.6217,True
+datasets/wheat/data/train/Tan spot/tan_spot_231.png,tan_spot,common_root_rot,0.4551,False
+datasets/wheat/data/train/Leaf Blight/leaf_blight_145.png,leaf_blight,leaf_blight,0.8026,True
+datasets/wheat/data/train/Blast/blast_637.png,blast,blast,0.9191,True
+datasets/wheat/data/train/Brown Rust/brown_rust_946.png,brown_rust,brown_rust,0.7478,True
+datasets/wheat/data/train/Mildew/mildew_376.png,mildew,mildew,0.7314,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_9.png,leaf_blight,leaf_blight,0.9368,True
+datasets/wheat/data/train/Aphid/aphid_468.png,aphid,aphid,0.9156,True
+datasets/wheat/data/test/common_root_rot_test/common_root_rot_136.png,common_root_rot,common_root_rot,0.7929,True
+datasets/wheat/data/train/Healthy/healthy_490.png,healthy,aphid,0.3142,False
+datasets/wheat/data/train/Mite/mite_466.png,mite,mite,0.8782,True
+datasets/wheat/data/train/Aphid/aphid_788.png,aphid,aphid,0.7460,True
+datasets/wheat/data/train/Healthy/healthy_215.png,healthy,healthy,0.8113,True
+datasets/wheat/data/train/Healthy/healthy_657.png,healthy,healthy,0.6961,True
+datasets/wheat/data/train/Brown Rust/brown_rust_531.png,brown_rust,brown_rust,0.6111,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_258.png,yellow_rust,yellow_rust,0.6829,True
+datasets/wheat/data/train/Mildew/mildew_210.png,mildew,mildew,0.9290,True
+datasets/wheat/data/train/Smut/smut_1042.png,smut,smut,0.9865,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_57.png,fusarium_head_blight,fusarium_head_blight,0.9432,True
+datasets/wheat/data/train/Mildew/mildew_173.png,mildew,mildew,0.8140,True
+datasets/wheat/data/test/mildew_test/mildew_test_17.png,mildew,mildew,0.4392,True
+datasets/wheat/data/train/Smut/smut_1026.png,smut,black_rust,0.4701,False
+datasets/wheat/data/test/leaf_blight_test/leaf_blight_79.png,leaf_blight,leaf_blight,0.7571,True
+datasets/wheat/data/test/mildew_test/mildew_test_5.png,mildew,yellow_rust,0.4242,False
+datasets/wheat/data/train/Common Root Rot/common_root_rot_107.png,common_root_rot,common_root_rot,0.4308,True
+datasets/wheat/data/train/Mildew/mildew_284.png,mildew,mildew,0.8337,True
+datasets/wheat/data/train/Tan spot/tan_spot_7.png,tan_spot,tan_spot,0.6961,True
+datasets/wheat/data/train/Mildew/mildew_77.png,mildew,mildew,0.8695,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_236.png,yellow_rust,yellow_rust,0.7277,True
+datasets/wheat/data/train/Aphid/aphid_429.png,aphid,aphid,0.9557,True
+datasets/wheat/data/train/Mildew/mildew_928.png,mildew,mildew,0.8767,True
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_49.png,fusarium_head_blight,fusarium_head_blight,0.4067,True
+datasets/wheat/data/train/Black Rust/black_rust_303.png,black_rust,black_rust,0.4878,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_291.png,fusarium_head_blight,fusarium_head_blight,0.8067,True
+datasets/wheat/data/train/Healthy/healthy_327.png,healthy,healthy,0.5807,True
+datasets/wheat/data/train/Blast/blast_623.png,blast,blast,0.8272,True
+datasets/wheat/data/train/Black Rust/black_rust_299.png,black_rust,black_rust,0.8918,True
+datasets/wheat/data/train/Mildew/mildew_618.png,mildew,black_rust,0.9378,False
+datasets/wheat/data/train/Aphid/aphid_432.png,aphid,aphid,0.3973,True
+datasets/wheat/data/train/Smut/smut_331.png,smut,smut,0.9227,True
+datasets/wheat/data/train/Tan spot/tan_spot_614.png,tan_spot,brown_rust,0.5408,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_720.png,yellow_rust,yellow_rust,0.8625,True
+datasets/wheat/data/train/Mite/mite_150.png,mite,mite,0.8079,True
+datasets/wheat/data/train/Tan spot/tan_spot_605.png,tan_spot,mildew,0.4762,False
+datasets/wheat/data/train/Smut/smut_512.png,smut,smut,0.5957,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_721.png,leaf_blight,smut,0.8756,False
+datasets/wheat/data/train/Smut/smut_102.png,smut,smut,0.8019,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_96.png,common_root_rot,mite,0.4109,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_613.png,yellow_rust,yellow_rust,0.8747,True
+datasets/wheat/data/test/mite_test/mite_66.png,mite,mite,0.9371,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_204.png,yellow_rust,yellow_rust,0.8044,True
+datasets/wheat/data/train/Brown Rust/brown_rust_684.png,brown_rust,brown_rust,0.8989,True
+datasets/wheat/data/train/Brown Rust/brown_rust_766.png,brown_rust,brown_rust,0.6645,True
+datasets/wheat/data/train/Brown Rust/brown_rust_195.png,brown_rust,brown_rust,0.6638,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_874.png,yellow_rust,yellow_rust,0.8967,True
+datasets/wheat/data/train/Tan spot/tan_spot_503.png,tan_spot,tan_spot,0.6497,True
+datasets/wheat/data/test/blast_test/blast_45.png,blast,fusarium_head_blight,0.4831,False
+datasets/wheat/data/train/Blast/blast_480.png,blast,blast,0.7370,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_710.png,yellow_rust,yellow_rust,0.6924,True
+datasets/wheat/data/test/tan_spot_test/tan_spot_28.png,tan_spot,tan_spot,0.6999,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_320.png,common_root_rot,common_root_rot,0.9144,True
+datasets/wheat/data/train/Septoria/septoria_166.png,septoria,septoria,0.6242,True
+datasets/wheat/data/train/Mildew/mildew_864.png,mildew,mildew,0.8480,True
+datasets/wheat/data/test/septoria_test/septoria_38.png,septoria,septoria,0.9781,True
+datasets/wheat/data/train/Healthy/healthy_683.png,healthy,healthy,0.8255,True
+datasets/wheat/data/train/Blast/blast_312.png,blast,blast,0.7680,True
+datasets/wheat/data/train/Aphid/aphid_378.png,aphid,aphid,0.6084,True
+datasets/wheat/data/train/Healthy/healthy_615.png,healthy,healthy,0.9138,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_824.png,yellow_rust,yellow_rust,0.8614,True
+datasets/wheat/data/train/Mildew/mildew_562.png,mildew,mildew,0.8964,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_308.png,leaf_blight,leaf_blight,0.4764,True
+datasets/wheat/data/train/Black Rust/black_rust_379.png,black_rust,black_rust,0.8053,True
+datasets/wheat/data/train/Healthy/healthy_325.png,healthy,healthy,0.8655,True
+datasets/wheat/data/train/Tan spot/tan_spot_381.png,tan_spot,smut,0.5229,False
+datasets/wheat/data/train/Mite/mite_157.png,mite,mite,0.9202,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_86.png,fusarium_head_blight,fusarium_head_blight,0.9628,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_271.png,yellow_rust,yellow_rust,0.8143,True
+datasets/wheat/data/train/Aphid/aphid_122.png,aphid,aphid,0.6174,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_938.png,yellow_rust,yellow_rust,0.9107,True
+datasets/wheat/data/train/Mildew/mildew_519.png,mildew,mildew,0.8329,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_552.png,common_root_rot,common_root_rot,0.8937,True
+datasets/wheat/data/train/Mildew/mildew_844.png,mildew,mildew,0.8378,True
+datasets/wheat/data/train/Aphid/aphid_603.png,aphid,aphid,0.9922,True
+datasets/wheat/data/train/Aphid/aphid_436.png,aphid,aphid,0.5553,True
+datasets/wheat/data/train/Aphid/aphid_794.png,aphid,common_root_rot,0.2794,False
+datasets/wheat/data/train/Tan spot/tan_spot_128.png,tan_spot,aphid,0.4263,False
+datasets/wheat/data/train/Brown Rust/brown_rust_628.png,brown_rust,brown_rust,0.4796,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_576.png,yellow_rust,yellow_rust,0.7661,True
+datasets/wheat/data/test/healthy_test/healthy_test_36.png,healthy,yellow_rust,0.5562,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_753.png,yellow_rust,yellow_rust,0.8355,True
+datasets/wheat/data/train/Smut/smut_54.png,smut,smut,0.9315,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_312.png,common_root_rot,common_root_rot,0.7973,True
+datasets/wheat/data/train/Mildew/mildew_410.png,mildew,mildew,0.8534,True
+datasets/wheat/data/train/Brown Rust/brown_rust_534.png,brown_rust,brown_rust,0.9051,True
+datasets/wheat/data/train/Mite/mite_766.png,mite,mite,0.9780,True
+datasets/wheat/data/train/Tan spot/tan_spot_638.png,tan_spot,tan_spot,0.9101,True
+datasets/wheat/data/train/Septoria/septoria_141.png,septoria,septoria,0.9918,True
+datasets/wheat/data/train/Tan spot/tan_spot_361.png,tan_spot,tan_spot,0.2914,True
+datasets/wheat/data/train/Black Rust/black_rust_291.png,black_rust,brown_rust,0.7598,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_796.png,yellow_rust,yellow_rust,0.8109,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_805.png,yellow_rust,yellow_rust,0.8004,True
+datasets/wheat/data/train/Brown Rust/brown_rust_874.png,brown_rust,brown_rust,0.8590,True
+datasets/wheat/data/train/Stem fly/stem_fly_141.png,stem_fly,stem_fly,0.9799,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_362.png,yellow_rust,yellow_rust,0.9188,True
+datasets/wheat/data/train/Smut/smut_1067.png,smut,smut,0.9325,True
+datasets/wheat/data/train/Smut/smut_317.png,smut,smut,0.5892,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_338.png,yellow_rust,yellow_rust,0.8954,True
+datasets/wheat/data/train/Mite/mite_270.png,mite,mite,0.7966,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1020.png,yellow_rust,yellow_rust,0.6926,True
+datasets/wheat/data/train/Healthy/healthy_252.png,healthy,healthy,0.3182,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1040.png,yellow_rust,yellow_rust,0.7469,True
+datasets/wheat/data/train/Stem fly/stem_fly_164.png,stem_fly,stem_fly,0.9752,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_695.png,leaf_blight,leaf_blight,0.9618,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_416.png,fusarium_head_blight,fusarium_head_blight,0.9133,True
+datasets/wheat/data/train/Healthy/healthy_574.png,healthy,healthy,0.6571,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_303.png,common_root_rot,common_root_rot,0.9162,True
+datasets/wheat/data/train/Smut/smut_1301.png,smut,smut,0.8960,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_148.png,fusarium_head_blight,fusarium_head_blight,0.8701,True
+datasets/wheat/data/train/Aphid/aphid_312.png,aphid,aphid,0.9156,True
+datasets/wheat/data/train/Healthy/healthy_916.png,healthy,healthy,0.6998,True
+datasets/wheat/data/train/Tan spot/tan_spot_369.png,tan_spot,tan_spot,0.6761,True
+datasets/wheat/data/test/yellow_rust_test/yellow_rust_test_20.png,yellow_rust,yellow_rust,0.7368,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_542.png,leaf_blight,leaf_blight,0.3973,True
+datasets/wheat/data/train/Healthy/healthy_825.png,healthy,healthy,0.9087,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_425.png,common_root_rot,common_root_rot,0.4419,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_218.png,common_root_rot,common_root_rot,0.3347,True
+datasets/wheat/data/train/Mildew/mildew_499.png,mildew,mildew,0.8587,True
+datasets/wheat/data/train/Healthy/healthy_848.png,healthy,healthy,0.8967,True
+datasets/wheat/data/test/healthy_test/healthy_test_1.png,healthy,healthy,0.5787,True
+datasets/wheat/data/train/Blast/blast_235.png,blast,blast,0.7431,True
+datasets/wheat/data/train/Smut/smut_1125.png,smut,mite,0.8936,False
+datasets/wheat/data/train/Mite/mite_640.png,mite,mite,0.7312,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_546.png,yellow_rust,yellow_rust,0.8074,True
+datasets/wheat/data/train/Healthy/healthy_345.png,healthy,healthy,0.7649,True
+datasets/wheat/data/train/Brown Rust/brown_rust_409.png,brown_rust,brown_rust,0.7644,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_431.png,common_root_rot,common_root_rot,0.8641,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_281.png,leaf_blight,leaf_blight,0.6660,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_67.png,fusarium_head_blight,fusarium_head_blight,0.9197,True
+datasets/wheat/data/train/Mildew/mildew_430.png,mildew,mildew,0.9509,True
+datasets/wheat/data/train/Brown Rust/brown_rust_495.png,brown_rust,brown_rust,0.6971,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_716.png,leaf_blight,leaf_blight,0.9753,True
+datasets/wheat/data/train/Healthy/healthy_169.png,healthy,healthy,0.7985,True
+datasets/wheat/data/train/Black Rust/black_rust_305.png,black_rust,black_rust,0.8260,True
+datasets/wheat/data/train/Smut/smut_1244.png,smut,smut,0.6855,True
+datasets/wheat/data/train/Mite/mite_510.png,mite,mite,0.9862,True
+datasets/wheat/data/train/Tan spot/tan_spot_367.png,tan_spot,tan_spot,0.6208,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_480.png,yellow_rust,yellow_rust,0.7872,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_705.png,yellow_rust,yellow_rust,0.8124,True
+datasets/wheat/data/train/Smut/smut_1130.png,smut,tan_spot,0.2878,False
+datasets/wheat/data/train/Tan spot/tan_spot_298.png,tan_spot,tan_spot,0.4142,True
+datasets/wheat/data/train/Mildew/mildew_585.png,mildew,mildew,0.8475,True
+datasets/wheat/data/train/Healthy/healthy_687.png,healthy,healthy,0.5576,True
+datasets/wheat/data/test/black_rust_test/black_rust_29.png,black_rust,black_rust,0.9698,True
+datasets/wheat/data/train/Stem fly/stem_fly_207.png,stem_fly,stem_fly,0.9691,True
+datasets/wheat/data/train/Healthy/healthy_412.png,healthy,healthy,0.8483,True
+datasets/wheat/data/train/Tan spot/tan_spot_428.png,tan_spot,leaf_blight,0.5396,False
+datasets/wheat/data/train/Blast/blast_636.png,blast,blast,0.9047,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_768.png,leaf_blight,leaf_blight,0.6523,True
+datasets/wheat/data/train/Tan spot/tan_spot_265.png,tan_spot,tan_spot,0.7263,True
+datasets/wheat/data/train/Healthy/healthy_871.png,healthy,healthy,0.8574,True
+datasets/wheat/data/test/aphid_test/aphid_58.png,aphid,aphid,0.6226,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_623.png,yellow_rust,yellow_rust,0.8560,True
+datasets/wheat/data/train/Black Rust/black_rust_237.png,black_rust,black_rust,0.9594,True
+datasets/wheat/data/train/Aphid/aphid_847.png,aphid,aphid,0.7119,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_204.png,common_root_rot,common_root_rot,0.5363,True
+datasets/wheat/data/test/smut_test/smut_test_30.png,smut,smut,0.5270,True
+datasets/wheat/data/train/Mildew/mildew_640.png,mildew,mildew,0.8807,True
+datasets/wheat/data/train/Aphid/aphid_301.png,aphid,aphid,0.9552,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_706.png,yellow_rust,yellow_rust,0.7438,True
+datasets/wheat/data/train/Smut/smut_1029.png,smut,brown_rust,0.7722,False
+datasets/wheat/data/train/Aphid/aphid_581.png,aphid,aphid,0.8656,True
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_13.png,fusarium_head_blight,fusarium_head_blight,0.9192,True
+datasets/wheat/data/test/yellow_rust_test/yellow_rust_test_6.png,yellow_rust,yellow_rust,0.8456,True
+datasets/wheat/data/train/Mildew/mildew_280.png,mildew,mildew,0.7354,True
+datasets/wheat/data/train/Smut/smut_1032.png,smut,smut,0.9627,True
+datasets/wheat/data/train/Mite/mite_561.png,mite,mite,0.7594,True
+datasets/wheat/data/train/Mildew/mildew_821.png,mildew,mildew,0.8295,True
+datasets/wheat/data/test/tan_spot_test/tan_spot_33.png,tan_spot,tan_spot,0.3787,True
+datasets/wheat/data/train/Smut/smut_58.png,smut,smut,0.9688,True
+datasets/wheat/data/train/Mildew/mildew_1031.png,mildew,mildew,0.8045,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1205.png,brown_rust,healthy,0.4932,False
+datasets/wheat/data/train/Septoria/septoria_574.png,septoria,septoria,0.5454,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1118.png,yellow_rust,yellow_rust,0.9011,True
+datasets/wheat/data/train/Healthy/healthy_803.png,healthy,healthy,0.7917,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_329.png,yellow_rust,yellow_rust,0.9027,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_844.png,yellow_rust,yellow_rust,0.6689,True
+datasets/wheat/data/train/Brown Rust/brown_rust_837.png,brown_rust,brown_rust,0.7778,True
+datasets/wheat/data/train/Septoria/septoria_1118.png,septoria,septoria,0.3673,True
+datasets/wheat/data/train/Aphid/aphid_884.png,aphid,aphid,0.7471,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_178.png,yellow_rust,yellow_rust,0.8973,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_175.png,leaf_blight,leaf_blight,0.3938,True
+datasets/wheat/data/train/Mildew/mildew_551.png,mildew,common_root_rot,0.3794,False
+datasets/wheat/data/train/Mite/mite_729.png,mite,mite,0.8626,True
+datasets/wheat/data/train/Mildew/mildew_798.png,mildew,mildew,0.8122,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1236.png,brown_rust,brown_rust,0.5399,True
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_38.png,fusarium_head_blight,fusarium_head_blight,0.6630,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_779.png,yellow_rust,yellow_rust,0.8400,True
+datasets/wheat/data/train/Mildew/mildew_401.png,mildew,mildew,0.8859,True
+datasets/wheat/data/train/Brown Rust/brown_rust_639.png,brown_rust,brown_rust,0.8150,True
+datasets/wheat/data/train/Tan spot/tan_spot_592.png,tan_spot,tan_spot,0.8637,True
+datasets/wheat/data/train/Mite/mite_130.png,mite,mite,0.8924,True
+datasets/wheat/data/test/stem_fly_test/stem_fly_25.png,stem_fly,stem_fly,0.9900,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_205.png,common_root_rot,common_root_rot,0.4938,True
+datasets/wheat/data/train/Septoria/septoria_113.png,septoria,septoria,0.9569,True
+datasets/wheat/data/train/Blast/blast_446.png,blast,blast,0.8057,True
+datasets/wheat/data/train/Stem fly/stem_fly_183.png,stem_fly,stem_fly,0.9981,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_423.png,yellow_rust,yellow_rust,0.8862,True
+datasets/wheat/data/train/Blast/blast_425.png,blast,blast,0.8530,True
+datasets/wheat/data/train/Aphid/aphid_612.png,aphid,tan_spot,0.5234,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1220.png,yellow_rust,yellow_rust,0.8270,True
+datasets/wheat/data/train/Aphid/aphid_900.png,aphid,aphid,0.9479,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_907.png,yellow_rust,yellow_rust,0.6360,True
+datasets/wheat/data/train/Mildew/mildew_360.png,mildew,mildew,0.8218,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_61.png,yellow_rust,yellow_rust,0.8715,True
+datasets/wheat/data/train/Blast/blast_278.png,blast,blast,0.6784,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_192.png,fusarium_head_blight,fusarium_head_blight,0.9465,True
+datasets/wheat/data/train/Blast/blast_212.png,blast,blast,0.5832,True
+datasets/wheat/data/train/Mildew/mildew_1037.png,mildew,mildew,0.4831,True
+datasets/wheat/data/train/Mildew/mildew_778.png,mildew,mildew,0.5901,True
+datasets/wheat/data/train/Aphid/aphid_146.png,aphid,aphid,0.9224,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_339.png,yellow_rust,yellow_rust,0.8396,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_268.png,leaf_blight,septoria,0.3411,False
+datasets/wheat/data/train/Brown Rust/brown_rust_649.png,brown_rust,brown_rust,0.7484,True
+datasets/wheat/data/train/Healthy/healthy_170.png,healthy,healthy,0.4983,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_707.png,yellow_rust,yellow_rust,0.8336,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_80.png,fusarium_head_blight,fusarium_head_blight,0.8097,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_298.png,leaf_blight,leaf_blight,0.9401,True
+datasets/wheat/data/train/Mildew/mildew_461.png,mildew,mildew,0.9420,True
+datasets/wheat/data/train/Mildew/mildew_512.png,mildew,mildew,0.8788,True
+datasets/wheat/data/train/Mildew/mildew_1076.png,mildew,mildew,0.5802,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_508.png,yellow_rust,yellow_rust,0.8558,True
+datasets/wheat/data/train/Mite/mite_190.png,mite,mite,0.6937,True
+datasets/wheat/data/test/aphid_test/aphid_48.png,aphid,aphid,0.9730,True
+datasets/wheat/data/train/Smut/smut_1109.png,smut,smut,0.7373,True
+datasets/wheat/data/train/Tan spot/tan_spot_132.png,tan_spot,tan_spot,0.9515,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_480.png,fusarium_head_blight,fusarium_head_blight,0.9099,True
+datasets/wheat/data/train/Septoria/septoria_121.png,septoria,septoria,0.8094,True
+datasets/wheat/data/train/Blast/blast_168.png,blast,blast,0.9476,True
+datasets/wheat/data/train/Black Rust/black_rust_351.png,black_rust,black_rust,0.9030,True
+datasets/wheat/data/train/Tan spot/tan_spot_242.png,tan_spot,tan_spot,0.9077,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_328.png,fusarium_head_blight,fusarium_head_blight,0.6816,True
+datasets/wheat/data/train/Septoria/septoria_503.png,septoria,septoria,0.9113,True
+datasets/wheat/data/train/Healthy/healthy_458.png,healthy,healthy,0.8062,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1213.png,yellow_rust,yellow_rust,0.7720,True
+datasets/wheat/data/train/Mite/mite_134.png,mite,mite,0.9650,True
+datasets/wheat/data/test/tan_spot_test/tan_spot_54.png,tan_spot,mite,0.3540,False
+datasets/wheat/data/train/Tan spot/tan_spot_113.png,tan_spot,tan_spot,0.9335,True
+datasets/wheat/data/train/Mite/mite_628.png,mite,mite,0.9262,True
+datasets/wheat/data/train/Mite/mite_223.png,mite,mite,0.1881,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_593.png,common_root_rot,common_root_rot,0.9772,True
+datasets/wheat/data/train/Mildew/mildew_815.png,mildew,mildew,0.8271,True
+datasets/wheat/data/train/Aphid/aphid_643.png,aphid,aphid,0.7797,True
+datasets/wheat/data/train/Healthy/healthy_800.png,healthy,healthy,0.5100,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_207.png,leaf_blight,aphid,0.3690,False
+datasets/wheat/data/train/Mildew/mildew_914.png,mildew,mildew,0.9216,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_826.png,yellow_rust,yellow_rust,0.7217,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_585.png,fusarium_head_blight,fusarium_head_blight,0.8946,True
+datasets/wheat/data/train/Mildew/mildew_447.png,mildew,mildew,0.7168,True
+datasets/wheat/data/train/Black Rust/black_rust_433.png,black_rust,black_rust,0.9989,True
+datasets/wheat/data/train/Mite/mite_216.png,mite,mite,0.8873,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_391.png,leaf_blight,black_rust,0.4241,False
+datasets/wheat/data/test/black_rust_test/black_rust_31.png,black_rust,black_rust,0.8516,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_697.png,yellow_rust,yellow_rust,0.8685,True
+datasets/wheat/data/train/Brown Rust/brown_rust_717.png,brown_rust,brown_rust,0.7455,True
+datasets/wheat/data/train/Tan spot/tan_spot_655.png,tan_spot,black_rust,0.7969,False
+datasets/wheat/data/train/Aphid/aphid_404.png,aphid,aphid,0.8495,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1142.png,yellow_rust,yellow_rust,0.9146,True
+datasets/wheat/data/train/Brown Rust/brown_rust_174.png,brown_rust,brown_rust,0.7207,True
+datasets/wheat/data/train/Healthy/healthy_132.png,healthy,healthy,0.9223,True
+datasets/wheat/data/train/Blast/blast_195.png,blast,blast,0.9005,True
+datasets/wheat/data/train/Septoria/septoria_1020.png,septoria,septoria,0.8958,True
+datasets/wheat/data/train/Mildew/mildew_636.png,mildew,mildew,0.9217,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_265.png,common_root_rot,tan_spot,0.4339,False
+datasets/wheat/data/train/Mildew/mildew_557.png,mildew,mildew,0.6119,True
+datasets/wheat/data/train/Mildew/mildew_437.png,mildew,mildew,0.8932,True
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_24.png,fusarium_head_blight,fusarium_head_blight,0.7893,True
+datasets/wheat/data/train/Brown Rust/brown_rust_800.png,brown_rust,brown_rust,0.6962,True
+datasets/wheat/data/train/Mite/mite_599.png,mite,mite,0.8668,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1078.png,yellow_rust,yellow_rust,0.8632,True
+datasets/wheat/data/train/Aphid/aphid_537.png,aphid,mite,0.6466,False
+datasets/wheat/data/train/Aphid/aphid_753.png,aphid,aphid,0.7065,True
+datasets/wheat/data/train/Mite/mite_128.png,mite,mite,0.5439,True
+datasets/wheat/data/train/Healthy/healthy_495.png,healthy,healthy,0.7644,True
+datasets/wheat/data/train/Brown Rust/brown_rust_255.png,brown_rust,brown_rust,0.7927,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_834.png,yellow_rust,yellow_rust,0.8243,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_808.png,yellow_rust,yellow_rust,0.7976,True
+datasets/wheat/data/train/Mildew/mildew_908.png,mildew,mildew,0.8586,True
+datasets/wheat/data/train/Healthy/healthy_437.png,healthy,healthy,0.7993,True
+datasets/wheat/data/test/black_rust_test/black_rust_13.png,black_rust,black_rust,0.8430,True
+datasets/wheat/data/train/Brown Rust/brown_rust_757.png,brown_rust,brown_rust,0.7725,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_797.png,leaf_blight,black_rust,0.5434,False
+datasets/wheat/data/test/stem_fly_test/stem_fly_2.png,stem_fly,stem_fly,0.9321,True
+datasets/wheat/data/train/Mite/mite_537.png,mite,mite,0.8605,True
+datasets/wheat/data/test/aphid_test/aphid_46.png,aphid,smut,0.4056,False
+datasets/wheat/data/train/Smut/smut_1181.png,smut,smut,0.8416,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_446.png,yellow_rust,yellow_rust,0.9053,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_37.png,fusarium_head_blight,fusarium_head_blight,0.8047,True
+datasets/wheat/data/train/Tan spot/tan_spot_219.png,tan_spot,tan_spot,0.3715,True
+datasets/wheat/data/train/Brown Rust/brown_rust_158.png,brown_rust,brown_rust,0.8348,True
+datasets/wheat/data/train/Brown Rust/brown_rust_452.png,brown_rust,brown_rust,0.8692,True
+datasets/wheat/data/train/Brown Rust/brown_rust_344.png,brown_rust,brown_rust,0.7678,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_383.png,common_root_rot,common_root_rot,0.8048,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_445.png,yellow_rust,yellow_rust,0.9450,True
+datasets/wheat/data/train/Mite/mite_196.png,mite,mite,0.9049,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_233.png,yellow_rust,yellow_rust,0.7843,True
+datasets/wheat/data/train/Aphid/aphid_496.png,aphid,aphid,0.9628,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_75.png,yellow_rust,yellow_rust,0.7937,True
+datasets/wheat/data/train/Mildew/mildew_303.png,mildew,mildew,0.6456,True
+datasets/wheat/data/train/Brown Rust/brown_rust_371.png,brown_rust,brown_rust,0.9234,True
+datasets/wheat/data/train/Smut/smut_315.png,smut,smut,0.3918,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_36.png,common_root_rot,common_root_rot,0.9296,True
+datasets/wheat/data/train/Smut/smut_569.png,smut,smut,0.9590,True
+datasets/wheat/data/train/Tan spot/tan_spot_544.png,tan_spot,tan_spot,0.9359,True
+datasets/wheat/data/train/Mildew/mildew_316.png,mildew,mildew,0.7162,True
+datasets/wheat/data/train/Septoria/septoria_1142.png,septoria,septoria,0.5754,True
+datasets/wheat/data/train/Healthy/healthy_419.png,healthy,healthy,0.8584,True
+datasets/wheat/data/train/Tan spot/tan_spot_582.png,tan_spot,blast,0.2996,False
+datasets/wheat/data/train/Mite/mite_631.png,mite,mite,0.9386,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_261.png,fusarium_head_blight,fusarium_head_blight,0.8426,True
+datasets/wheat/data/train/Brown Rust/brown_rust_780.png,brown_rust,brown_rust,0.8191,True
+datasets/wheat/data/train/Blast/blast_597.png,blast,blast,0.9684,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_691.png,yellow_rust,yellow_rust,0.7953,True
+datasets/wheat/data/train/Mildew/mildew_1079.png,mildew,mildew,0.7502,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_528.png,yellow_rust,yellow_rust,0.8373,True
+datasets/wheat/data/train/Blast/blast_619.png,blast,blast,0.9246,True
+datasets/wheat/data/train/Brown Rust/brown_rust_783.png,brown_rust,brown_rust,0.9156,True
+datasets/wheat/data/train/Aphid/aphid_479.png,aphid,tan_spot,0.8192,False
+datasets/wheat/data/train/Mildew/mildew_976.png,mildew,mildew,0.4834,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_108.png,fusarium_head_blight,fusarium_head_blight,0.8922,True
+datasets/wheat/data/train/Mite/mite_569.png,mite,mite,0.6485,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_22.png,common_root_rot,leaf_blight,0.9719,False
+datasets/wheat/data/train/Healthy/healthy_273.png,healthy,healthy,0.8692,True
+datasets/wheat/data/train/Brown Rust/brown_rust_524.png,brown_rust,brown_rust,0.8244,True
+datasets/wheat/data/train/Aphid/aphid_697.png,aphid,aphid,0.7115,True
+datasets/wheat/data/train/Brown Rust/brown_rust_327.png,brown_rust,brown_rust,0.9175,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_479.png,fusarium_head_blight,fusarium_head_blight,0.3159,True
+datasets/wheat/data/train/Brown Rust/brown_rust_817.png,brown_rust,brown_rust,0.5818,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_295.png,fusarium_head_blight,fusarium_head_blight,0.8351,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_923.png,yellow_rust,yellow_rust,0.8049,True
+datasets/wheat/data/train/Brown Rust/brown_rust_362.png,brown_rust,brown_rust,0.6533,True
+datasets/wheat/data/train/Aphid/aphid_510.png,aphid,aphid,0.8314,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_69.png,yellow_rust,yellow_rust,0.8876,True
+datasets/wheat/data/train/Stem fly/stem_fly_182.png,stem_fly,stem_fly,0.9737,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1015.png,yellow_rust,yellow_rust,0.8255,True
+datasets/wheat/data/train/Aphid/aphid_275.png,aphid,aphid,0.9097,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_110.png,fusarium_head_blight,tan_spot,0.2317,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_661.png,yellow_rust,yellow_rust,0.7295,True
+datasets/wheat/data/train/Blast/blast_408.png,blast,blast,0.7811,True
+datasets/wheat/data/train/Septoria/septoria_570.png,septoria,septoria,0.6493,True
+datasets/wheat/data/train/Tan spot/tan_spot_584.png,tan_spot,tan_spot,0.3329,True
+datasets/wheat/data/train/Mite/mite_695.png,mite,mite,0.5735,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_122.png,fusarium_head_blight,fusarium_head_blight,0.8895,True
+datasets/wheat/data/train/Mite/mite_683.png,mite,mite,0.9418,True
+datasets/wheat/data/train/Brown Rust/brown_rust_373.png,brown_rust,brown_rust,0.7837,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_916.png,yellow_rust,yellow_rust,0.6877,True
+datasets/wheat/data/train/Black Rust/black_rust_217.png,black_rust,blast,0.3682,False
+datasets/wheat/data/train/Healthy/healthy_634.png,healthy,healthy,0.9091,True
+datasets/wheat/data/train/Mildew/mildew_226.png,mildew,mildew,0.9161,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_191.png,leaf_blight,tan_spot,0.9227,False
+datasets/wheat/data/train/Stem fly/stem_fly_212.png,stem_fly,stem_fly,0.7028,True
+datasets/wheat/data/train/Brown Rust/brown_rust_578.png,brown_rust,brown_rust,0.7960,True
+datasets/wheat/data/train/Brown Rust/brown_rust_879.png,brown_rust,brown_rust,0.7697,True
+datasets/wheat/data/test/mite_test/mite_37.png,mite,smut,0.3352,False
+datasets/wheat/data/train/Brown Rust/brown_rust_1119.png,brown_rust,brown_rust,0.7895,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_459.png,common_root_rot,common_root_rot,0.7127,True
+datasets/wheat/data/train/Healthy/healthy_627.png,healthy,healthy,0.8675,True
+datasets/wheat/data/test/smut_test/smut_test_3.png,smut,smut,0.8786,True
+datasets/wheat/data/train/Mildew/mildew_143.png,mildew,mildew,0.6962,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_769.png,yellow_rust,yellow_rust,0.8495,True
+datasets/wheat/data/train/Healthy/healthy_286.png,healthy,healthy,0.4848,True
+datasets/wheat/data/train/Healthy/healthy_532.png,healthy,healthy,0.8519,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1077.png,brown_rust,brown_rust,0.5077,True
+datasets/wheat/data/train/Blast/blast_310.png,blast,blast,0.9148,True
+datasets/wheat/data/train/Aphid/aphid_542.png,aphid,aphid,0.8078,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_219.png,leaf_blight,leaf_blight,0.9554,True
+datasets/wheat/data/test/blast_test/blast_24.png,blast,blast,0.9284,True
+datasets/wheat/data/test/tan_spot_test/tan_spot_13.png,tan_spot,mildew,0.3574,False
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_440.png,fusarium_head_blight,fusarium_head_blight,0.9462,True
+datasets/wheat/data/train/Black Rust/black_rust_210.png,black_rust,tan_spot,0.6032,False
+datasets/wheat/data/train/Aphid/aphid_9.png,aphid,aphid,0.8233,True
+datasets/wheat/data/train/Mildew/mildew_589.png,mildew,mildew,0.8848,True
+datasets/wheat/data/train/Aphid/aphid_629.png,aphid,mite,0.6253,False
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_515.png,fusarium_head_blight,fusarium_head_blight,0.9498,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_382.png,common_root_rot,common_root_rot,0.8080,True
+datasets/wheat/data/train/Aphid/aphid_470.png,aphid,aphid,0.8313,True
+datasets/wheat/data/train/Mildew/mildew_701.png,mildew,mildew,0.8925,True
+datasets/wheat/data/train/Brown Rust/brown_rust_912.png,brown_rust,brown_rust,0.7391,True
+datasets/wheat/data/test/leaf_blight_test/leaf_blight_109.png,leaf_blight,leaf_blight,0.7625,True
+datasets/wheat/data/train/Mildew/mildew_211.png,mildew,septoria,0.4474,False
+datasets/wheat/data/train/Mildew/mildew_163.png,mildew,tan_spot,0.8429,False
+datasets/wheat/data/train/Aphid/aphid_128.png,aphid,aphid,0.9378,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_461.png,common_root_rot,common_root_rot,0.7314,True
+datasets/wheat/data/train/Mildew/mildew_106.png,mildew,mildew,0.6819,True
+datasets/wheat/data/train/Smut/smut_1052.png,smut,smut,0.9002,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_697.png,leaf_blight,leaf_blight,0.9657,True
+datasets/wheat/data/test/smut_test/smut_test_45.png,smut,common_root_rot,0.3710,False
+datasets/wheat/data/train/Mildew/mildew_319.png,mildew,mildew,0.5686,True
+datasets/wheat/data/train/Smut/smut_1288.png,smut,smut,0.9458,True
+datasets/wheat/data/train/Mildew/mildew_395.png,mildew,mildew,0.5670,True
+datasets/wheat/data/train/Healthy/healthy_91.png,healthy,healthy,0.7275,True
+datasets/wheat/data/train/Blast/blast_499.png,blast,blast,0.7860,True
+datasets/wheat/data/train/Mite/mite_241.png,mite,mite,0.9691,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_267.png,common_root_rot,common_root_rot,0.8676,True
+datasets/wheat/data/train/Aphid/aphid_504.png,aphid,aphid,0.6770,True
+datasets/wheat/data/train/Healthy/healthy_452.png,healthy,healthy,0.4792,True
+datasets/wheat/data/train/Black Rust/black_rust_531.png,black_rust,black_rust,0.9987,True
+datasets/wheat/data/train/Tan spot/tan_spot_756.png,tan_spot,tan_spot,0.7184,True
+datasets/wheat/data/train/Brown Rust/brown_rust_609.png,brown_rust,brown_rust,0.8273,True
+datasets/wheat/data/train/Brown Rust/brown_rust_624.png,brown_rust,brown_rust,0.6514,True
+datasets/wheat/data/train/Mite/mite_5.png,mite,stem_fly,0.3460,False
+datasets/wheat/data/train/Healthy/healthy_675.png,healthy,healthy,0.7787,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_287.png,yellow_rust,yellow_rust,0.7100,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_610.png,yellow_rust,yellow_rust,0.7355,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1248.png,yellow_rust,yellow_rust,0.7371,True
+datasets/wheat/data/train/Septoria/septoria_1028.png,septoria,tan_spot,0.6001,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_655.png,yellow_rust,yellow_rust,0.5681,True
+datasets/wheat/data/train/Brown Rust/brown_rust_560.png,brown_rust,brown_rust,0.6937,True
+datasets/wheat/data/train/Healthy/healthy_262.png,healthy,healthy,0.8334,True
+datasets/wheat/data/train/Brown Rust/brown_rust_314.png,brown_rust,brown_rust,0.8991,True
+datasets/wheat/data/train/Blast/blast_492.png,blast,leaf_blight,0.3144,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_169.png,yellow_rust,yellow_rust,0.8324,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_342.png,leaf_blight,leaf_blight,0.1724,True
+datasets/wheat/data/train/Aphid/aphid_491.png,aphid,aphid,0.9411,True
+datasets/wheat/data/train/Tan spot/tan_spot_528.png,tan_spot,tan_spot,0.9104,True
+datasets/wheat/data/train/Smut/smut_304.png,smut,smut,0.8993,True
+datasets/wheat/data/train/Healthy/healthy_993.png,healthy,healthy,0.7881,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_364.png,common_root_rot,common_root_rot,0.7849,True
+datasets/wheat/data/train/Black Rust/black_rust_509.png,black_rust,black_rust,0.9380,True
+datasets/wheat/data/train/Tan spot/tan_spot_72.png,tan_spot,leaf_blight,0.8024,False
+datasets/wheat/data/train/Stem fly/stem_fly_142.png,stem_fly,stem_fly,0.9963,True
+datasets/wheat/data/train/Mildew/mildew_333.png,mildew,mildew,0.8906,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_105.png,common_root_rot,common_root_rot,0.6057,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_225.png,common_root_rot,common_root_rot,0.9691,True
+datasets/wheat/data/test/mite_test/mite_20.png,mite,mite,0.9138,True
+datasets/wheat/data/train/Brown Rust/brown_rust_405.png,brown_rust,brown_rust,0.7648,True
+datasets/wheat/data/train/Septoria/septoria_128.png,septoria,septoria,0.9687,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1264.png,brown_rust,brown_rust,0.4449,True
+datasets/wheat/data/train/Brown Rust/brown_rust_297.png,brown_rust,brown_rust,0.7367,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_418.png,common_root_rot,common_root_rot,0.3423,True
+datasets/wheat/data/train/Aphid/aphid_10.png,aphid,aphid,0.4740,True
+datasets/wheat/data/train/Mite/mite_156.png,mite,mite,0.6486,True
+datasets/wheat/data/train/Aphid/aphid_306.png,aphid,mildew,0.5106,False
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_441.png,fusarium_head_blight,fusarium_head_blight,0.8509,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_266.png,fusarium_head_blight,fusarium_head_blight,0.8828,True
+datasets/wheat/data/train/Aphid/aphid_803.png,aphid,leaf_blight,0.4546,False
+datasets/wheat/data/train/Tan spot/tan_spot_673.png,tan_spot,tan_spot,0.5639,True
+datasets/wheat/data/train/Healthy/healthy_663.png,healthy,healthy,0.8489,True
+datasets/wheat/data/train/Brown Rust/brown_rust_857.png,brown_rust,brown_rust,0.8370,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_39.png,fusarium_head_blight,fusarium_head_blight,0.7555,True
+datasets/wheat/data/train/Septoria/septoria_491.png,septoria,septoria,0.7722,True
+datasets/wheat/data/train/Brown Rust/brown_rust_372.png,brown_rust,brown_rust,0.8765,True
+datasets/wheat/data/train/Tan spot/tan_spot_187.png,tan_spot,tan_spot,0.3563,True
+datasets/wheat/data/train/Brown Rust/brown_rust_981.png,brown_rust,black_rust,0.2484,False
+datasets/wheat/data/train/Brown Rust/brown_rust_1013.png,brown_rust,brown_rust,0.3994,True
+datasets/wheat/data/train/Tan spot/tan_spot_738.png,tan_spot,mildew,0.3439,False
+datasets/wheat/data/train/Black Rust/black_rust_223.png,black_rust,black_rust,0.9870,True
+datasets/wheat/data/train/Healthy/healthy_242.png,healthy,healthy,0.6245,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_760.png,leaf_blight,leaf_blight,0.4330,True
+datasets/wheat/data/test/brown_rust_test/brown_rust_test_21.png,brown_rust,brown_rust,0.5351,True
+datasets/wheat/data/train/Mildew/mildew_490.png,mildew,mildew,0.8370,True
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_9.png,fusarium_head_blight,fusarium_head_blight,0.7714,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_294.png,yellow_rust,mildew,0.5585,False
+datasets/wheat/data/test/leaf_blight_test/leaf_blight_98.png,leaf_blight,leaf_blight,0.6106,True
+datasets/wheat/data/train/Smut/smut_1084.png,smut,smut,0.9726,True
+datasets/wheat/data/train/Tan spot/tan_spot_545.png,tan_spot,tan_spot,0.9708,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_459.png,leaf_blight,leaf_blight,0.4623,True
+datasets/wheat/data/train/Brown Rust/brown_rust_897.png,brown_rust,brown_rust,0.8751,True
+datasets/wheat/data/train/Brown Rust/brown_rust_5.png,brown_rust,leaf_blight,0.3678,False
+datasets/wheat/data/train/Smut/smut_1229.png,smut,smut,0.8293,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_584.png,yellow_rust,yellow_rust,0.7573,True
+datasets/wheat/data/train/Black Rust/black_rust_428.png,black_rust,black_rust,0.9738,True
+datasets/wheat/data/train/Aphid/aphid_291.png,aphid,aphid,0.9655,True
+datasets/wheat/data/train/Mildew/mildew_176.png,mildew,mildew,0.9240,True
+datasets/wheat/data/train/Tan spot/tan_spot_288.png,tan_spot,tan_spot,0.4525,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_439.png,fusarium_head_blight,blast,0.7414,False
+datasets/wheat/data/train/Leaf Blight/leaf_blight_412.png,leaf_blight,tan_spot,0.5891,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_71.png,yellow_rust,yellow_rust,0.8215,True
+datasets/wheat/data/train/Septoria/septoria_1107.png,septoria,septoria,0.9455,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_847.png,yellow_rust,yellow_rust,0.9019,True
+datasets/wheat/data/train/Mildew/mildew_265.png,mildew,mildew,0.6218,True
+datasets/wheat/data/train/Septoria/septoria_322.png,septoria,septoria,0.9812,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_213.png,yellow_rust,yellow_rust,0.8750,True
+datasets/wheat/data/train/Tan spot/tan_spot_344.png,tan_spot,blast,0.7601,False
+datasets/wheat/data/train/Healthy/healthy_807.png,healthy,healthy,0.9096,True
+datasets/wheat/data/train/Tan spot/tan_spot_201.png,tan_spot,tan_spot,0.3697,True
+datasets/wheat/data/train/Aphid/aphid_307.png,aphid,aphid,0.8355,True
+datasets/wheat/data/train/Blast/blast_270.png,blast,blast,0.9002,True
+datasets/wheat/data/test/black_rust_test/black_rust_35.png,black_rust,brown_rust,0.7984,False
+datasets/wheat/data/train/Tan spot/tan_spot_252.png,tan_spot,tan_spot,0.5063,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_824.png,leaf_blight,leaf_blight,0.6203,True
+datasets/wheat/data/train/Aphid/aphid_573.png,aphid,aphid,0.6536,True
+datasets/wheat/data/train/Brown Rust/brown_rust_640.png,brown_rust,brown_rust,0.8580,True
+datasets/wheat/data/train/Blast/blast_313.png,blast,blast,0.5965,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_430.png,leaf_blight,leaf_blight,0.7813,True
+datasets/wheat/data/train/Aphid/aphid_888.png,aphid,aphid,0.9478,True
+datasets/wheat/data/train/Black Rust/black_rust_395.png,black_rust,black_rust,0.3911,True
+datasets/wheat/data/train/Healthy/healthy_57.png,healthy,healthy,0.9307,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_185.png,yellow_rust,yellow_rust,0.7638,True
+datasets/wheat/data/train/Healthy/healthy_248.png,healthy,healthy,0.8781,True
+datasets/wheat/data/train/Mildew/mildew_711.png,mildew,mildew,0.7671,True
+datasets/wheat/data/train/Brown Rust/brown_rust_816.png,brown_rust,brown_rust,0.6137,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_452.png,common_root_rot,common_root_rot,0.9486,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_577.png,leaf_blight,leaf_blight,0.4509,True
+datasets/wheat/data/train/Black Rust/black_rust_405.png,black_rust,black_rust,0.9727,True
+datasets/wheat/data/train/Brown Rust/brown_rust_814.png,brown_rust,brown_rust,0.6614,True
+datasets/wheat/data/train/Tan spot/tan_spot_464.png,tan_spot,tan_spot,0.6980,True
+datasets/wheat/data/train/Tan spot/tan_spot_761.png,tan_spot,tan_spot,0.2966,True
+datasets/wheat/data/train/Brown Rust/brown_rust_458.png,brown_rust,brown_rust,0.5514,True
+datasets/wheat/data/train/Healthy/healthy_833.png,healthy,healthy,0.8444,True
+datasets/wheat/data/train/Healthy/healthy_884.png,healthy,healthy,0.8443,True
+datasets/wheat/data/train/Smut/smut_1068.png,smut,smut,0.9689,True
+datasets/wheat/data/train/Mite/mite_563.png,mite,mite,0.9037,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_214.png,yellow_rust,yellow_rust,0.7858,True
+datasets/wheat/data/train/Brown Rust/brown_rust_654.png,brown_rust,brown_rust,0.8561,True
+datasets/wheat/data/train/Brown Rust/brown_rust_812.png,brown_rust,brown_rust,0.7225,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_288.png,common_root_rot,common_root_rot,0.3979,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1070.png,yellow_rust,yellow_rust,0.7540,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_253.png,yellow_rust,yellow_rust,0.8485,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_535.png,fusarium_head_blight,fusarium_head_blight,0.9408,True
+datasets/wheat/data/train/Healthy/healthy_795.png,healthy,healthy,0.8005,True
+datasets/wheat/data/train/Healthy/healthy_520.png,healthy,healthy,0.6865,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1133.png,brown_rust,brown_rust,0.7696,True
+datasets/wheat/data/train/Mildew/mildew_487.png,mildew,mildew,0.8972,True
+datasets/wheat/data/train/Smut/smut_1304.png,smut,smut,0.9406,True
+datasets/wheat/data/train/Mite/mite_456.png,mite,mite,0.5912,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_249.png,yellow_rust,yellow_rust,0.7698,True
+datasets/wheat/data/test/leaf_blight_test/leaf_blight_89.png,leaf_blight,leaf_blight,0.9759,True
+datasets/wheat/data/train/Mildew/mildew_605.png,mildew,mildew,0.8731,True
+datasets/wheat/data/train/Brown Rust/brown_rust_599.png,brown_rust,brown_rust,0.7778,True
+datasets/wheat/data/train/Mite/mite_339.png,mite,mite,0.9633,True
+datasets/wheat/data/train/Blast/blast_165.png,blast,blast,0.7064,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_175.png,fusarium_head_blight,fusarium_head_blight,0.9426,True
+datasets/wheat/data/train/Healthy/healthy_598.png,healthy,yellow_rust,0.4713,False
+datasets/wheat/data/train/Septoria/septoria_561.png,septoria,septoria,0.8485,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1278.png,yellow_rust,yellow_rust,0.8426,True
+datasets/wheat/data/train/Brown Rust/brown_rust_606.png,brown_rust,brown_rust,0.8456,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_317.png,yellow_rust,yellow_rust,0.9520,True
+datasets/wheat/data/train/Aphid/aphid_256.png,aphid,aphid,0.8663,True
+datasets/wheat/data/train/Septoria/septoria_1004.png,septoria,septoria,0.8858,True
+datasets/wheat/data/train/Brown Rust/brown_rust_188.png,brown_rust,brown_rust,0.7272,True
+datasets/wheat/data/train/Aphid/aphid_348.png,aphid,aphid,0.8843,True
+datasets/wheat/data/train/Blast/blast_631.png,blast,blast,0.4090,True
+datasets/wheat/data/train/Aphid/aphid_897.png,aphid,aphid,0.6364,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1120.png,brown_rust,brown_rust,0.5673,True
+datasets/wheat/data/test/healthy_test/healthy_test_17.png,healthy,healthy,0.6241,True
+datasets/wheat/data/train/Mite/mite_641.png,mite,mite,0.8184,True
+datasets/wheat/data/train/Tan spot/tan_spot_425.png,tan_spot,tan_spot,0.7093,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_449.png,common_root_rot,common_root_rot,0.9191,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_200.png,leaf_blight,leaf_blight,0.4912,True
+datasets/wheat/data/train/Mildew/mildew_851.png,mildew,mildew,0.8545,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_596.png,fusarium_head_blight,fusarium_head_blight,0.8386,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_546.png,leaf_blight,tan_spot,0.2704,False
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_556.png,fusarium_head_blight,fusarium_head_blight,0.9074,True
+datasets/wheat/data/train/Brown Rust/brown_rust_477.png,brown_rust,brown_rust,0.7830,True
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_48.png,fusarium_head_blight,tan_spot,0.3904,False
+datasets/wheat/data/train/Septoria/septoria_1082.png,septoria,septoria,0.9175,True
+datasets/wheat/data/train/Smut/smut_356.png,smut,smut,0.9406,True
+datasets/wheat/data/train/Tan spot/tan_spot_498.png,tan_spot,tan_spot,0.5300,True
+datasets/wheat/data/train/Healthy/healthy_344.png,healthy,healthy,0.8014,True
+datasets/wheat/data/train/Aphid/aphid_899.png,aphid,aphid,0.8631,True
+datasets/wheat/data/train/Mite/mite_463.png,mite,mite,0.9303,True
+datasets/wheat/data/train/Healthy/healthy_876.png,healthy,healthy,0.7795,True
+datasets/wheat/data/train/Aphid/aphid_695.png,aphid,aphid,0.9318,True
+datasets/wheat/data/train/Blast/blast_432.png,blast,blast,0.9449,True
+datasets/wheat/data/train/Healthy/healthy_200.png,healthy,healthy,0.8100,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_70.png,fusarium_head_blight,fusarium_head_blight,0.8901,True
+datasets/wheat/data/train/Mildew/mildew_706.png,mildew,mildew,0.8502,True
+datasets/wheat/data/train/Aphid/aphid_789.png,aphid,aphid,0.5145,True
+datasets/wheat/data/train/Mildew/mildew_556.png,mildew,mildew,0.8234,True
+datasets/wheat/data/train/Healthy/healthy_640.png,healthy,healthy,0.7065,True
+datasets/wheat/data/train/Mite/mite_457.png,mite,mite,0.8467,True
+datasets/wheat/data/train/Blast/blast_115.png,blast,blast,0.4920,True
+datasets/wheat/data/train/Brown Rust/brown_rust_106.png,brown_rust,brown_rust,0.8810,True
+datasets/wheat/data/train/Mildew/mildew_504.png,mildew,mildew,0.7773,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_45.png,fusarium_head_blight,fusarium_head_blight,0.9195,True
+datasets/wheat/data/train/Aphid/aphid_357.png,aphid,aphid,0.7296,True
+datasets/wheat/data/train/Mildew/mildew_391.png,mildew,mildew,0.5334,True
+datasets/wheat/data/train/Healthy/healthy_718.png,healthy,healthy,0.8119,True
+datasets/wheat/data/train/Aphid/aphid_635.png,aphid,mite,0.3181,False
+datasets/wheat/data/train/Common Root Rot/common_root_rot_42.png,common_root_rot,common_root_rot,0.9028,True
+datasets/wheat/data/train/Mildew/mildew_777.png,mildew,mildew,0.7621,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1187.png,yellow_rust,yellow_rust,0.8868,True
+datasets/wheat/data/train/Aphid/aphid_435.png,aphid,aphid,0.9586,True
+datasets/wheat/data/train/Stem fly/stem_fly_91.png,stem_fly,stem_fly,0.9839,True
+datasets/wheat/data/train/Aphid/aphid_79.png,aphid,aphid,0.8271,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_11.png,common_root_rot,common_root_rot,0.6339,True
+datasets/wheat/data/train/Mildew/mildew_603.png,mildew,mildew,0.8039,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_399.png,common_root_rot,common_root_rot,0.9317,True
+datasets/wheat/data/train/Brown Rust/brown_rust_767.png,brown_rust,brown_rust,0.8494,True
+datasets/wheat/data/train/Mite/mite_109.png,mite,mite,0.7786,True
+datasets/wheat/data/train/Brown Rust/brown_rust_877.png,brown_rust,brown_rust,0.9389,True
+datasets/wheat/data/train/Mildew/mildew_894.png,mildew,mildew,0.8339,True
+datasets/wheat/data/train/Stem fly/stem_fly_96.png,stem_fly,stem_fly,0.9606,True
+datasets/wheat/data/train/Mildew/mildew_776.png,mildew,mildew,0.8017,True
+datasets/wheat/data/train/Mildew/mildew_68.png,mildew,mildew,0.9596,True
+datasets/wheat/data/train/Septoria/septoria_1102.png,septoria,septoria,0.9521,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_145.png,yellow_rust,yellow_rust,0.8024,True
+datasets/wheat/data/train/Healthy/healthy_121.png,healthy,healthy,0.8367,True
+datasets/wheat/data/train/Brown Rust/brown_rust_805.png,brown_rust,brown_rust,0.7765,True
+datasets/wheat/data/train/Aphid/aphid_604.png,aphid,aphid,0.7519,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_157.png,leaf_blight,leaf_blight,0.4679,True
+datasets/wheat/data/train/Mite/mite_722.png,mite,aphid,0.3188,False
+datasets/wheat/data/train/Blast/blast_360.png,blast,blast,0.9584,True
+datasets/wheat/data/train/Mildew/mildew_870.png,mildew,mildew,0.6503,True
+datasets/wheat/data/train/Healthy/healthy_693.png,healthy,healthy,0.8056,True
+datasets/wheat/data/train/Mite/mite_395.png,mite,mite,0.7565,True
+datasets/wheat/data/train/Mite/mite_644.png,mite,mite,0.8547,True
+datasets/wheat/data/test/healthy_test/healthy_test_47.png,healthy,healthy,0.9056,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_580.png,fusarium_head_blight,fusarium_head_blight,0.7581,True
+datasets/wheat/data/train/Brown Rust/brown_rust_374.png,brown_rust,brown_rust,0.7655,True
+datasets/wheat/data/train/Mildew/mildew_1078.png,mildew,mildew,0.8947,True
+datasets/wheat/data/train/Healthy/healthy_292.png,healthy,brown_rust,0.4977,False
+datasets/wheat/data/train/Aphid/aphid_649.png,aphid,aphid,0.9185,True
+datasets/wheat/data/train/Septoria/septoria_1035.png,septoria,septoria,0.9729,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_748.png,yellow_rust,yellow_rust,0.7088,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_85.png,common_root_rot,common_root_rot,0.9482,True
+datasets/wheat/data/test/blast_test/blast_23.png,blast,blast,0.8584,True
+datasets/wheat/data/train/Mite/mite_378.png,mite,mite,0.9717,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_943.png,yellow_rust,yellow_rust,0.7671,True
+datasets/wheat/data/train/Brown Rust/brown_rust_10.png,brown_rust,tan_spot,0.4576,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_812.png,yellow_rust,yellow_rust,0.7890,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_410.png,yellow_rust,yellow_rust,0.8487,True
+datasets/wheat/data/train/Mite/mite_379.png,mite,mite,0.4535,True
+datasets/wheat/data/train/Blast/blast_72.png,blast,blast,0.9137,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1088.png,yellow_rust,yellow_rust,0.7533,True
+datasets/wheat/data/test/mite_test/mite_31.png,mite,aphid,0.2344,False
+datasets/wheat/data/train/Mite/mite_129.png,mite,mite,0.7367,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_207.png,yellow_rust,yellow_rust,0.5803,True
+datasets/wheat/data/train/Tan spot/tan_spot_185.png,tan_spot,tan_spot,0.5665,True
+datasets/wheat/data/train/Mildew/mildew_680.png,mildew,healthy,0.7219,False
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_19.png,fusarium_head_blight,fusarium_head_blight,0.9430,True
+datasets/wheat/data/train/Mildew/mildew_65.png,mildew,mildew,0.4805,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_209.png,common_root_rot,common_root_rot,0.9180,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_719.png,leaf_blight,leaf_blight,0.9734,True
+datasets/wheat/data/test/common_root_rot_test/common_root_rot_171.png,common_root_rot,common_root_rot,0.6440,True
+datasets/wheat/data/train/Tan spot/tan_spot_575.png,tan_spot,tan_spot,0.6443,True
+datasets/wheat/data/test/healthy_test/healthy_test_19.png,healthy,healthy,0.9612,True
+datasets/wheat/data/train/Brown Rust/brown_rust_231.png,brown_rust,brown_rust,0.8401,True
+datasets/wheat/data/train/Mildew/mildew_795.png,mildew,mildew,0.8720,True
+datasets/wheat/data/train/Blast/blast_525.png,blast,blast,0.4351,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_396.png,leaf_blight,leaf_blight,0.5200,True
+datasets/wheat/data/train/Mite/mite_600.png,mite,aphid,0.5482,False
+datasets/wheat/data/train/Brown Rust/brown_rust_74.png,brown_rust,brown_rust,0.8827,True
+datasets/wheat/data/train/Tan spot/tan_spot_690.png,tan_spot,mite,0.5637,False
+datasets/wheat/data/train/Mildew/mildew_801.png,mildew,mildew,0.8252,True
+datasets/wheat/data/train/Mildew/mildew_297.png,mildew,mildew,0.5121,True
+datasets/wheat/data/train/Smut/smut_55.png,smut,smut,0.7477,True
+datasets/wheat/data/train/Brown Rust/brown_rust_325.png,brown_rust,brown_rust,0.9235,True
+datasets/wheat/data/train/Healthy/healthy_878.png,healthy,healthy,0.6884,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_871.png,yellow_rust,yellow_rust,0.8377,True
+datasets/wheat/data/train/Aphid/aphid_354.png,aphid,aphid,0.5832,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1056.png,yellow_rust,yellow_rust,0.8408,True
+datasets/wheat/data/train/Septoria/septoria_1073.png,septoria,septoria,0.8329,True
+datasets/wheat/data/train/Mildew/mildew_55.png,mildew,mildew,0.4959,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_141.png,yellow_rust,yellow_rust,0.4866,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_329.png,fusarium_head_blight,fusarium_head_blight,0.7807,True
+datasets/wheat/data/train/Aphid/aphid_328.png,aphid,tan_spot,0.5745,False
+datasets/wheat/data/train/Mildew/mildew_858.png,mildew,mildew,0.8610,True
+datasets/wheat/data/train/Tan spot/tan_spot_301.png,tan_spot,tan_spot,0.5139,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_64.png,yellow_rust,yellow_rust,0.7281,True
+datasets/wheat/data/train/Smut/smut_1098.png,smut,smut,0.5920,True
+datasets/wheat/data/train/Mite/mite_69.png,mite,mite,0.8002,True
+datasets/wheat/data/train/Mildew/mildew_293.png,mildew,mildew,0.8191,True
+datasets/wheat/data/train/Mite/mite_311.png,mite,mite,0.7712,True
+datasets/wheat/data/train/Black Rust/black_rust_262.png,black_rust,black_rust,0.7056,True
+datasets/wheat/data/train/Smut/smut_678.png,smut,smut,0.9816,True
+datasets/wheat/data/train/Brown Rust/brown_rust_886.png,brown_rust,brown_rust,0.8109,True
+datasets/wheat/data/train/Healthy/healthy_185.png,healthy,healthy,0.8736,True
+datasets/wheat/data/train/Mite/mite_461.png,mite,mite,0.5789,True
+datasets/wheat/data/train/Tan spot/tan_spot_6.png,tan_spot,tan_spot,0.8607,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_272.png,fusarium_head_blight,fusarium_head_blight,0.8768,True
+datasets/wheat/data/train/Mildew/mildew_918.png,mildew,mildew,0.8440,True
+datasets/wheat/data/train/Aphid/aphid_666.png,aphid,leaf_blight,0.4766,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_644.png,yellow_rust,yellow_rust,0.7751,True
+datasets/wheat/data/train/Mildew/mildew_502.png,mildew,mildew,0.8335,True
+datasets/wheat/data/train/Stem fly/stem_fly_190.png,stem_fly,stem_fly,0.9919,True
+datasets/wheat/data/train/Aphid/aphid_0.png,aphid,aphid,0.4074,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_727.png,yellow_rust,yellow_rust,0.8019,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_505.png,leaf_blight,leaf_blight,0.6343,True
+datasets/wheat/data/train/Aphid/aphid_711.png,aphid,aphid,0.8893,True
+datasets/wheat/data/train/Brown Rust/brown_rust_40.png,brown_rust,brown_rust,0.6828,True
+datasets/wheat/data/train/Healthy/healthy_516.png,healthy,healthy,0.6606,True
+datasets/wheat/data/train/Aphid/aphid_528.png,aphid,aphid,0.7296,True
+datasets/wheat/data/train/Septoria/septoria_317.png,septoria,septoria,0.8937,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_821.png,leaf_blight,leaf_blight,0.3498,True
+datasets/wheat/data/train/Blast/blast_352.png,blast,blast,0.8985,True
+datasets/wheat/data/train/Mildew/mildew_33.png,mildew,mildew,0.5480,True
+datasets/wheat/data/train/Tan spot/tan_spot_495.png,tan_spot,blast,0.2764,False
+datasets/wheat/data/train/Healthy/healthy_274.png,healthy,healthy,0.8122,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_595.png,common_root_rot,tan_spot,0.2722,False
+datasets/wheat/data/test/healthy_test/healthy_test_25.png,healthy,mite,0.3254,False
+datasets/wheat/data/train/Mildew/mildew_240.png,mildew,mildew,0.6932,True
+datasets/wheat/data/train/Blast/blast_463.png,blast,blast,0.6203,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_590.png,common_root_rot,tan_spot,0.6761,False
+datasets/wheat/data/train/Healthy/healthy_433.png,healthy,yellow_rust,0.2280,False
+datasets/wheat/data/train/Brown Rust/brown_rust_1037.png,brown_rust,brown_rust,0.9228,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_410.png,fusarium_head_blight,fusarium_head_blight,0.9149,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_443.png,common_root_rot,common_root_rot,0.8140,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1151.png,yellow_rust,yellow_rust,0.8358,True
+datasets/wheat/data/train/Mildew/mildew_9.png,mildew,mildew,0.5099,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1099.png,brown_rust,black_rust,0.3528,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_460.png,yellow_rust,yellow_rust,0.8846,True
+datasets/wheat/data/train/Brown Rust/brown_rust_300.png,brown_rust,brown_rust,0.7169,True
+datasets/wheat/data/train/Aphid/aphid_263.png,aphid,aphid,0.6382,True
+datasets/wheat/data/train/Smut/smut_158.png,smut,smut,0.9438,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_358.png,common_root_rot,common_root_rot,0.6187,True
+datasets/wheat/data/train/Healthy/healthy_142.png,healthy,healthy,0.8680,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_970.png,yellow_rust,yellow_rust,0.8751,True
+datasets/wheat/data/train/Brown Rust/brown_rust_695.png,brown_rust,brown_rust,0.8555,True
+datasets/wheat/data/train/Stem fly/stem_fly_102.png,stem_fly,stem_fly,0.9658,True
+datasets/wheat/data/train/Healthy/healthy_742.png,healthy,healthy,0.8246,True
+datasets/wheat/data/train/Brown Rust/brown_rust_407.png,brown_rust,brown_rust,0.7413,True
+datasets/wheat/data/train/Stem fly/stem_fly_218.png,stem_fly,stem_fly,0.9915,True
+datasets/wheat/data/test/common_root_rot_test/common_root_rot_137.png,common_root_rot,common_root_rot,0.6612,True
+datasets/wheat/data/train/Smut/smut_611.png,smut,smut,0.8562,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1283.png,yellow_rust,yellow_rust,0.7461,True
+datasets/wheat/data/train/Healthy/healthy_81.png,healthy,healthy,0.8349,True
+datasets/wheat/data/train/Mite/mite_284.png,mite,mite,0.3658,True
+datasets/wheat/data/train/Healthy/healthy_176.png,healthy,healthy,0.7290,True
+datasets/wheat/data/train/Blast/blast_97.png,blast,blast,0.9465,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_247.png,leaf_blight,leaf_blight,0.8926,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_569.png,yellow_rust,yellow_rust,0.8047,True
+datasets/wheat/data/train/Brown Rust/brown_rust_573.png,brown_rust,brown_rust,0.8524,True
+datasets/wheat/data/train/Healthy/healthy_519.png,healthy,healthy,0.8470,True
+datasets/wheat/data/train/Smut/smut_1215.png,smut,smut,0.8515,True
+datasets/wheat/data/test/smut_test/smut_test_41.png,smut,smut,0.9852,True
+datasets/wheat/data/train/Tan spot/tan_spot_765.png,tan_spot,leaf_blight,0.7515,False
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_29.png,fusarium_head_blight,fusarium_head_blight,0.8641,True
+datasets/wheat/data/train/Healthy/healthy_571.png,healthy,healthy,0.5036,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_376.png,fusarium_head_blight,fusarium_head_blight,0.9355,True
+datasets/wheat/data/train/Brown Rust/brown_rust_819.png,brown_rust,brown_rust,0.5116,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1198.png,yellow_rust,yellow_rust,0.7107,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_811.png,leaf_blight,tan_spot,0.7334,False
+datasets/wheat/data/train/Blast/blast_614.png,blast,blast,0.9111,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_610.png,common_root_rot,common_root_rot,0.6880,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1269.png,brown_rust,black_rust,0.3518,False
+datasets/wheat/data/train/Mite/mite_97.png,mite,mite,0.6399,True
+datasets/wheat/data/train/Aphid/aphid_605.png,aphid,aphid,0.3289,True
+datasets/wheat/data/test/healthy_test/healthy_test_22.png,healthy,blast,0.6505,False
+datasets/wheat/data/train/Smut/smut_1295.png,smut,smut,0.6842,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1155.png,brown_rust,brown_rust,0.8258,True
+datasets/wheat/data/train/Brown Rust/brown_rust_944.png,brown_rust,brown_rust,0.8464,True
+datasets/wheat/data/train/Healthy/healthy_606.png,healthy,healthy,0.6362,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_504.png,yellow_rust,yellow_rust,0.9679,True
+datasets/wheat/data/train/Brown Rust/brown_rust_919.png,brown_rust,brown_rust,0.6166,True
+datasets/wheat/data/train/Aphid/aphid_364.png,aphid,aphid,0.4053,True
+datasets/wheat/data/train/Healthy/healthy_453.png,healthy,mildew,0.6343,False
+datasets/wheat/data/train/Common Root Rot/common_root_rot_356.png,common_root_rot,common_root_rot,0.9801,True
+datasets/wheat/data/train/Aphid/aphid_187.png,aphid,aphid,0.9857,True
+datasets/wheat/data/train/Mite/mite_360.png,mite,mite,0.9080,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_217.png,common_root_rot,common_root_rot,0.6909,True
+datasets/wheat/data/train/Smut/smut_294.png,smut,smut,0.5992,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_401.png,yellow_rust,yellow_rust,0.2575,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1144.png,brown_rust,brown_rust,0.8467,True
+datasets/wheat/data/train/Brown Rust/brown_rust_375.png,brown_rust,brown_rust,0.8613,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_335.png,fusarium_head_blight,fusarium_head_blight,0.8330,True
+datasets/wheat/data/train/Mildew/mildew_739.png,mildew,mildew,0.9014,True
+datasets/wheat/data/train/Tan spot/tan_spot_197.png,tan_spot,leaf_blight,0.7633,False
+datasets/wheat/data/train/Healthy/healthy_573.png,healthy,healthy,0.7078,True
+datasets/wheat/data/train/Tan spot/tan_spot_419.png,tan_spot,tan_spot,0.9022,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_26.png,leaf_blight,leaf_blight,0.9305,True
+datasets/wheat/data/train/Aphid/aphid_423.png,aphid,aphid,0.8978,True
+datasets/wheat/data/train/Aphid/aphid_784.png,aphid,aphid,0.6847,True
+datasets/wheat/data/train/Healthy/healthy_785.png,healthy,brown_rust,0.5474,False
+datasets/wheat/data/train/Septoria/septoria_1092.png,septoria,septoria,0.5753,True
+datasets/wheat/data/train/Blast/blast_344.png,blast,blast,0.9725,True
+datasets/wheat/data/train/Smut/smut_1216.png,smut,smut,0.8588,True
+datasets/wheat/data/train/Tan spot/tan_spot_541.png,tan_spot,tan_spot,0.9727,True
+datasets/wheat/data/train/Septoria/septoria_335.png,septoria,septoria,0.3803,True
+datasets/wheat/data/train/Smut/smut_615.png,smut,smut,0.8555,True
+datasets/wheat/data/test/black_rust_test/black_rust_37.png,black_rust,brown_rust,0.3759,False
+datasets/wheat/data/train/Septoria/septoria_1084.png,septoria,septoria,0.7386,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_549.png,leaf_blight,common_root_rot,0.7593,False
+datasets/wheat/data/train/Smut/smut_1097.png,smut,blast,0.3108,False
+datasets/wheat/data/train/Common Root Rot/common_root_rot_344.png,common_root_rot,common_root_rot,0.8414,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_788.png,yellow_rust,yellow_rust,0.7156,True
+datasets/wheat/data/train/Mildew/mildew_517.png,mildew,mildew,0.8267,True
+datasets/wheat/data/test/septoria_test/septoria_12.png,septoria,septoria,0.9231,True
+datasets/wheat/data/train/Tan spot/tan_spot_324.png,tan_spot,leaf_blight,0.3155,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_583.png,yellow_rust,yellow_rust,0.8601,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_55.png,fusarium_head_blight,fusarium_head_blight,0.7117,True
+datasets/wheat/data/test/smut_test/smut_test_38.png,smut,smut,0.6916,True
+datasets/wheat/data/train/Brown Rust/brown_rust_246.png,brown_rust,brown_rust,0.8492,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_438.png,common_root_rot,common_root_rot,0.8880,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_542.png,fusarium_head_blight,fusarium_head_blight,0.8479,True
+datasets/wheat/data/train/Mildew/mildew_508.png,mildew,mildew,0.9126,True
+datasets/wheat/data/train/Blast/blast_449.png,blast,leaf_blight,0.7635,False
+datasets/wheat/data/train/Mildew/mildew_468.png,mildew,mildew,0.8462,True
+datasets/wheat/data/train/Blast/blast_565.png,blast,leaf_blight,0.5986,False
+datasets/wheat/data/train/Brown Rust/brown_rust_23.png,brown_rust,black_rust,0.8691,False
+datasets/wheat/data/train/Blast/blast_337.png,blast,blast,0.9582,True
+datasets/wheat/data/test/mildew_test/mildew_test_46.png,mildew,mildew,0.8025,True
+datasets/wheat/data/train/Smut/smut_547.png,smut,smut,0.9552,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_594.png,yellow_rust,yellow_rust,0.8390,True
+datasets/wheat/data/train/Aphid/aphid_708.png,aphid,aphid,0.7667,True
+datasets/wheat/data/train/Mildew/mildew_620.png,mildew,mildew,0.9556,True
+datasets/wheat/data/train/Mildew/mildew_75.png,mildew,mildew,0.5179,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_764.png,leaf_blight,tan_spot,0.5094,False
+datasets/wheat/data/train/Common Root Rot/common_root_rot_331.png,common_root_rot,common_root_rot,0.9920,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1172.png,yellow_rust,yellow_rust,0.7889,True
+datasets/wheat/data/train/Brown Rust/brown_rust_87.png,brown_rust,brown_rust,0.7923,True
+datasets/wheat/data/train/Mite/mite_397.png,mite,aphid,0.2433,False
+datasets/wheat/data/test/mite_test/mite_28.png,mite,mite,0.8940,True
+datasets/wheat/data/train/Brown Rust/brown_rust_567.png,brown_rust,brown_rust,0.6548,True
+datasets/wheat/data/train/Aphid/aphid_407.png,aphid,aphid,0.8162,True
+datasets/wheat/data/train/Smut/smut_406.png,smut,smut,0.9277,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_573.png,fusarium_head_blight,fusarium_head_blight,0.7495,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_449.png,yellow_rust,yellow_rust,0.7337,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1246.png,brown_rust,yellow_rust,0.3255,False
+datasets/wheat/data/train/Leaf Blight/leaf_blight_410.png,leaf_blight,leaf_blight,0.7679,True
+datasets/wheat/data/train/Stem fly/stem_fly_200.png,stem_fly,stem_fly,0.3689,True
+datasets/wheat/data/train/Mildew/mildew_219.png,mildew,septoria,0.4091,False
+datasets/wheat/data/train/Black Rust/black_rust_469.png,black_rust,black_rust,0.9499,True
+datasets/wheat/data/train/Mite/mite_393.png,mite,stem_fly,0.4397,False
+datasets/wheat/data/train/Mildew/mildew_560.png,mildew,mildew,0.8921,True
+datasets/wheat/data/train/Tan spot/tan_spot_654.png,tan_spot,black_rust,0.7734,False
+datasets/wheat/data/train/Aphid/aphid_258.png,aphid,aphid,0.7528,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1000.png,brown_rust,mite,0.4524,False
+datasets/wheat/data/train/Mildew/mildew_667.png,mildew,mildew,0.8428,True
+datasets/wheat/data/train/Brown Rust/brown_rust_938.png,brown_rust,brown_rust,0.8637,True
+datasets/wheat/data/train/Brown Rust/brown_rust_546.png,brown_rust,brown_rust,0.7377,True
+datasets/wheat/data/train/Brown Rust/brown_rust_608.png,brown_rust,brown_rust,0.8114,True
+datasets/wheat/data/train/Smut/smut_1173.png,smut,smut,0.8998,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_139.png,yellow_rust,yellow_rust,0.9496,True
+datasets/wheat/data/train/Septoria/septoria_1140.png,septoria,tan_spot,0.3564,False
+datasets/wheat/data/train/Leaf Blight/leaf_blight_277.png,leaf_blight,leaf_blight,0.9234,True
+datasets/wheat/data/train/Healthy/healthy_740.png,healthy,healthy,0.8684,True
+datasets/wheat/data/train/Healthy/healthy_754.png,healthy,healthy,0.9443,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_297.png,common_root_rot,common_root_rot,0.8048,True
+datasets/wheat/data/train/Mite/mite_162.png,mite,mite,0.6584,True
+datasets/wheat/data/test/mite_test/mite_65.png,mite,common_root_rot,0.5140,False
+datasets/wheat/data/train/Septoria/septoria_1057.png,septoria,septoria,0.9415,True
+datasets/wheat/data/train/Blast/blast_388.png,blast,blast,0.9603,True
+datasets/wheat/data/train/Black Rust/black_rust_361.png,black_rust,black_rust,0.8098,True
+datasets/wheat/data/train/Healthy/healthy_824.png,healthy,healthy,0.8877,True
+datasets/wheat/data/train/Healthy/healthy_791.png,healthy,healthy,0.8113,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_24.png,common_root_rot,common_root_rot,0.9728,True
+datasets/wheat/data/train/Tan spot/tan_spot_148.png,tan_spot,tan_spot,0.7256,True
+datasets/wheat/data/train/Septoria/septoria_1130.png,septoria,septoria,0.9744,True
+datasets/wheat/data/test/mite_test/mite_41.png,mite,leaf_blight,0.2249,False
+datasets/wheat/data/train/Mite/mite_700.png,mite,mite,0.3965,True
+datasets/wheat/data/train/Septoria/septoria_485.png,septoria,septoria,0.7187,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_246.png,yellow_rust,yellow_rust,0.8551,True
+datasets/wheat/data/train/Mite/mite_83.png,mite,mite,0.9307,True
+datasets/wheat/data/train/Mite/mite_195.png,mite,mite,0.7525,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1174.png,brown_rust,brown_rust,0.6123,True
+datasets/wheat/data/test/mildew_test/mildew_test_9.png,mildew,mildew,0.8339,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_804.png,yellow_rust,yellow_rust,0.7482,True
+datasets/wheat/data/test/smut_test/smut_test_20.png,smut,smut,0.8680,True
+datasets/wheat/data/train/Aphid/aphid_664.png,aphid,aphid,0.7901,True
+datasets/wheat/data/train/Brown Rust/brown_rust_317.png,brown_rust,brown_rust,0.9133,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_174.png,common_root_rot,common_root_rot,0.6903,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_296.png,fusarium_head_blight,fusarium_head_blight,0.9482,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1004.png,yellow_rust,yellow_rust,0.7669,True
+datasets/wheat/data/train/Healthy/healthy_885.png,healthy,healthy,0.8252,True
+datasets/wheat/data/train/Mite/mite_557.png,mite,mite,0.4541,True
+datasets/wheat/data/train/Tan spot/tan_spot_446.png,tan_spot,leaf_blight,0.8351,False
+datasets/wheat/data/train/Smut/smut_524.png,smut,smut,0.8710,True
+datasets/wheat/data/train/Tan spot/tan_spot_523.png,tan_spot,common_root_rot,0.5574,False
+datasets/wheat/data/train/Brown Rust/brown_rust_665.png,brown_rust,brown_rust,0.9084,True
+datasets/wheat/data/train/Brown Rust/brown_rust_930.png,brown_rust,brown_rust,0.6958,True
+datasets/wheat/data/train/Blast/blast_515.png,blast,blast,0.9050,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_416.png,common_root_rot,common_root_rot,0.6291,True
+datasets/wheat/data/train/Blast/blast_377.png,blast,blast,0.9859,True
+datasets/wheat/data/train/Tan spot/tan_spot_599.png,tan_spot,tan_spot,0.8749,True
+datasets/wheat/data/train/Mildew/mildew_122.png,mildew,mildew,0.8434,True
+datasets/wheat/data/train/Blast/blast_131.png,blast,blast,0.9611,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_925.png,yellow_rust,yellow_rust,0.7590,True
+datasets/wheat/data/train/Blast/blast_464.png,blast,fusarium_head_blight,0.2738,False
+datasets/wheat/data/train/Mildew/mildew_340.png,mildew,mildew,0.6737,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1116.png,brown_rust,leaf_blight,0.4486,False
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_83.png,fusarium_head_blight,fusarium_head_blight,0.8794,True
+datasets/wheat/data/train/Healthy/healthy_392.png,healthy,healthy,0.7229,True
+datasets/wheat/data/train/Blast/blast_132.png,blast,blast,0.8913,True
+datasets/wheat/data/train/Healthy/healthy_14.png,healthy,healthy,0.7801,True
+datasets/wheat/data/train/Mite/mite_173.png,mite,mite,0.5928,True
+datasets/wheat/data/train/Tan spot/tan_spot_677.png,tan_spot,yellow_rust,0.3477,False
+datasets/wheat/data/train/Healthy/healthy_869.png,healthy,healthy,0.8955,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_275.png,fusarium_head_blight,fusarium_head_blight,0.9550,True
+datasets/wheat/data/train/Mildew/mildew_948.png,mildew,mildew,0.7616,True
+datasets/wheat/data/train/Septoria/septoria_1106.png,septoria,septoria,0.9288,True
+datasets/wheat/data/train/Healthy/healthy_861.png,healthy,healthy,0.7934,True
+datasets/wheat/data/train/Brown Rust/brown_rust_257.png,brown_rust,brown_rust,0.8772,True
+datasets/wheat/data/train/Aphid/aphid_821.png,aphid,aphid,0.7842,True
+datasets/wheat/data/train/Tan spot/tan_spot_640.png,tan_spot,tan_spot,0.6694,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_921.png,yellow_rust,yellow_rust,0.7789,True
+datasets/wheat/data/train/Mite/mite_485.png,mite,mite,0.7415,True
+datasets/wheat/data/train/Healthy/healthy_965.png,healthy,healthy,0.9546,True
+datasets/wheat/data/train/Septoria/septoria_1119.png,septoria,septoria,0.9910,True
+datasets/wheat/data/train/Healthy/healthy_928.png,healthy,healthy,0.7352,True
+datasets/wheat/data/train/Stem fly/stem_fly_109.png,stem_fly,tan_spot,0.3990,False
+datasets/wheat/data/train/Aphid/aphid_453.png,aphid,aphid,0.5163,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_469.png,common_root_rot,common_root_rot,0.9856,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_544.png,fusarium_head_blight,fusarium_head_blight,0.7329,True
+datasets/wheat/data/train/Healthy/healthy_604.png,healthy,healthy,0.8358,True
+datasets/wheat/data/train/Brown Rust/brown_rust_831.png,brown_rust,brown_rust,0.5664,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_258.png,leaf_blight,leaf_blight,0.4446,True
+datasets/wheat/data/train/Smut/smut_436.png,smut,common_root_rot,0.2798,False
+datasets/wheat/data/train/Mildew/mildew_39.png,mildew,mildew,0.7896,True
+datasets/wheat/data/train/Mildew/mildew_645.png,mildew,mildew,0.8449,True
+datasets/wheat/data/test/blast_test/blast_9.png,blast,blast,0.9613,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_384.png,fusarium_head_blight,fusarium_head_blight,0.9366,True
+datasets/wheat/data/train/Mite/mite_227.png,mite,mite,0.5376,True
+datasets/wheat/data/train/Mildew/mildew_451.png,mildew,mildew,0.8446,True
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_37.png,fusarium_head_blight,fusarium_head_blight,0.9621,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_541.png,leaf_blight,leaf_blight,0.4213,True
+datasets/wheat/data/train/Mite/mite_115.png,mite,mite,0.4426,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_965.png,yellow_rust,yellow_rust,0.7566,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_119.png,leaf_blight,leaf_blight,0.9071,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_528.png,fusarium_head_blight,fusarium_head_blight,0.9247,True
+datasets/wheat/data/train/Mildew/mildew_260.png,mildew,mildew,0.7916,True
+datasets/wheat/data/train/Mildew/mildew_179.png,mildew,mildew,0.6343,True
+datasets/wheat/data/test/common_root_rot_test/common_root_rot_141.png,common_root_rot,mite,0.5073,False
+datasets/wheat/data/train/Brown Rust/brown_rust_1226.png,brown_rust,brown_rust,0.9249,True
+datasets/wheat/data/train/Blast/blast_320.png,blast,blast,0.9699,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_205.png,fusarium_head_blight,fusarium_head_blight,0.9178,True
+datasets/wheat/data/train/Brown Rust/brown_rust_220.png,brown_rust,brown_rust,0.8456,True
+datasets/wheat/data/train/Tan spot/tan_spot_296.png,tan_spot,tan_spot,0.8499,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_864.png,yellow_rust,yellow_rust,0.9269,True
+datasets/wheat/data/train/Mite/mite_7.png,mite,aphid,0.6012,False
+datasets/wheat/data/train/Healthy/healthy_977.png,healthy,healthy,0.8056,True
+datasets/wheat/data/train/Healthy/healthy_982.png,healthy,healthy,0.8845,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_552.png,leaf_blight,brown_rust,0.3203,False
+datasets/wheat/data/train/Septoria/septoria_559.png,septoria,septoria,0.9305,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_101.png,common_root_rot,stem_fly,0.4593,False
+datasets/wheat/data/train/Black Rust/black_rust_448.png,black_rust,leaf_blight,0.3217,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_855.png,yellow_rust,yellow_rust,0.6961,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_69.png,fusarium_head_blight,fusarium_head_blight,0.8854,True
+datasets/wheat/data/train/Aphid/aphid_216.png,aphid,aphid,0.5464,True
+datasets/wheat/data/train/Healthy/healthy_41.png,healthy,healthy,0.5724,True
+datasets/wheat/data/train/Tan spot/tan_spot_376.png,tan_spot,tan_spot,0.7759,True
+datasets/wheat/data/train/Brown Rust/brown_rust_224.png,brown_rust,brown_rust,0.7952,True
+datasets/wheat/data/train/Aphid/aphid_608.png,aphid,aphid,0.9186,True
+datasets/wheat/data/train/Brown Rust/brown_rust_631.png,brown_rust,brown_rust,0.9669,True
+datasets/wheat/data/test/blast_test/blast_7.png,blast,blast,0.8846,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_150.png,fusarium_head_blight,fusarium_head_blight,0.9250,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1055.png,brown_rust,brown_rust,0.4555,True
+datasets/wheat/data/train/Healthy/healthy_879.png,healthy,healthy,0.8892,True
+datasets/wheat/data/train/Tan spot/tan_spot_133.png,tan_spot,leaf_blight,0.9193,False
+datasets/wheat/data/train/Yellow Rust/yellow_rust_350.png,yellow_rust,yellow_rust,0.8653,True
+datasets/wheat/data/train/Septoria/septoria_492.png,septoria,septoria,0.9182,True
+datasets/wheat/data/train/Healthy/healthy_760.png,healthy,healthy,0.5091,True
+datasets/wheat/data/train/Brown Rust/brown_rust_268.png,brown_rust,brown_rust,0.7781,True
+datasets/wheat/data/train/Tan spot/tan_spot_414.png,tan_spot,smut,0.2678,False
+datasets/wheat/data/test/blast_test/blast_19.png,blast,blast,0.7764,True
+datasets/wheat/data/test/blast_test/blast_5.png,blast,blast,0.9177,True
+datasets/wheat/data/train/Aphid/aphid_614.png,aphid,mite,0.2388,False
+datasets/wheat/data/train/Mildew/mildew_315.png,mildew,mildew,0.9317,True
+datasets/wheat/data/train/Aphid/aphid_751.png,aphid,aphid,0.6703,True
+datasets/wheat/data/train/Septoria/septoria_408.png,septoria,septoria,0.5906,True
+datasets/wheat/data/train/Blast/blast_155.png,blast,blast,0.9414,True
+datasets/wheat/data/train/Septoria/septoria_1027.png,septoria,septoria,0.9799,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_210.png,yellow_rust,yellow_rust,0.8345,True
+datasets/wheat/data/train/Mildew/mildew_569.png,mildew,mildew,0.8779,True
+datasets/wheat/data/train/Brown Rust/brown_rust_187.png,brown_rust,brown_rust,0.8321,True
+datasets/wheat/data/train/Blast/blast_57.png,blast,blast,0.4041,True
+datasets/wheat/data/train/Septoria/septoria_306.png,septoria,septoria,0.7947,True
+datasets/wheat/data/train/Smut/smut_1140.png,smut,smut,0.9886,True
+datasets/wheat/data/train/Mildew/mildew_713.png,mildew,mildew,0.9293,True
+datasets/wheat/data/train/Mildew/mildew_766.png,mildew,mildew,0.7085,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_520.png,yellow_rust,yellow_rust,0.8361,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_592.png,yellow_rust,yellow_rust,0.8697,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_2.png,common_root_rot,common_root_rot,0.9414,True
+datasets/wheat/data/train/Tan spot/tan_spot_668.png,tan_spot,mite,0.1947,False
+datasets/wheat/data/test/septoria_test/septoria_47.png,septoria,septoria,0.8421,True
+datasets/wheat/data/train/Blast/blast_412.png,blast,blast,0.8291,True
+datasets/wheat/data/train/Mildew/mildew_393.png,mildew,mildew,0.8518,True
+datasets/wheat/data/train/Black Rust/black_rust_343.png,black_rust,black_rust,0.3399,True
+datasets/wheat/data/train/Brown Rust/brown_rust_28.png,brown_rust,brown_rust,0.4937,True
+datasets/wheat/data/train/Mite/mite_779.png,mite,mite,0.3608,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_472.png,common_root_rot,common_root_rot,0.6306,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_625.png,yellow_rust,yellow_rust,0.6572,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_539.png,fusarium_head_blight,fusarium_head_blight,0.8942,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_406.png,yellow_rust,yellow_rust,0.5571,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_494.png,leaf_blight,leaf_blight,0.7134,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_973.png,yellow_rust,yellow_rust,0.8288,True
+datasets/wheat/data/train/Smut/smut_380.png,smut,smut,0.9564,True
+datasets/wheat/data/train/Smut/smut_1303.png,smut,aphid,0.3724,False
+datasets/wheat/data/train/Aphid/aphid_636.png,aphid,aphid,0.8971,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_719.png,yellow_rust,yellow_rust,0.7190,True
+datasets/wheat/data/train/Mildew/mildew_141.png,mildew,mildew,0.5633,True
+datasets/wheat/data/train/Mite/mite_665.png,mite,mite,0.8594,True
+datasets/wheat/data/train/Tan spot/tan_spot_531.png,tan_spot,tan_spot,0.3629,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1256.png,brown_rust,leaf_blight,0.3154,False
+datasets/wheat/data/train/Mite/mite_699.png,mite,mite,0.8595,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_496.png,fusarium_head_blight,fusarium_head_blight,0.7564,True
+datasets/wheat/data/train/Septoria/septoria_1068.png,septoria,septoria,0.9704,True
+datasets/wheat/data/train/Black Rust/black_rust_391.png,black_rust,black_rust,0.9904,True
+datasets/wheat/data/train/Brown Rust/brown_rust_248.png,brown_rust,brown_rust,0.8242,True
+datasets/wheat/data/train/Healthy/healthy_743.png,healthy,healthy,0.7665,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_763.png,leaf_blight,leaf_blight,0.7294,True
+datasets/wheat/data/train/Brown Rust/brown_rust_484.png,brown_rust,brown_rust,0.8712,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_305.png,yellow_rust,yellow_rust,0.7675,True
+datasets/wheat/data/train/Brown Rust/brown_rust_835.png,brown_rust,brown_rust,0.6149,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_1072.png,yellow_rust,yellow_rust,0.7275,True
+datasets/wheat/data/train/Aphid/aphid_338.png,aphid,aphid,0.8412,True
+datasets/wheat/data/train/Smut/smut_1062.png,smut,smut,0.9630,True
+datasets/wheat/data/train/Mite/mite_166.png,mite,mite,0.8181,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_123.png,yellow_rust,yellow_rust,0.8419,True
+datasets/wheat/data/train/Mite/mite_587.png,mite,mite,0.9599,True
+datasets/wheat/data/train/Smut/smut_1305.png,smut,smut,0.9530,True
+datasets/wheat/data/train/Stem fly/stem_fly_147.png,stem_fly,stem_fly,0.9734,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_266.png,common_root_rot,common_root_rot,0.5698,True
+datasets/wheat/data/train/Black Rust/black_rust_381.png,black_rust,black_rust,0.7175,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_408.png,fusarium_head_blight,fusarium_head_blight,0.6075,True
+datasets/wheat/data/train/Mildew/mildew_484.png,mildew,mildew,0.9347,True
+datasets/wheat/data/train/Healthy/healthy_910.png,healthy,healthy,0.7558,True
+datasets/wheat/data/train/Septoria/septoria_208.png,septoria,septoria,0.9676,True
+datasets/wheat/data/train/Tan spot/tan_spot_566.png,tan_spot,tan_spot,0.9928,True
+datasets/wheat/data/train/Aphid/aphid_326.png,aphid,aphid,0.8404,True
+datasets/wheat/data/train/Common Root Rot/common_root_rot_473.png,common_root_rot,common_root_rot,0.5198,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_285.png,leaf_blight,leaf_blight,0.7123,True
+datasets/wheat/data/train/Mildew/mildew_684.png,mildew,mildew,0.8704,True
+datasets/wheat/data/train/Mite/mite_263.png,mite,mite,0.6708,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_31.png,leaf_blight,leaf_blight,0.3709,True
+datasets/wheat/data/train/Blast/blast_207.png,blast,blast,0.3201,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_436.png,leaf_blight,leaf_blight,0.7249,True
+datasets/wheat/data/train/Brown Rust/brown_rust_466.png,brown_rust,black_rust,0.4419,False
+datasets/wheat/data/test/fusarium_head_blight_test/fusarium_head_blight_test_1.png,fusarium_head_blight,fusarium_head_blight,0.9767,True
+datasets/wheat/data/train/Blast/blast_202.png,blast,blast,0.9425,True
+datasets/wheat/data/train/Mildew/mildew_503.png,mildew,mildew,0.5665,True
+datasets/wheat/data/train/Brown Rust/brown_rust_66.png,brown_rust,septoria,0.4984,False
+datasets/wheat/data/train/Brown Rust/brown_rust_172.png,brown_rust,brown_rust,0.8816,True
+datasets/wheat/data/train/Septoria/septoria_407.png,septoria,septoria,0.4572,True
+datasets/wheat/data/train/Brown Rust/brown_rust_853.png,brown_rust,brown_rust,0.8059,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_499.png,fusarium_head_blight,fusarium_head_blight,0.8608,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_244.png,fusarium_head_blight,fusarium_head_blight,0.8780,True
+datasets/wheat/data/train/Brown Rust/brown_rust_591.png,brown_rust,brown_rust,0.7095,True
+datasets/wheat/data/train/Black Rust/black_rust_294.png,black_rust,black_rust,0.9785,True
+datasets/wheat/data/test/septoria_test/septoria_11.png,septoria,septoria,0.9931,True
+datasets/wheat/data/train/Aphid/aphid_853.png,aphid,aphid,0.8221,True
+datasets/wheat/data/train/Healthy/healthy_715.png,healthy,healthy,0.9270,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_188.png,yellow_rust,yellow_rust,0.8561,True
+datasets/wheat/data/train/Mite/mite_163.png,mite,mite,0.9496,True
+datasets/wheat/data/train/Leaf Blight/leaf_blight_837.png,leaf_blight,leaf_blight,0.8779,True
+datasets/wheat/data/train/Healthy/healthy_842.png,healthy,healthy,0.8400,True
+datasets/wheat/data/train/Mite/mite_749.png,mite,mite,0.3434,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_903.png,yellow_rust,yellow_rust,0.7034,True
+datasets/wheat/data/train/Yellow Rust/yellow_rust_588.png,yellow_rust,yellow_rust,0.8585,True
+datasets/wheat/data/train/Septoria/septoria_197.png,septoria,septoria,0.6988,True
+datasets/wheat/data/train/Fusarium Head Blight/fusarium_head_blight_51.png,fusarium_head_blight,fusarium_head_blight,0.9169,True
+datasets/wheat/data/train/Healthy/healthy_52.png,healthy,healthy,0.8520,True
+datasets/wheat/data/train/Brown Rust/brown_rust_1080.png,brown_rust,brown_rust,0.8568,True
+datasets/wheat/data/train/Mildew/mildew_334.png,mildew,mildew,0.4157,True
+datasets/wheat/data/train/Healthy/healthy_528.png,healthy,healthy,0.7325,True
+datasets/wheat/data/train/Healthy/healthy_220.png,healthy,brown_rust,0.3928,False
+datasets/wheat/data/train/Leaf Blight/leaf_blight_19.png,leaf_blight,leaf_blight,0.9376,True
+datasets/wheat/data/train/Mite/mite_287.png,mite,mite,0.7646,True

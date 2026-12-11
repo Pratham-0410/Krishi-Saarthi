@@ -1,0 +1,12 @@
+crop=wheat model=resnet18_frozen device=mps classes=15 train=7572 val=1622 test=1622
+epoch= 1 stage=head     loss=1.9081 val_acc=0.6646 val_f1=0.6321 time=36.4s  *best*
+epoch= 2 stage=head     loss=1.5549 val_acc=0.6837 val_f1=0.6547 time=26.8s  *best*
+epoch= 3 stage=head     loss=1.4841 val_acc=0.7102 val_f1=0.6757 time=28.0s  *best*
+epoch= 4 stage=head     loss=1.4496 val_acc=0.7300 val_f1=0.7096 time=28.1s  *best*
+epoch= 5 stage=head     loss=1.4096 val_acc=0.7238 val_f1=0.6961 time=28.9s
+epoch= 6 stage=head     loss=1.4003 val_acc=0.7269 val_f1=0.7047 time=29.0s
+epoch= 7 stage=head     loss=1.3792 val_acc=0.7182 val_f1=0.6889 time=29.2s
+epoch= 8 stage=head     loss=1.3654 val_acc=0.7300 val_f1=0.6978 time=29.1s
+early stop: no validation improvement for 4 epochs
+test_accuracy=0.7244 test_macro_f1=0.6951 best_epoch=4 minutes=3.93
+outputs=results/wheat/resnet18_frozen

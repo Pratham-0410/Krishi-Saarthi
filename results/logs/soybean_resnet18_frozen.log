@@ -1,0 +1,9 @@
+crop=soybean model=resnet18_frozen device=mps classes=2 train=181 val=39 test=39
+epoch= 1 stage=head     loss=0.9285 val_acc=0.7436 val_f1=0.6069 time=9.8s  *best*
+epoch= 2 stage=head     loss=0.8780 val_acc=0.3846 val_f1=0.3500 time=2.9s
+epoch= 3 stage=head     loss=0.8609 val_acc=0.4872 val_f1=0.4231 time=4.1s
+epoch= 4 stage=head     loss=0.7691 val_acc=0.7179 val_f1=0.5863 time=3.4s
+epoch= 5 stage=head     loss=0.9387 val_acc=0.5128 val_f1=0.4408 time=5.0s
+early stop: no validation improvement for 4 epochs
+test_accuracy=0.6923 test_macro_f1=0.5282 best_epoch=1 minutes=0.42
+outputs=results/soybean/resnet18_frozen

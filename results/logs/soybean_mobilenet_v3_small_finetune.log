@@ -1,0 +1,13 @@
+crop=soybean model=mobilenet_v3_small_finetune device=mps classes=2 train=181 val=39 test=39
+epoch= 1 stage=head     loss=0.8998 val_acc=0.5385 val_f1=0.4583 time=9.6s  *best*
+epoch= 2 stage=head     loss=0.7685 val_acc=0.5385 val_f1=0.4583 time=2.6s
+epoch= 3 stage=finetune loss=0.8135 val_acc=0.6667 val_f1=0.5477 time=3.8s  *best*
+epoch= 4 stage=finetune loss=0.6967 val_acc=0.6923 val_f1=0.5667 time=3.3s  *best*
+epoch= 5 stage=finetune loss=0.8844 val_acc=0.7436 val_f1=0.6069 time=3.3s  *best*
+epoch= 6 stage=finetune loss=0.6809 val_acc=0.7436 val_f1=0.6069 time=3.6s
+epoch= 7 stage=finetune loss=0.7451 val_acc=0.6923 val_f1=0.5667 time=3.6s
+epoch= 8 stage=finetune loss=0.6902 val_acc=0.6923 val_f1=0.5667 time=3.5s
+epoch= 9 stage=finetune loss=0.6904 val_acc=0.6923 val_f1=0.5667 time=3.6s
+early stop: no validation improvement for 4 epochs
+test_accuracy=0.8205 test_macro_f1=0.6769 best_epoch=5 minutes=0.62
+outputs=results/soybean/mobilenet_v3_small_finetune

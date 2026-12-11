@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "reviewed": false,
+  "note": "Advice shown after each diagnosis. Spray doses appear only where an ICAR or Government of India source gives them; everything else points the farmer to the KVK or Kisan Call Centre. Hindi text still needs review by a native speaker and an agriculture expert before field use.",
+  "helpline": {
+    "en": "Not sure, or the problem is spreading? Call the Kisan Call Centre free on 1800-180-1551 (6 am–10 pm, every day, 22 languages) or visit your nearest Krishi Vigyan Kendra (KVK).",
+    "hi": "संदेह हो या रोग फैल रहा हो? किसान कॉल सेंटर पर मुफ़्त कॉल करें: 1800-180-1551 (सुबह 6 से रात 10 बजे, हर दिन, 22 भाषाओं में) या अपने नज़दीकी कृषि विज्ञान केंद्र (KVK) से संपर्क करें।"
+  },
+  "disclaimer": {
+    "en": "This is a computer prediction from one photo, not a lab test. Confirm in the field before spraying. Always follow the pesticide label: dose, protective clothing and the waiting period before harvest.",
+    "hi": "यह एक फ़ोटो से कंप्यूटर का अनुमान है, प्रयोगशाला जाँच नहीं। दवा छिड़कने से पहले खेत में पुष्टि करें। हमेशा दवा के लेबल का पालन करें: मात्रा, सुरक्षा कपड़े और कटाई से पहले की प्रतीक्षा अवधि।"
+  },
+  "sources": {
+    "iiwbr_rust_2025": {"title": "ICAR-IIWBR Karnal rust advisory (March 2025), as reported by Global Agriculture", "url": "https://www.global-agriculture.com/farming-agriculture/icar-iiwbr-warns-farmers-against-rust-diseases-in-wheat-crop/"},
+    "icar_yellow_rust": {"title": "ICAR: Stripe (yellow) rust control in major wheat states", "url": "https://icar.org.in/node/5291"},
+    "ppqs_yellow_rust": {"title": "Directorate of Plant Protection (PPQS): yellow rust advisory", "url": "https://ppqs.gov.in/sites/default/files/advisroy_yellow_rust.pdf"},
+    "dwr_leaf_blight": {"title": "Journal of Wheat Research (ICAR): fungicides for wheat leaf blight", "url": "https://epubs.icar.org.in/index.php/JWR/article/view/44121"},
+    "iiwbr_loose_smut": {"title": "ICAR-IIWBR: loose smut screening and seed treatment (Journal of Wheat Research)", "url": "https://epubs.icar.org.in/index.php/JWR/article/download/119668/46993/324097"},
+    "aicwbip_aphid": {"title": "Indian Journal of Agricultural Sciences: wheat aphid insecticides recommended by AICW&BIP", "url": "https://epubs.icar.org.in/index.php/IJAgS/article/download/140245/53066/390123"},
+    "chickpea_wilt_review": {"title": "Jiménez-Díaz et al., Fusarium wilt of chickpeas: biology, ecology and management, Crop Protection 73 (2015)", "url": "https://doi.org/10.1016/j.cropro.2015.02.023"},
+    "chickpea_trichoderma": {"title": "Review citing CIBRC 2022: Trichoderma viride 1% WP recommended for chickpea wilt", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11340631/"},
+    "aicrp_chickpea_seed": {"title": "AICRP-Chickpea: seed treatment for wilt and root rot (Indian Journal of Agricultural Sciences)", "url": "https://epubs.icar.org.in/index.php/IJAgS/article/download/74794/31465/189436"},
+    "iisr_soybean_2025": {"title": "ICAR-IISR Indore soybean advisory, Kharif 2025, as reported by Global Agriculture", "url": "https://www.global-agriculture.com/farming-agriculture/ymv-smv-virus-threat-in-soybean-national-soybean-research-institute-indore-issues-control-advisory/"},
+    "kcc": {"title": "ICAR: Kisan Call Centre toll-free number 1800-180-1551", "url": "https://icar.org.in/node/2765"}
+  },
+  "crops": {
+    "wheat": {
+      "aphid": {
+        "name": {"en": "Aphids (insect pest)", "hi": "माहू / चेपा (कीट)"},
+        "symptoms": {"en": "Small green or dark insects in groups on leaves and ears. Leaves turn yellow and feel sticky from honeydew.", "hi": "पत्तियों और बालियों पर छोटे हरे या काले कीड़ों के झुंड। पत्तियाँ पीली पड़ती हैं और मधुरस से चिपचिपी लगती हैं।"},
+        "cause": {"en": "Sap-sucking insects that multiply fast in cool, cloudy weather.", "hi": "रस चूसने वाले कीट, जो ठंडे और बादल वाले मौसम में तेज़ी से बढ़ते हैं।"},
+        "act_now": {
+          "en": ["Check several spots in the field. A few aphids are normal; spray only if many tillers are covered.", "Ladybird beetles eat aphids; avoid needless sprays that kill them.", "If numbers are high, ask the KVK for the threshold and dose. The national wheat programme (AICW&BIP) recommends imidacloprid or thiamethoxam for aphids."],
+          "hi": ["खेत में कई जगह जाँच करें। थोड़े माहू सामान्य हैं; दवा तभी छिड़कें जब बहुत से कल्लों पर माहू हों।", "लेडीबर्ड भृंग माहू को खाते हैं; बेवजह छिड़काव से उन्हें न मारें।", "संख्या ज़्यादा हो तो सीमा और मात्रा के लिए KVK से पूछें। राष्ट्रीय गेहूँ कार्यक्रम (AICW&BIP) माहू के लिए इमिडाक्लोप्रिड या थायामेथॉक्सम की सिफ़ारिश करता है।"]
+        },
+        "prevent": {"en": ["Scout the crop every week from January onwards.", "Avoid excess nitrogen fertiliser, which favours aphids."], "hi": ["जनवरी से हर सप्ताह फ़सल की जाँच करें।", "ज़रूरत से ज़्यादा नाइट्रोजन खाद न डालें, इससे माहू बढ़ते हैं।"]},
+        "sources": ["aicwbip_aphid", "kcc"]
+      },
+      "black_rust": {
+        "name": {"en": "Black (stem) rust", "hi": "काला रतुआ (तना रतुआ)"},
+        "symptoms": {"en": "Dark reddish-brown to black, long pustules on stems and leaves. Rubbing them leaves dark powder on the fingers.", "hi": "तनों और पत्तियों पर गहरे लाल-भूरे से काले, लंबे फफोले। रगड़ने पर उँगलियों पर गहरा पाउडर लगता है।"},
+        "cause": {"en": "Fungus (Puccinia graminis) spread by wind-blown spores; important in central and southern India.", "hi": "फफूंद (पक्सीनिया ग्रैमिनिस), जिसके बीजाणु हवा से फैलते हैं; मध्य और दक्षिण भारत में अधिक।"},
+        "act_now": {
+          "en": ["Confirm by rubbing a pustule: dark powder on your fingers means rust.", "ICAR-IIWBR advises spraying propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres per acre) once rust is confirmed.", "Do not spray within 30 days of harvest (PPQS waiting period for propiconazole)."],
+          "hi": ["फफोले को रगड़कर पुष्टि करें: उँगलियों पर गहरा पाउडर लगे तो रतुआ है।", "ICAR-IIWBR की सलाह: रतुआ की पुष्टि होने पर प्रोपिकोनाज़ोल 25 EC, 1 मिली प्रति लीटर पानी (200 मिली 200 लीटर पानी में प्रति एकड़) छिड़कें।", "कटाई से 30 दिन पहले तक ही छिड़काव करें (प्रोपिकोनाज़ोल की PPQS प्रतीक्षा अवधि)।"]
+        },
+        "prevent": {"en": ["Sow rust-resistant varieties recommended for your zone.", "Visit the field often from January to March."], "hi": ["अपने क्षेत्र के लिए अनुशंसित रतुआ-रोधी किस्में बोएँ।", "जनवरी से मार्च तक खेत का बार-बार निरीक्षण करें।"]},
+        "sources": ["iiwbr_rust_2025", "ppqs_yellow_rust", "kcc"]
+      },
+      "blast": {
+        "name": {"en": "Wheat blast (suspected)", "hi": "गेहूँ ब्लास्ट (संदिग्ध)"},
+        "symptoms": {"en": "Ears turn white or bleached, often above a dark band on the ear stem; eye-shaped grey spots on leaves.", "hi": "बालियाँ सफ़ेद या बदरंग हो जाती हैं, अक्सर बाली के डंठल पर काली पट्टी के ऊपर; पत्तियों पर आँख जैसे भूरे-धूसर धब्बे।"},
+        "cause": {"en": "Fungus (Magnaporthe oryzae, wheat type) that spreads in warm, humid weather. It is a serious quarantine disease.", "hi": "फफूंद (मैग्नापोर्थे ओराइज़ी, गेहूँ प्रकार) जो गर्म और नम मौसम में फैलती है। यह एक गंभीर संगरोध (क्वारंटीन) रोग है।"},
+        "act_now": {
+          "en": ["Report a suspected case to the KVK or state agriculture department straight away; experts must confirm it.", "Do not move seed or straw from the affected field until it is checked."],
+          "hi": ["संदिग्ध मामले की सूचना तुरंत KVK या राज्य कृषि विभाग को दें; विशेषज्ञ ही पुष्टि करेंगे।", "जाँच होने तक प्रभावित खेत का बीज या भूसा कहीं न ले जाएँ।"]
+        },
+        "prevent": {"en": ["Use certified seed from a trusted source."], "hi": ["भरोसेमंद स्रोत से प्रमाणित बीज ही लें।"]},
+        "sources": ["kcc"]
+      },
+      "brown_rust": {
+        "name": {"en": "Brown (leaf) rust", "hi": "भूरा रतुआ (पत्ती रतुआ)"},
+        "symptoms": {"en": "Small, round, orange-brown pustules scattered on the leaves. Rubbing them leaves brown powder on the fingers.", "hi": "पत्तियों पर बिखरे छोटे, गोल, नारंगी-भूरे फफोले। रगड़ने पर उँगलियों पर भूरा पाउडर लगता है।"},
+        "cause": {"en": "Fungus (Puccinia triticina) spread by wind-blown spores.", "hi": "फफूंद (पक्सीनिया ट्रिटिसिना), जिसके बीजाणु हवा से फैलते हैं।"},
+        "act_now": {
+          "en": ["Confirm by rubbing a pustule: brown powder on your fingers means rust.", "ICAR-IIWBR advises spraying propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres per acre) once rust is confirmed.", "Do not spray within 30 days of harvest (PPQS waiting period for propiconazole)."],
+          "hi": ["फफोले को रगड़कर पुष्टि करें: उँगलियों पर भूरा पाउडर लगे तो रतुआ है।", "ICAR-IIWBR की सलाह: रतुआ की पुष्टि होने पर प्रोपिकोनाज़ोल 25 EC, 1 मिली प्रति लीटर पानी (200 मिली 200 लीटर पानी में प्रति एकड़) छिड़कें।", "कटाई से 30 दिन पहले तक ही छिड़काव करें (प्रोपिकोनाज़ोल की PPQS प्रतीक्षा अवधि)।"]
+        },
+        "prevent": {"en": ["Sow rust-resistant varieties recommended for your zone.", "Visit the field often from January to March."], "hi": ["अपने क्षेत्र के लिए अनुशंसित रतुआ-रोधी किस्में बोएँ।", "जनवरी से मार्च तक खेत का बार-बार निरीक्षण करें।"]},
+        "sources": ["iiwbr_rust_2025", "ppqs_yellow_rust", "kcc"]
+      },
+      "common_root_rot": {
+        "name": {"en": "Common root rot", "hi": "सामान्य जड़ सड़न"},
+        "symptoms": {"en": "Brown to black patches on roots and the base of the stem; plants are stunted and may ripen early with white, empty ears.", "hi": "जड़ों और तने के निचले भाग पर भूरे-काले धब्बे; पौधे बौने रह जाते हैं और सफ़ेद, खाली बालियों के साथ जल्दी पक सकते हैं।"},
+        "cause": {"en": "Soil- and seed-borne fungus (Bipolaris sorokiniana, the same fungus that causes spot blotch), worse when plants are stressed by drought.", "hi": "मिट्टी और बीज से फैलने वाली फफूंद (बाइपोलेरिस सोरोकिनियाना, जो धब्बा रोग भी करती है), सूखे से पौधे कमज़ोर हों तो ज़्यादा।"},
+        "act_now": {"en": ["Pull up a few weak plants and check the roots and stem base.", "Ask the KVK to confirm; sprays on leaves do not reach root rot."], "hi": ["कुछ कमज़ोर पौधे उखाड़कर जड़ें और तने का निचला भाग देखें।", "पुष्टि के लिए KVK से पूछें; पत्तियों पर छिड़काव जड़ सड़न तक नहीं पहुँचता।"]},
+        "prevent": {"en": ["Treat seed with a fungicide before sowing; ask the KVK for the product and dose.", "Rotate with a non-cereal crop and avoid water stress."], "hi": ["बुवाई से पहले बीज को फफूंदनाशक से उपचारित करें; दवा और मात्रा KVK से पूछें।", "अनाज के बजाय दूसरी फ़सल से फ़सल-चक्र अपनाएँ और पानी की कमी न होने दें।"]},
+        "sources": ["dwr_leaf_blight", "kcc"]
+      },
+      "fusarium_head_blight": {
+        "name": {"en": "Fusarium head blight (head scab)", "hi": "फ्यूज़ेरियम बाली झुलसा (हेड स्कैब)"},
+        "symptoms": {"en": "Parts of the ear turn pale or bleached early; pink or orange mould may show at the base of the spikelets. Grains are shrivelled.", "hi": "बाली के कुछ हिस्से जल्दी सफ़ेद या बदरंग हो जाते हैं; दानों के आधार पर गुलाबी या नारंगी फफूंद दिख सकती है। दाने सिकुड़े होते हैं।"},
+        "cause": {"en": "Fungus (Fusarium species) that infects ears in warm, wet weather at flowering.", "hi": "फफूंद (फ्यूज़ेरियम प्रजातियाँ), जो फूल आने के समय गर्म और नम मौसम में बालियों को संक्रमित करती है।"},
+        "act_now": {"en": ["Ask the KVK whether a spray is still useful; timing at flowering matters.", "Badly affected grain can contain toxins: do not keep it for seed, and ask before feeding it to animals."], "hi": ["KVK से पूछें कि छिड़काव अब भी उपयोगी है या नहीं; फूल आने का समय महत्वपूर्ण है।", "बहुत प्रभावित दानों में विष हो सकता है: इन्हें बीज के लिए न रखें, और पशुओं को खिलाने से पहले सलाह लें।"]},
+        "prevent": {"en": ["Do not follow maize with wheat on the same field where possible; bury or remove crop residue.", "Use clean, certified seed."], "hi": ["जहाँ संभव हो, मक्का के बाद उसी खेत में गेहूँ न लें; फ़सल अवशेष दबाएँ या हटाएँ।", "साफ़, प्रमाणित बीज लें।"]},
+        "sources": ["kcc"]
+      },
+      "healthy": {
+        "name": {"en": "Healthy", "hi": "स्वस्थ"},
+        "symptoms": {"en": "No disease or pest seen in this photo.", "hi": "इस फ़ोटो में कोई रोग या कीट नहीं दिखा।"},
+        "cause": {"en": "", "hi": ""},
+        "act_now": {"en": ["No treatment needed. Do not spray without a reason."], "hi": ["कोई उपचार ज़रूरी नहीं। बिना कारण दवा न छिड़कें।"]},
+        "prevent": {"en": ["Keep checking the field every week, especially from January to March when rusts appear.", "Photograph any leaf that looks different and check it again."], "hi": ["हर सप्ताह खेत की जाँच करते रहें, ख़ासकर जनवरी से मार्च तक जब रतुआ आता है।", "जो पत्ती अलग दिखे, उसकी फ़ोटो लेकर फिर जाँच करें।"]},
+        "sources": []
+      },
+      "leaf_blight": {
+        "name": {"en": "Leaf blight / spot blotch", "hi": "पत्ती झुलसा / धब्बा रोग"},
+        "symptoms": {"en": "Brown oval spots, often with a yellow edge, that join up; leaves dry from the tip downwards.", "hi": "भूरे अंडाकार धब्बे, अक्सर पीले किनारे के साथ, जो आपस में मिल जाते हैं; पत्तियाँ सिरे से नीचे की ओर सूखती हैं।"},
+        "cause": {"en": "Fungi (Bipolaris sorokiniana and Alternaria triticina), worse in warm, humid weather.", "hi": "फफूंद (बाइपोलेरिस सोरोकिनियाना और अल्टरनेरिया ट्रिटिसिना), गर्म और नम मौसम में ज़्यादा।"},
+        "act_now": {
+          "en": ["In ICAR wheat trials, propiconazole 25 EC at 0.1% (1 ml per litre) sprayed at the boot-leaf stage gave the best control. Mancozeb 75 WP at 0.25% (2.5 g per litre) at first symptoms, repeated after 10 days, also worked.", "Confirm the dose and number of sprays with the KVK before spraying."],
+          "hi": ["ICAR के गेहूँ परीक्षणों में बूट-लीफ अवस्था पर प्रोपिकोनाज़ोल 25 EC 0.1% (1 मिली प्रति लीटर) के छिड़काव से सबसे अच्छा नियंत्रण मिला। लक्षण दिखते ही मैंकोज़ेब 75 WP 0.25% (2.5 ग्राम प्रति लीटर), 10 दिन बाद दोहराकर, भी असरदार रहा।", "छिड़काव से पहले मात्रा और छिड़काव की संख्या KVK से पक्की करें।"]
+        },
+        "prevent": {"en": ["Treat seed before sowing (in the same trials: carboxin + thiram).", "Sow on time and use balanced fertiliser."], "hi": ["बुवाई से पहले बीजोपचार करें (उन्हीं परीक्षणों में: कार्बोक्सिन + थिरम)।", "समय पर बुवाई करें और संतुलित खाद डालें।"]},
+        "sources": ["dwr_leaf_blight", "kcc"]
+      },
+      "mildew": {
+        "name": {"en": "Powdery mildew", "hi": "चूर्णिल आसिता (पाउडरी मिल्ड्यू)"},
+        "symptoms": {"en": "White to grey powdery patches on the upper side of leaves, later with small black dots.", "hi": "पत्तियों की ऊपरी सतह पर सफ़ेद से धूसर पाउडर जैसे धब्बे, बाद में छोटे काले बिंदुओं के साथ।"},
+        "cause": {"en": "Fungus (Blumeria graminis) favoured by cool, humid weather and a dense crop.", "hi": "फफूंद (ब्लूमेरिया ग्रैमिनिस), ठंडे-नम मौसम और घनी फ़सल में ज़्यादा।"},
+        "act_now": {"en": ["If many leaves are covered, ask the KVK for a suitable fungicide and dose."], "hi": ["अगर बहुत सी पत्तियों पर रोग हो, तो उचित फफूंदनाशक और मात्रा के लिए KVK से पूछें।"]},
+        "prevent": {"en": ["Avoid excess nitrogen and very dense sowing.", "Sow resistant varieties recommended for your zone."], "hi": ["ज़रूरत से ज़्यादा नाइट्रोजन और बहुत घनी बुवाई से बचें।", "अपने क्षेत्र के लिए अनुशंसित रोग-रोधी किस्में बोएँ।"]},
+        "sources": ["kcc"]
+      },
+      "mite": {
+        "name": {"en": "Mites (pest)", "hi": "माइट / बरूथी (कीट)"},
+        "symptoms": {"en": "Fine yellow or silvery speckles on leaves; leaves look dusty and dry. The mites are tiny and hard to see without a lens.", "hi": "पत्तियों पर बारीक पीले या चाँदी जैसे धब्बे; पत्तियाँ धूल भरी और सूखी दिखती हैं। माइट बहुत छोटे होते हैं, बिना लेंस के मुश्किल से दिखते हैं।"},
+        "cause": {"en": "Tiny sap-sucking mites, usually worse in dry weather.", "hi": "छोटे रस चूसने वाले माइट, आमतौर पर सूखे मौसम में ज़्यादा।"},
+        "act_now": {"en": ["Look at the underside of leaves with a hand lens to confirm.", "Ask the KVK before spraying; many common insecticides do not kill mites."], "hi": ["पुष्टि के लिए आवर्धक लेंस से पत्तियों की निचली सतह देखें।", "छिड़काव से पहले KVK से पूछें; कई आम कीटनाशक माइट पर असर नहीं करते।"]},
+        "prevent": {"en": ["Avoid water stress in dry spells.", "Remove grassy weeds around the field."], "hi": ["सूखे दिनों में पानी की कमी न होने दें।", "खेत के आसपास घास वाले खरपतवार हटाएँ।"]},
+        "sources": ["kcc"]
+      },
+      "septoria": {
+        "name": {"en": "Septoria leaf blotch", "hi": "सेप्टोरिया पत्ती धब्बा"},
+        "symptoms": {"en": "Irregular light-brown blotches on leaves with tiny black dots inside them.", "hi": "पत्तियों पर अनियमित हल्के भूरे धब्बे, जिनके अंदर छोटे काले बिंदु होते हैं।"},
+        "cause": {"en": "Fungus (Zymoseptoria tritici) that survives on crop residue and spreads by rain splash.", "hi": "फफूंद (ज़ाइमोसेप्टोरिया ट्रिटिसी), जो फ़सल अवशेष पर जीवित रहती है और बारिश की बौछार से फैलती है।"},
+        "act_now": {"en": ["If the upper leaves are affected, ask the KVK for a suitable fungicide and dose."], "hi": ["अगर ऊपरी पत्तियाँ प्रभावित हों, तो उचित फफूंदनाशक और मात्रा के लिए KVK से पूछें।"]},
+        "prevent": {"en": ["Bury or remove crop residue and rotate crops.", "Sow resistant varieties recommended for your zone."], "hi": ["फ़सल अवशेष दबाएँ या हटाएँ और फ़सल-चक्र अपनाएँ।", "अपने क्षेत्र के लिए अनुशंसित रोग-रोधी किस्में बोएँ।"]},
+        "sources": ["kcc"]
+      },
+      "smut": {
+        "name": {"en": "Loose smut", "hi": "खुला कंडुआ (लूज़ स्मट)"},
+        "symptoms": {"en": "The ear is replaced by a mass of black powder; later only the bare ear stalk is left.", "hi": "बाली की जगह काला पाउडर भर जाता है; बाद में केवल खाली डंठल बचता है।"},
+        "cause": {"en": "Fungus (Ustilago segetum var. tritici) carried inside the seed.", "hi": "फफूंद (उस्टिलागो सेगेटम वार. ट्रिटिसी), जो बीज के अंदर रहती है।"},
+        "act_now": {"en": ["Carefully cover smutted ears with a bag, pull out the plants and destroy them before the black powder spreads.", "Do not keep seed from this field."], "hi": ["कंडुआ वाली बालियों को सावधानी से थैली से ढककर पौधे उखाड़ें और काला पाउडर फैलने से पहले नष्ट करें।", "इस खेत का बीज अगली बुवाई के लिए न रखें।"]},
+        "prevent": {"en": ["Use certified seed.", "Treat seed with a systemic fungicide such as carboxin or tebuconazole before sowing (ICAR-IIWBR); follow the label dose."], "hi": ["प्रमाणित बीज लें।", "बुवाई से पहले बीज को कार्बोक्सिन या टेबुकोनाज़ोल जैसे सिस्टमिक फफूंदनाशक से उपचारित करें (ICAR-IIWBR); लेबल पर दी मात्रा अपनाएँ।"]},
+        "sources": ["iiwbr_loose_smut", "kcc"]
+      },
+      "stem_fly": {
+        "name": {"en": "Stem fly / shoot fly (pest)", "hi": "तना मक्खी (कीट)"},
+        "symptoms": {"en": "The central shoot of young plants yellows and dries (\"dead heart\") and pulls out easily; a small maggot is inside the stem.", "hi": "छोटे पौधों का बीच का कल्ला पीला होकर सूख जाता है (\"डेड हार्ट\") और आसानी से खिंच जाता है; तने के अंदर छोटी सूँडी होती है।"},
+        "cause": {"en": "Fly larvae that bore into the stems of young plants.", "hi": "मक्खी की सूँडी, जो छोटे पौधों के तने में घुस जाती है।"},
+        "act_now": {"en": ["Pull out and destroy plants with dead hearts.", "If many plants are affected, ask the KVK whether a spray is worth it."], "hi": ["डेड हार्ट वाले पौधे उखाड़कर नष्ट करें।", "अगर बहुत पौधे प्रभावित हों, तो KVK से पूछें कि छिड़काव ज़रूरी है या नहीं।"]},
+        "prevent": {"en": ["Sow at the recommended time; late sowing suffers more.", "Ask the KVK about seed treatment against early pests."], "hi": ["अनुशंसित समय पर बुवाई करें; देर से बुवाई में नुकसान ज़्यादा होता है।", "शुरुआती कीटों के लिए बीजोपचार के बारे में KVK से पूछें।"]},
+        "sources": ["kcc"]
+      },
+      "tan_spot": {
+        "name": {"en": "Tan spot", "hi": "टैन स्पॉट (भूरा पत्ती धब्बा)"},
+        "symptoms": {"en": "Oval tan or light-brown spots with a yellow ring and often a dark centre.", "hi": "अंडाकार हल्के भूरे धब्बे, पीले घेरे के साथ और अक्सर बीच में गहरे रंग के।"},
+        "cause": {"en": "Fungus (Pyrenophora tritici-repentis) that survives on wheat stubble.", "hi": "फफूंद (पाइरेनोफ़ोरा ट्रिटिसी-रेपेंटिस), जो गेहूँ के ठूँठ पर जीवित रहती है।"},
+        "act_now": {"en": ["It looks like leaf blight; ask the KVK to confirm and to advise a fungicide and dose."], "hi": ["यह पत्ती झुलसा जैसा दिखता है; पुष्टि और फफूंदनाशक व मात्रा की सलाह के लिए KVK से पूछें।"]},
+        "prevent": {"en": ["Avoid wheat after wheat on the same field; bury or remove stubble."], "hi": ["एक ही खेत में लगातार गेहूँ न लें; ठूँठ दबाएँ या हटाएँ।"]},
+        "sources": ["kcc"]
+      },
+      "yellow_rust": {
+        "name": {"en": "Yellow (stripe) rust", "hi": "पीला रतुआ (धारीदार रतुआ)"},
+        "symptoms": {"en": "Yellow powdery pustules in stripes along the leaf veins. Rubbing a leaf leaves yellow powder on the fingers.", "hi": "पत्ती की नसों के साथ धारियों में पीले पाउडर जैसे फफोले। पत्ती रगड़ने पर उँगलियों पर पीला पाउडर लगता है।"},
+        "cause": {"en": "Fungus (Puccinia striiformis) that spreads by wind in cool, humid weather.", "hi": "फफूंद (पक्सीनिया स्ट्राइफ़ॉर्मिस), जो ठंडे और नम मौसम में हवा से फैलती है।"},
+        "act_now": {
+          "en": ["Confirm by rubbing a leaf: yellow powder on your fingers means yellow rust.", "ICAR-IIWBR advises spraying propiconazole 25 EC at 1 ml per litre of water (200 ml in 200 litres per acre) once rust is confirmed.", "Do not spray within 30 days of harvest (PPQS waiting period for propiconazole)."],
+          "hi": ["पत्ती रगड़कर पुष्टि करें: उँगलियों पर पीला पाउडर लगे तो पीला रतुआ है।", "ICAR-IIWBR की सलाह: रतुआ की पुष्टि होने पर प्रोपिकोनाज़ोल 25 EC, 1 मिली प्रति लीटर पानी (200 मिली 200 लीटर पानी में प्रति एकड़) छिड़कें।", "कटाई से 30 दिन पहले तक ही छिड़काव करें (प्रोपिकोनाज़ोल की PPQS प्रतीक्षा अवधि)।"]
+        },
+        "prevent": {"en": ["Sow rust-resistant varieties recommended for your zone.", "Visit the field often from January to March."], "hi": ["अपने क्षेत्र के लिए अनुशंसित रतुआ-रोधी किस्में बोएँ।", "जनवरी से मार्च तक खेत का बार-बार निरीक्षण करें।"]},
+        "sources": ["iiwbr_rust_2025", "icar_yellow_rust", "ppqs_yellow_rust", "kcc"]
+      }
+    },
+    "chickpea": {
+      "_common": {
+        "name": {"en": "Fusarium wilt", "hi": "उकठा रोग (फ्यूज़ेरियम विल्ट)"},
+        "symptoms": {"en": "Leaves droop and turn yellow, then the whole plant dries. A cut stem shows dark brown streaks inside.", "hi": "पत्तियाँ लटककर पीली पड़ती हैं, फिर पूरा पौधा सूख जाता है। तना काटने पर अंदर गहरी भूरी धारियाँ दिखती हैं।"},
+        "cause": {"en": "Soil- and seed-borne fungus (Fusarium oxysporum f. sp. ciceris) that blocks the water channels of the plant. Sprays cannot cure a wilting plant.", "hi": "मिट्टी और बीज से फैलने वाली फफूंद (फ्यूज़ेरियम ऑक्सीस्पोरम f. sp. सिसेरिस), जो पौधे की पानी की नलियाँ बंद कर देती है। छिड़काव से मुरझाता पौधा ठीक नहीं होता।"},
+        "prevent": {
+          "en": ["Sow wilt-resistant varieties recommended for your region.", "Use certified, disease-free seed.", "Treat seed with Trichoderma viride 1% WP (recommended for chickpea wilt); combining it with carboxin + thiram also worked in AICRP-Chickpea trials. Follow the label dose.", "Do not grow chickpea on the same field for several years; ask the KVK about the best sowing time."],
+          "hi": ["अपने क्षेत्र के लिए अनुशंसित उकठा-रोधी किस्में बोएँ।", "प्रमाणित, रोगमुक्त बीज लें।", "बीज को ट्राइकोडर्मा विरिडी 1% WP से उपचारित करें (चने के उकठा के लिए अनुशंसित); AICRP-चना परीक्षणों में कार्बोक्सिन + थिरम के साथ मिलाकर भी असर रहा। लेबल पर दी मात्रा अपनाएँ।", "कई वर्षों तक उसी खेत में चना न लें; सही बुवाई समय के लिए KVK से पूछें।"]
+        },
+        "sources": ["chickpea_wilt_review", "chickpea_trichoderma", "aicrp_chickpea_seed", "kcc"]
+      },
+      "severity_1_highly_resistant": {
+        "level": {"en": "Level 1 of 9: very little wilting (0–10% of the plant).", "hi": "स्तर 9 में से 1: बहुत कम मुरझाना (पौधे का 0–10%)।"},
+        "act_now": {"en": ["No action needed beyond watching the field.", "Pull out and destroy any fully wilted plants so the fungus does not build up."], "hi": ["खेत पर नज़र रखने के अलावा कुछ करने की ज़रूरत नहीं।", "पूरी तरह मुरझाए पौधे उखाड़कर नष्ट करें ताकि फफूंद न बढ़े।"]}
+      },
+      "severity_3_resistant": {
+        "level": {"en": "Level 3 of 9: mild wilting (11–20% of the plant).", "hi": "स्तर 9 में से 3: हल्का मुरझाना (पौधे का 11–20%)।"},
+        "act_now": {"en": ["Pull out and destroy wilted plants.", "Avoid carrying soil from affected patches to other fields on tools or shoes."], "hi": ["मुरझाए पौधे उखाड़कर नष्ट करें।", "प्रभावित हिस्से की मिट्टी औज़ारों या जूतों से दूसरे खेतों में न ले जाएँ।"]}
+      },
+      "severity_5_moderately_resistant": {
+        "level": {"en": "Level 5 of 9: moderate wilting (21–30% of the plant).", "hi": "स्तर 9 में से 5: मध्यम मुरझाना (पौधे का 21–30%)।"},
+        "act_now": {"en": ["Pull out and destroy wilted plants.", "Show affected plants to the KVK: root rots can look similar.", "Note this field for wilt-resistant varieties next season."], "hi": ["मुरझाए पौधे उखाड़कर नष्ट करें।", "प्रभावित पौधे KVK को दिखाएँ: जड़ सड़न भी ऐसी ही दिख सकती है।", "अगले मौसम में इस खेत में उकठा-रोधी किस्म लगाने के लिए नोट करें।"]}
+      },
+      "severity_7_susceptible": {
+        "level": {"en": "Level 7 of 9: heavy wilting (31–50% of the plant). Yield loss is likely.", "hi": "स्तर 9 में से 7: भारी मुरझाना (पौधे का 31–50%)। उपज में नुकसान की संभावना।"},
+        "act_now": {"en": ["Pull out and destroy wilted plants; do not leave them in the field.", "Contact the KVK to confirm the disease and plan for next season.", "Spraying now will not save wilted plants; spend on prevention next season instead."], "hi": ["मुरझाए पौधे उखाड़कर नष्ट करें; खेत में न छोड़ें।", "रोग की पुष्टि और अगले मौसम की योजना के लिए KVK से संपर्क करें।", "अब छिड़काव से मुरझाए पौधे नहीं बचेंगे; यह ख़र्च अगले मौसम की रोकथाम पर करें।"]}
+      },
+      "severity_9_highly_susceptible": {
+        "level": {"en": "Level 9 of 9: severe wilting (more than 50% of the plant). Heavy yield loss is likely.", "hi": "स्तर 9 में से 9: गंभीर मुरझाना (पौधे का 50% से अधिक)। भारी उपज हानि की संभावना।"},
+        "act_now": {"en": ["Pull out and destroy wilted plants; do not leave them in the field.", "Contact the KVK to confirm the disease.", "Next season, do not sow chickpea in this field; use a resistant variety and treated seed elsewhere."], "hi": ["मुरझाए पौधे उखाड़कर नष्ट करें; खेत में न छोड़ें।", "रोग की पुष्टि के लिए KVK से संपर्क करें।", "अगले मौसम में इस खेत में चना न बोएँ; दूसरी जगह रोग-रोधी किस्म और उपचारित बीज लगाएँ।"]}
+      }
+    },
+    "soybean": {
+      "diseased": {
+        "name": {"en": "Diseased leaf (type not identified)", "hi": "रोगग्रस्त पत्ती (रोग का प्रकार पहचाना नहीं गया)"},
+        "symptoms": {"en": "The model sees disease but cannot yet tell which one. Common soybean problems in Madhya Pradesh include yellow mosaic (yellow patches, curled leaves), rust, aerial blight and anthracnose.", "hi": "मॉडल को रोग दिखता है लेकिन अभी यह नहीं बता सकता कि कौन सा। मध्य प्रदेश में सोयाबीन की आम समस्याएँ: पीला मोज़ेक (पीले धब्बे, मुड़ी पत्तियाँ), रतुआ, एरियल ब्लाइट और एन्थ्रेक्नोज़।"},
+        "cause": {"en": "Several fungi and viruses; yellow mosaic is spread by whiteflies.", "hi": "कई फफूंद और वायरस; पीला मोज़ेक सफ़ेद मक्खी से फैलता है।"},
+        "act_now": {"en": ["Show the plant to the KVK to find out which disease it is before buying any product.", "If leaves have yellow mosaic patches, ICAR-IISR Indore advises pulling out infected plants early and using yellow sticky traps for whiteflies."], "hi": ["कोई दवा ख़रीदने से पहले पौधा KVK को दिखाकर पता करें कि कौन सा रोग है।", "अगर पत्तियों पर पीले मोज़ेक धब्बे हों, तो ICAR-IISR इंदौर की सलाह: संक्रमित पौधे जल्दी उखाड़ें और सफ़ेद मक्खी के लिए पीले चिपचिपे ट्रैप लगाएँ।"]},
+        "prevent": {"en": ["Sow varieties recommended by ICAR-IISR for your area.", "Avoid waterlogging and excess irrigation, which favour fungal blights."], "hi": ["अपने क्षेत्र के लिए ICAR-IISR द्वारा अनुशंसित किस्में बोएँ।", "जलभराव और ज़्यादा सिंचाई से बचें, इससे फफूंद वाले झुलसा रोग बढ़ते हैं।"]},
+        "sources": ["iisr_soybean_2025", "kcc"]
+      },
+      "healthy": {
+        "name": {"en": "Healthy", "hi": "स्वस्थ"},
+        "symptoms": {"en": "No disease seen in this photo.", "hi": "इस फ़ोटो में कोई रोग नहीं दिखा।"},
+        "cause": {"en": "", "hi": ""},
+        "act_now": {"en": ["No treatment needed. Do not spray without a reason."], "hi": ["कोई उपचार ज़रूरी नहीं। बिना कारण दवा न छिड़कें।"]},
+        "prevent": {"en": ["Keep checking the crop every week, especially for yellow patches spread by whiteflies."], "hi": ["हर सप्ताह फ़सल की जाँच करते रहें, ख़ासकर सफ़ेद मक्खी से फैलने वाले पीले धब्बों के लिए।"]},
+        "sources": []
+      }
+    }
+  }
+}

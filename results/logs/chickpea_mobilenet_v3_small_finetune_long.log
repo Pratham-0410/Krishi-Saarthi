@@ -1,0 +1,22 @@
+crop=chickpea model=mobilenet_v3_small_finetune device=mps classes=5 train=3035 val=652 test=652
+epoch= 1 stage=head     loss=1.2631 val_acc=0.5445 val_f1=0.5563 time=24.5s  *best*
+epoch= 2 stage=head     loss=1.1108 val_acc=0.5184 val_f1=0.5252 time=10.9s
+epoch= 3 stage=finetune loss=1.1947 val_acc=0.5844 val_f1=0.6109 time=19.7s  *best*
+epoch= 4 stage=finetune loss=1.0601 val_acc=0.6273 val_f1=0.6495 time=18.2s  *best*
+epoch= 5 stage=finetune loss=0.9995 val_acc=0.6549 val_f1=0.6730 time=17.8s  *best*
+epoch= 6 stage=finetune loss=0.9669 val_acc=0.6656 val_f1=0.6853 time=18.8s  *best*
+epoch= 7 stage=finetune loss=0.9375 val_acc=0.6702 val_f1=0.6807 time=18.3s
+epoch= 8 stage=finetune loss=0.9247 val_acc=0.6534 val_f1=0.6608 time=21.2s
+epoch= 9 stage=finetune loss=0.8996 val_acc=0.6580 val_f1=0.6728 time=18.8s
+epoch=10 stage=finetune loss=0.8749 val_acc=0.6626 val_f1=0.6780 time=18.4s
+epoch=11 stage=finetune loss=0.8435 val_acc=0.6534 val_f1=0.6546 time=18.3s
+epoch=12 stage=finetune loss=0.8399 val_acc=0.6871 val_f1=0.7040 time=18.1s  *best*
+epoch=13 stage=finetune loss=0.8232 val_acc=0.6917 val_f1=0.7003 time=18.2s
+epoch=14 stage=finetune loss=0.8074 val_acc=0.6718 val_f1=0.6780 time=18.1s
+epoch=15 stage=finetune loss=0.7907 val_acc=0.6595 val_f1=0.6680 time=18.3s
+epoch=16 stage=finetune loss=0.7972 val_acc=0.6687 val_f1=0.6772 time=19.4s
+epoch=17 stage=finetune loss=0.7673 val_acc=0.6687 val_f1=0.6766 time=18.0s
+epoch=18 stage=finetune loss=0.7539 val_acc=0.6718 val_f1=0.6798 time=17.6s
+early stop: no validation improvement for 6 epochs
+test_accuracy=0.6549 test_macro_f1=0.6725 best_epoch=12 minutes=5.54
+outputs=results/chickpea/mobilenet_v3_small_finetune_long

@@ -1,0 +1,28 @@
+crop=wheat model=mobilenet_v3_small_finetune device=mps classes=15 train=7572 val=1622 test=1622
+epoch= 1 stage=head     loss=1.6734 val_acc=0.7226 val_f1=0.6941 time=30.8s  *best*
+epoch= 2 stage=head     loss=1.3453 val_acc=0.7707 val_f1=0.7419 time=19.0s  *best*
+epoch= 3 stage=finetune loss=1.4371 val_acc=0.7898 val_f1=0.7696 time=41.0s  *best*
+epoch= 4 stage=finetune loss=1.2440 val_acc=0.8039 val_f1=0.7855 time=41.4s  *best*
+epoch= 5 stage=finetune loss=1.1691 val_acc=0.8187 val_f1=0.7955 time=41.2s  *best*
+epoch= 6 stage=finetune loss=1.1132 val_acc=0.8298 val_f1=0.8094 time=42.7s  *best*
+epoch= 7 stage=finetune loss=1.0624 val_acc=0.8329 val_f1=0.8087 time=44.4s
+epoch= 8 stage=finetune loss=1.0283 val_acc=0.8416 val_f1=0.8165 time=41.7s  *best*
+epoch= 9 stage=finetune loss=0.9955 val_acc=0.8446 val_f1=0.8221 time=41.5s  *best*
+epoch=10 stage=finetune loss=0.9704 val_acc=0.8607 val_f1=0.8392 time=39.6s  *best*
+epoch=11 stage=finetune loss=0.9512 val_acc=0.8508 val_f1=0.8304 time=39.2s
+epoch=12 stage=finetune loss=0.9297 val_acc=0.8564 val_f1=0.8416 time=39.3s  *best*
+epoch=13 stage=finetune loss=0.9075 val_acc=0.8551 val_f1=0.8369 time=39.2s
+epoch=14 stage=finetune loss=0.8967 val_acc=0.8490 val_f1=0.8312 time=39.0s
+epoch=15 stage=finetune loss=0.8840 val_acc=0.8600 val_f1=0.8406 time=39.3s
+epoch=16 stage=finetune loss=0.8783 val_acc=0.8650 val_f1=0.8464 time=39.4s  *best*
+epoch=17 stage=finetune loss=0.8636 val_acc=0.8650 val_f1=0.8459 time=39.4s
+epoch=18 stage=finetune loss=0.8595 val_acc=0.8650 val_f1=0.8460 time=39.5s
+epoch=19 stage=finetune loss=0.8556 val_acc=0.8613 val_f1=0.8431 time=39.5s
+epoch=20 stage=finetune loss=0.8535 val_acc=0.8637 val_f1=0.8437 time=39.4s
+epoch=21 stage=finetune loss=0.8479 val_acc=0.8668 val_f1=0.8476 time=41.1s  *best*
+epoch=22 stage=finetune loss=0.8411 val_acc=0.8637 val_f1=0.8457 time=40.6s
+epoch=23 stage=finetune loss=0.8456 val_acc=0.8637 val_f1=0.8448 time=39.7s
+epoch=24 stage=finetune loss=0.8459 val_acc=0.8625 val_f1=0.8425 time=42.5s
+epoch=25 stage=finetune loss=0.8438 val_acc=0.8637 val_f1=0.8438 time=40.6s
+test_accuracy=0.8613 test_macro_f1=0.8419 best_epoch=21 minutes=16.37
+outputs=results/wheat/mobilenet_v3_small_finetune_long

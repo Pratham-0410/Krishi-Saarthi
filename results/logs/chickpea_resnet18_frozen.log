@@ -1,0 +1,14 @@
+crop=chickpea model=resnet18_frozen device=mps classes=5 train=3035 val=652 test=652
+epoch= 1 stage=head     loss=1.4047 val_acc=0.4862 val_f1=0.4396 time=25.8s  *best*
+epoch= 2 stage=head     loss=1.2404 val_acc=0.4387 val_f1=0.4301 time=14.8s
+epoch= 3 stage=head     loss=1.2101 val_acc=0.5092 val_f1=0.5097 time=15.1s  *best*
+epoch= 4 stage=head     loss=1.1898 val_acc=0.5567 val_f1=0.5744 time=15.0s  *best*
+epoch= 5 stage=head     loss=1.1666 val_acc=0.4647 val_f1=0.4625 time=15.1s
+epoch= 6 stage=head     loss=1.1546 val_acc=0.5828 val_f1=0.6027 time=15.3s  *best*
+epoch= 7 stage=head     loss=1.1599 val_acc=0.5567 val_f1=0.5750 time=15.3s
+epoch= 8 stage=head     loss=1.1440 val_acc=0.4831 val_f1=0.4889 time=15.1s
+epoch= 9 stage=head     loss=1.1430 val_acc=0.5245 val_f1=0.5385 time=15.0s
+epoch=10 stage=head     loss=1.1491 val_acc=0.5752 val_f1=0.5913 time=15.2s
+early stop: no validation improvement for 4 epochs
+test_accuracy=0.5276 test_macro_f1=0.5440 best_epoch=6 minutes=2.7
+outputs=results/chickpea/resnet18_frozen

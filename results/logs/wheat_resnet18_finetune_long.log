@@ -1,0 +1,28 @@
+crop=wheat model=resnet18_finetune device=mps classes=15 train=7572 val=1622 test=1622
+epoch= 1 stage=head     loss=1.9081 val_acc=0.6646 val_f1=0.6321 time=33.3s  *best*
+epoch= 2 stage=head     loss=1.5551 val_acc=0.6998 val_f1=0.6750 time=21.2s  *best*
+epoch= 3 stage=finetune loss=1.4665 val_acc=0.7910 val_f1=0.7736 time=63.8s  *best*
+epoch= 4 stage=finetune loss=1.2139 val_acc=0.8138 val_f1=0.7939 time=64.7s  *best*
+epoch= 5 stage=finetune loss=1.0986 val_acc=0.8231 val_f1=0.7938 time=71.5s
+epoch= 6 stage=finetune loss=1.0258 val_acc=0.8459 val_f1=0.8251 time=76.7s  *best*
+epoch= 7 stage=finetune loss=0.9735 val_acc=0.8305 val_f1=0.8049 time=74.9s
+epoch= 8 stage=finetune loss=0.9350 val_acc=0.8545 val_f1=0.8333 time=77.2s  *best*
+epoch= 9 stage=finetune loss=0.8956 val_acc=0.8557 val_f1=0.8347 time=79.1s  *best*
+epoch=10 stage=finetune loss=0.8725 val_acc=0.8588 val_f1=0.8318 time=80.5s
+epoch=11 stage=finetune loss=0.8577 val_acc=0.8471 val_f1=0.8223 time=81.7s
+epoch=12 stage=finetune loss=0.8343 val_acc=0.8674 val_f1=0.8487 time=82.8s  *best*
+epoch=13 stage=finetune loss=0.8185 val_acc=0.8705 val_f1=0.8502 time=82.0s  *best*
+epoch=14 stage=finetune loss=0.8030 val_acc=0.8699 val_f1=0.8456 time=79.1s
+epoch=15 stage=finetune loss=0.7927 val_acc=0.8773 val_f1=0.8571 time=80.1s  *best*
+epoch=16 stage=finetune loss=0.7907 val_acc=0.8705 val_f1=0.8486 time=81.1s
+epoch=17 stage=finetune loss=0.7775 val_acc=0.8761 val_f1=0.8544 time=83.6s
+epoch=18 stage=finetune loss=0.7717 val_acc=0.8767 val_f1=0.8541 time=83.0s
+epoch=19 stage=finetune loss=0.7656 val_acc=0.8742 val_f1=0.8545 time=89.5s
+epoch=20 stage=finetune loss=0.7606 val_acc=0.8810 val_f1=0.8614 time=83.9s  *best*
+epoch=21 stage=finetune loss=0.7566 val_acc=0.8804 val_f1=0.8589 time=84.9s
+epoch=22 stage=finetune loss=0.7530 val_acc=0.8773 val_f1=0.8562 time=83.5s
+epoch=23 stage=finetune loss=0.7520 val_acc=0.8804 val_f1=0.8598 time=89.8s
+epoch=24 stage=finetune loss=0.7507 val_acc=0.8779 val_f1=0.8570 time=85.7s
+epoch=25 stage=finetune loss=0.7513 val_acc=0.8761 val_f1=0.8549 time=87.2s
+test_accuracy=0.8748 test_macro_f1=0.8574 best_epoch=20 minutes=31.7
+outputs=results/wheat/resnet18_finetune_long

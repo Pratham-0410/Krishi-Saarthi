@@ -1,0 +1,11 @@
+crop=soybean model=resnet18_finetune device=mps classes=2 train=181 val=39 test=39
+epoch= 1 stage=head     loss=0.9285 val_acc=0.7436 val_f1=0.6069 time=10.2s  *best*
+epoch= 2 stage=head     loss=0.8824 val_acc=0.5385 val_f1=0.4583 time=2.9s
+epoch= 3 stage=finetune loss=0.8785 val_acc=0.9744 val_f1=0.8932 time=5.1s  *best*
+epoch= 4 stage=finetune loss=0.6959 val_acc=0.9744 val_f1=0.8932 time=4.4s
+epoch= 5 stage=finetune loss=0.9113 val_acc=0.5641 val_f1=0.4759 time=4.4s
+epoch= 6 stage=finetune loss=0.6652 val_acc=0.1282 val_f1=0.1276 time=4.3s
+epoch= 7 stage=finetune loss=0.7376 val_acc=0.2564 val_f1=0.2485 time=4.3s
+early stop: no validation improvement for 4 epochs
+test_accuracy=0.9487 test_macro_f1=0.8194 best_epoch=3 minutes=0.6
+outputs=results/soybean/resnet18_finetune

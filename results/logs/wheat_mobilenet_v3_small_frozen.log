@@ -1,0 +1,15 @@
+crop=wheat model=mobilenet_v3_small_frozen device=mps classes=15 train=7572 val=1622 test=1622
+epoch= 1 stage=head     loss=1.6734 val_acc=0.7226 val_f1=0.6941 time=30.0s  *best*
+epoch= 2 stage=head     loss=1.3669 val_acc=0.7639 val_f1=0.7305 time=18.9s  *best*
+epoch= 3 stage=head     loss=1.2630 val_acc=0.7848 val_f1=0.7507 time=19.2s  *best*
+epoch= 4 stage=head     loss=1.1760 val_acc=0.8039 val_f1=0.7820 time=19.5s  *best*
+epoch= 5 stage=head     loss=1.1040 val_acc=0.7965 val_f1=0.7674 time=19.2s
+epoch= 6 stage=head     loss=1.0633 val_acc=0.8046 val_f1=0.7836 time=20.8s  *best*
+epoch= 7 stage=head     loss=1.0214 val_acc=0.8243 val_f1=0.8007 time=19.9s  *best*
+epoch= 8 stage=head     loss=0.9941 val_acc=0.8243 val_f1=0.8004 time=19.6s
+epoch= 9 stage=head     loss=0.9669 val_acc=0.8194 val_f1=0.7992 time=19.8s
+epoch=10 stage=head     loss=0.9620 val_acc=0.8268 val_f1=0.8034 time=19.7s  *best*
+epoch=11 stage=head     loss=0.9442 val_acc=0.8249 val_f1=0.8048 time=19.4s  *best*
+epoch=12 stage=head     loss=0.9378 val_acc=0.8237 val_f1=0.8040 time=19.4s
+test_accuracy=0.8280 test_macro_f1=0.8025 best_epoch=11 minutes=4.1
+outputs=results/wheat/mobilenet_v3_small_frozen

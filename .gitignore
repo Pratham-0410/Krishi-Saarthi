@@ -1,7 +1,24 @@
-# Large local data and generated ML artifacts
+# Large local data
 datasets/
 models/
-results/
+
+# Results: share every run's scores and charts, the clean data split, and the
+# model files the demo app or a phone app needs. Other ResNet18 checkpoints
+# (43 MB each) stay local; share them via Drive if someone needs them.
+results/*
+!results/wheat/
+!results/chickpea/
+!results/soybean/
+!results/data/
+!results/figures/
+!results/demo_examples/
+!results/logs/
+results/*/*/best_model.pt
+!results/*/mobilenet_v3_small_*/best_model.pt
+!results/wheat/resnet18_finetune/best_model.pt
+!results/soybean/resnet18_finetune/best_model.pt
+results/data/*.csv
+!results/data/clean_split_manifest.csv
 
 # Python and operating-system files
 __pycache__/
@@ -9,3 +26,6 @@ __pycache__/
 .DS_Store
 .venv/
 .cache/
+
+# Claude Code app settings (local to each computer)
+.claude/

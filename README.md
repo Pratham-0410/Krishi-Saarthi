@@ -50,6 +50,13 @@ Dataset scope:
 
 ## 2. Train
 
+**What is already in the repository:** `results/data/clean_split_manifest.csv`
+(the exact train/validation/test split every model must use), the scores,
+charts, test predictions and logs of all ResNet18 and MobileNetV3 Small runs,
+and the model files the demo needs. New models (EfficientNet B0, SmallCNN)
+must be trained on this same manifest with the default settings, so their
+scores can be compared fairly. You still need the images in `datasets/`.
+
 All models share `src/training/common.py` (data loading, preprocessing,
 metrics), so results are directly comparable.
 
@@ -81,8 +88,19 @@ python3 src/app/demo.py --open                 # web demo at http://127.0.0.1:78
 python3 src/inference/predict.py <image> --crop wheat
 ```
 
-The demo lets you upload or click a leaf photo, shows the top predictions,
-and includes the results and data-cleaning story. See
+The demo lets you upload or click a leaf photo, shows the top predictions and
+an advice card (signs, cause, what to do now, prevention) in English or Hindi,
+and includes the results and data-cleaning story.
+
+The advice text lives in `data/disease_info.json`, so it can be reviewed and
+edited without touching code. Spray doses appear only where an ICAR or
+Government of India source gives one; otherwise the card refers the farmer to
+the KVK or the Kisan Call Centre (1800-180-1551). When the model is unsure, no
+treatment is shown. Check the file after editing it:
+
+```bash
+python3 tests/test_disease_info.py
+``` See
 `docs/review_demo_guide.md` for the review walkthrough.
 
 ## 4. Inspect images

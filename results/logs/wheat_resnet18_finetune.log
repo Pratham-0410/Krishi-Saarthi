@@ -1,0 +1,15 @@
+crop=wheat model=resnet18_finetune device=mps classes=15 train=7572 val=1622 test=1622
+epoch= 1 stage=head     loss=1.9081 val_acc=0.6646 val_f1=0.6321 time=40.0s  *best*
+epoch= 2 stage=head     loss=1.5551 val_acc=0.6998 val_f1=0.6750 time=29.2s  *best*
+epoch= 3 stage=finetune loss=1.4665 val_acc=0.7910 val_f1=0.7736 time=84.7s  *best*
+epoch= 4 stage=finetune loss=1.2120 val_acc=0.8138 val_f1=0.7917 time=86.8s  *best*
+epoch= 5 stage=finetune loss=1.0913 val_acc=0.8243 val_f1=0.7952 time=85.7s  *best*
+epoch= 6 stage=finetune loss=1.0096 val_acc=0.8477 val_f1=0.8272 time=86.0s  *best*
+epoch= 7 stage=finetune loss=0.9481 val_acc=0.8446 val_f1=0.8184 time=87.9s
+epoch= 8 stage=finetune loss=0.9050 val_acc=0.8594 val_f1=0.8377 time=88.6s  *best*
+epoch= 9 stage=finetune loss=0.8666 val_acc=0.8674 val_f1=0.8497 time=89.4s  *best*
+epoch=10 stage=finetune loss=0.8426 val_acc=0.8718 val_f1=0.8503 time=91.3s  *best*
+epoch=11 stage=finetune loss=0.8351 val_acc=0.8724 val_f1=0.8519 time=87.7s  *best*
+epoch=12 stage=finetune loss=0.8233 val_acc=0.8730 val_f1=0.8496 time=86.9s
+test_accuracy=0.8755 test_macro_f1=0.8586 best_epoch=11 minutes=15.75
+outputs=results/wheat/resnet18_finetune

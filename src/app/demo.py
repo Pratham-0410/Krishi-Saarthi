@@ -27,11 +27,13 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "inference"))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "training"))
 
+from advice import LOW_CONFIDENCE, advice_card, advice_confidence  # noqa: E402
 from common import IMAGE_SIZE, PROJECT_ROOT, RESIZE_SIZE, RESULTS_DIR, load_rgb_image  # noqa: E402
 from predict import DEFAULT_RUNS, load_model, predict_image  # noqa: E402
 
 CROPS = {"Wheat": "wheat", "Chickpea": "chickpea", "Soybean": "soybean"}
-LOW_CONFIDENCE = 0.5
+LANGUAGES = {"English": "en", "हिन्दी": "hi"}
+ADVICE_PLACEHOLDER = "_Advice on what to do appears here after you press Diagnose._"
 EXAMPLES_PER_CROP = 4
 
 CROP_NOTES = {
@@ -122,26 +124,38 @@ def model_view(image: Image.Image) -> Image.Image:
 def on_crop_change(crop_name: str):
     crop = CROPS[crop_name]
     choices, default = model_choices(crop)
-    return gr.update(choices=choices, value=default), CROP_NOTES[crop]
+    return gr.update(choices=choices, value=default), CROP_NOTES[crop], ADVICE_PLACEHOLDER, None
 
 
-def diagnose(image: Image.Image | None, crop_name: str, run: str, true_label: str):
+def render_advice(last: dict | None, language: str) -> str:
+    """The advice card for the last diagnosis, in the chosen language."""
+    if not last:
+        return ADVICE_PLACEHOLDER
+    return advice_card(last["crop"], last["label"], last["confidence"], LANGUAGES.get(language, "en"),
+                       alternatives=last["alternatives"], top=last["top"])
+
+
+def diagnose(image: Image.Image | None, crop_name: str, run: str, true_label: str, language: str):
     if image is None:
-        return None, "⬅️ Upload a leaf photo or click one of the test images below.", None
+        return None, "⬅️ Upload a leaf photo or click one of the test images below.", None, ADVICE_PLACEHOLDER, None
     crop = CROPS[crop_name]
     loaded = load_model((RESULTS_DIR / crop / run / "best_model.pt").resolve())
     result = predict_image(loaded, image, top_k=5)
     scores = {pretty(label): probability for label, probability in result.top}
 
     lines = [f"## {pretty(result.label)} — {result.confidence:.0%} confident"]
-    if result.confidence < LOW_CONFIDENCE:
-        lines.append("⚠️ **Low confidence.** The model is unsure, so please retake the photo closer to the leaf, "
-                     "in good light.")
+    if advice_confidence(crop, result.label, result.top) < LOW_CONFIDENCE:
+        lines.append("⚠️ **Low confidence.** The model is unsure, so no treatment is shown. Please retake the "
+                     "photo closer to the leaf, in good light.")
+    elif result.confidence < LOW_CONFIDENCE:
+        lines.append("ℹ️ The exact severity level is uncertain, but neighbouring levels need the same action.")
     if true_label:
         verdict = "✅ Correct" if true_label == pretty(result.label) else "❌ Wrong"
         lines.append(f"**Test image — true label: {true_label}.** {verdict}")
     lines.append(f"<sub>Model: {run_title(run, read_metrics(crop)[run])}</sub>")
-    return scores, "\n\n".join(lines), model_view(image)
+    last = {"crop": crop, "label": result.label, "confidence": result.confidence,
+            "alternatives": [label for label, _ in result.top[:3]], "top": result.top}
+    return scores, "\n\n".join(lines), model_view(image), render_advice(last, language), last
 
 
 def results_table(crop: str) -> str:
@@ -219,9 +233,13 @@ def build_app() -> gr.Blocks:
                     image = gr.Image(type="pil", label="Leaf photo", sources=["upload", "webcam", "clipboard"],
                                      height=320)
                     true_label = gr.Textbox(visible=False, label="True label")
+                    language = gr.Radio(list(LANGUAGES), value="English", label="Advice language / सलाह की भाषा")
                     button = gr.Button("Diagnose", variant="primary")
                 with gr.Column(scale=1):
                     verdict = gr.Markdown("⬅️ Upload a leaf photo or click one of the test images below.")
+                    with gr.Group():
+                        advice = gr.Markdown(ADVICE_PLACEHOLDER, padding=True)
+                    last = gr.State(None)
                     scores = gr.Label(num_top_classes=5, label="Top predictions")
                     seen = gr.Image(label=f"What the model sees ({IMAGE_SIZE}×{IMAGE_SIZE} centre crop)",
                                     height=224, interactive=False)
@@ -231,9 +249,10 @@ def build_app() -> gr.Blocks:
                     gr.Examples(examples, inputs=[image, crop, true_label],
                                 label=f"{crop_name} test images (never seen during training) — click one, then Diagnose",
                                 examples_per_page=EXAMPLES_PER_CROP)
-            crop.change(on_crop_change, crop, [model, crop_note])
+            crop.change(on_crop_change, crop, [model, crop_note, advice, last])
             image.upload(lambda: "", None, true_label)  # an uploaded photo has no known answer
-            button.click(diagnose, [image, crop, model, true_label], [scores, verdict, seen])
+            button.click(diagnose, [image, crop, model, true_label, language], [scores, verdict, seen, advice, last])
+            language.change(render_advice, [last, language], advice)
 
         with gr.Tab("Results"):
             results_crop = gr.Radio(list(CROPS), value="Wheat", label="Crop")
